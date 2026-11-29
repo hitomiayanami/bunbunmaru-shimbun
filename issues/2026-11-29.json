@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-29",
+  "editionTitle": "2026年11月29日（日）",
+  "summaryRows": [
+    { "label": "假期倒计时", "value": "距下周末 6天(12/5) ｜ 距日本元日 33天(1/1) ｜ 距中国元旦 33天(1/1)" },
+    { "label": "周末提醒", "value": "🇨🇳 周日休息日！明日周一复工(无调休补班) ｜ 🇯🇵 日曜日・周末最后一天，明日月曜日启程！" },
+    { "label": "实时汇率", "value": "USD/JPY 159.56 ｜ CNY/JPY 23.94 ｜ USD/CNY 6.66 (19:02 JST)" },
+    { "label": "亚太收盘", "value": "日经225 58,711.11(▲2.11%) ｜ KOSPI 4,915.68(▲4.34%) ｜ 上证 3,606.49(▲3.73%) ｜ 深成 10,814.02(▲7.24%) (11/27)" },
+    { "label": "美股收盘", "value": "道琼斯 50,774.94(▲1.18%) ｜ 标普500 7,297.49(▲1.60%) ｜ 纳斯达克 24,129.50(▲2.31%) (11/27)" }
+  ],
+  "weatherSectionTitle": "明日六城天气・生活指数（2026–11–30 周一｜US EPA AQI 标准）",
+  "weatherCities": [
+    { "name": "上海", "iconTemp": "☀️ 晴  21 / 11℃", "meta": "风力<3级｜暂无预警｜花粉极不易发｜US AQI 87(中等・PM2.5)", "advice": "穿衣: 薄外套+牛仔裤｜带伞: 否｜紫外线强注意防晒", "url": "https://www.weather.com.cn/weather/101020100.shtml" },
+    { "name": "天津", "iconTemp": "⛅ 晴转多云  14 / 3℃", "meta": "风力4-5级｜暂无预警｜花粉极低｜US AQI 102(敏感人群不适・PM2.5)", "advice": "穿衣: 厚外套+毛衣｜带伞: 否｜风大注意防风保暖", "url": "https://www.weather.com.cn/weather/101030100.shtml" },
+    { "name": "东京", "iconTemp": "☀️ 晴  15 / 8℃", "meta": "降水10%(白天0%)｜⚠️强风・雷注意报｜非飞散期｜US AQI 69(中等)", "advice": "穿衣: 洋葱穿衣｜带伞: 否｜早晚偏冷且气压下降", "url": "https://tenki.jp/forecast/3/16/4410/13101/10days.html" },
+    { "name": "大阪", "iconTemp": "☀️ 晴  16 / 5℃", "meta": "降水10%｜暂无明日新警报｜非飞散期｜US AQI 39(优)", "advice": "穿衣: 厚外套+内搭｜带伞: 否｜早晚仅5℃注意保暖", "url": "https://tenki.jp/forecast/6/30/6200/27100/10days.html" },
+    { "name": "名古屋", "iconTemp": "☀️ 晴  15 / 3℃", "meta": "降水10%｜暂无明日警报｜非飞散期｜US AQI 64(中等)", "advice": "穿衣: 厚外套+围巾｜带伞: 否｜清晨3℃注意防寒", "url": "https://tenki.jp/forecast/5/26/5110/23100/10days.html" },
+    { "name": "福冈", "iconTemp": "☀️ 晴  18 / 5℃", "meta": "降水10%｜⚠️波浪・霜注意报｜非飞散期｜US AQI 32(优)", "advice": "穿衣: 防风外套+针织衫｜带伞: 否｜晨间5℃防霜冻", "url": "https://tenki.jp/forecast/9/43/8210/40130/10days.html" }
+  ],
+  "specialReport": {
+    "title": "【特輯・中日明日齐转晴，日本迎“师走偏暖”与国内江南冲向 25℃】",
+    "body": "明日（30 日）日本全境转晴但清晨寒意明显，名古屋仅 3℃、大阪与福冈低至 5℃（福冈发霜注意报），关东亦有气压下降提醒；12 月 1 日起东京、大阪、名古屋、福冈白天将回暖至 19–22℃ 呈现“师走罕见偏暖”。国内方面，明日上海冲上 21℃、12 月 1 日前后江南多地有望达 25℃，同时华北明日北风 4–5 级（天津 14/3℃）且新疆北部未来三天降雪连连。",
+    "sources": [
+      { "name": "tenki.jp", "url": "https://tenki.jp/forecast/3/16/4410/13101/10days.html" },
+      { "name": "中国天气网", "url": "https://www.weather.com.cn/weather/101020100.shtml" }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜要闻・中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "2027 国考今日开考：345 万人报名过审，平均报录比约 97∶1", "body": "中央机关及其直属机构 2027 年度考试录用公务员公共科目笔试今日在全国同步举行，共有 345 万人通过资格审查，过审人数与录用计划数之比约 97∶1，竞争热度维持高位。", "sourceName": "人民网", "sourceURL": "http://edu.people.com.cn/n1/2026/1129/c1006-40842246.html" },
+            { "title": "央行《人民币存贷款利率管理规定》26 年首次大修，废除硬性罚息上浮", "body": "央行新规规定明年 3 月 21 日起新办贷款逾期罚息取消硬性上浮，改为借贷双方协商；计息基准由 360 天改为 365 天自然天数，并划定严禁私下补息返现等三类高息揽储红线。", "sourceName": "央视网", "sourceURL": "https://news.cctv.com/2026/11/29/ARTI5isR4JPtp9kHKK1LmBir261129.shtml" },
+            { "title": "融资保证金比例下限明日下调至 80%，测算或带来近 4,000 亿元增量资金", "body": "市场前瞻指出，融资保证金比例下限将自明日（11 月 30 日）起正式下调至 80%，机构测算此举理论上可为 A 股带来近 4,000 亿元增量资金，释放明确积极的资本市场维稳信号。", "sourceName": "搜狐财经", "sourceURL": "https://m.sohu.com/a/1107509450_114984?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" },
+            { "title": "超强厄尔尼诺影响正加强，农业农村部与水利部多点部署防灾减灾", "body": "气象部门确认本轮厄尔尼诺已发展为有监测记录以来最强，农业农村部发布技术意见抓紧冬小麦田管，水利部预警黄河上游防凌形势及明年长江、太湖、松花江流域性洪水风险。", "sourceName": "央视网", "sourceURL": "https://news.cctv.com/2026/11/29/ARTIGNzdgeMHN2KzTWoGQ9aw261129.shtml" },
+            { "title": "神舟二十三号与二十四号完成在轨交接，外籍航天员将乘神二十三返回", "body": "神舟二十三号与二十四号航天员乘组于昨日完成空间站钥匙交接，巴基斯坦籍航天员穆罕默德·齐尚·阿里与张志远、黎家盈已完成既定任务，近日将乘神舟二十三号返回东风着陆场。", "sourceName": "人民网", "sourceURL": "http://cpc.people.com.cn/BIG5/n1/2026/1129/c64387-40842233.html" },
+            { "title": "2026 中关村量子大会在京举办，海淀集聚量子企业超 80 家", "body": "大会在京揭牌“物理 AI 感智联合实验室”并发布量子能源安全应用场景，同期举办首届“QUAFU”真机挑战赛；目前海淀区已集聚 80 余家量子企业，其中量智融合企业达 15 家。", "sourceName": "人民网北京", "sourceURL": "http://bj.people.com.cn/BIG5/n2/2026/1129/c14540-41764203.html" },
+            { "title": "12 月起一批新规将正式施行，覆盖食品安全与交通出行等民生领域", "body": "新华社今日发布权威快报梳理 12 月新规，自 12 月 1 日起涉及食品安全监管、交通出行管理等一批国家级与地方新规将落地实施，进一步规范消费环境与出行秩序。", "sourceName": "中新网/新华社", "sourceURL": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml" },
+            { "title": "成渝铁路改造工程新金家岩隧道顺利贯通，推动成渝地区双城通勤提速", "body": "中新网今日消息，成渝铁路改造工程控制性节点新金家岩隧道顺利贯通，为后续铺轨及全线提质改造按期投运奠定坚实基础，将进一步完善成渝双城铁路客运网。", "sourceName": "中新网", "sourceURL": "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本・全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "第 46 届日本杯（G1）英国赛驹 Ombudsman 夺冠，高多芬首捧奖杯", "body": "今日在东京竞马场举行的草地 2400 米日本杯 G1 大赛中，英国名驹 Ombudsman 在布宜学策骑下击败卫冕冠军 Calandagan 夺冠，成为 2005 年以来首匹摘桂的英国训练赛驹。", "sourceName": "TDN", "sourceURL": "https://www.thoroughbreddailynews.com/ombudsman-goes-out-on-high-with-thrilling-japan-cup-victory-for-godolphin/" },
+            { "title": "星悦航空（Star Flyer）宣布增班北九州—台北航线，加密九州赴台运力", "body": "读卖新闻今日报道，总部位于北九州的日本星悦航空决定增加北九州机场往返台北的航班频次，借此承接持续回暖的台日双向商旅与观光客流，提升九州门户航空竞争力。", "sourceName": "Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/business/companies/20261129-361564/" },
+            { "title": "日本扭蛋市场热潮持续井喷，全年规模逼近 3,000 亿日元大关", "body": "读卖新闻今日聚焦日本扭蛋（Capsule Toy）消费现象，凭借成年群体收藏热与机场、商业体专卖店扩张，日本扭蛋市场规模正迅速逼近 3,000 亿日元，成为少见的逆势增长赛道。", "sourceName": "Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/" },
+            { "title": "日本待入园儿童数量再度回升，读卖社论呼吁完善保育员待遇与供给", "body": "读卖新闻今日发表社论指出，日本各地保育园“待机儿童”人数出现回升苗头，背后凸显双职工家庭需求集中与保育师资短缺矛盾，呼吁政府加码地方托育基建与薪酬改善。", "sourceName": "Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/editorial/yomiuri-editorial/20261129-361584/" },
+            { "title": "日经周报前瞻：周初股指走势将成为研判 12 月“师走行情”关键风向标", "body": "株探今日刊发市场周展望指出，日经 225 上周五收涨 2.11% 报 58,711.11 点后，本周一开盘及周初资金承接力度将直接决定 12 月年末行情的走向与板块轮动节奏。", "sourceName": "株探", "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202611290046" },
+            { "title": "京都国立博物馆特别展《源氏物语 王朝的光辉》今日闭幕，明年移师东京", "body": "集结《源氏物语绘卷》“桥姬”“宿木三”及定家本全 5 帖国宝的京博大展今日（11/29）正式收官，馆方明日（11/30）起进入换展休厅至 12 月 21 日，展览将于明年 1 月移师东博。", "sourceName": "京都国立博物馆", "sourceURL": "https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/" },
+            { "title": "日本上半年出生人数现 11 年来首次同比回升，政治资金总收入增 11.8%", "body": "日本官方最新统计显示，今年 1–6 月日本新生儿数量出现 11 年来首次增长；另一项公开报告显示 2025 年日本政党及政治团体资金总收入同比上升 11.8%。", "sourceName": "Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/" },
+            { "title": "东京出席首届不扩散核武器条约（TPNW）审议会现“空椅”，核裁军争议再起", "body": "国际和平学者今日撰文指出，日本在纽约首届《禁止核武器条约》审议大会再度缺席引发民间反核团体批评，认为作为唯一核爆受害国应更积极弥合拥核与无核国家分歧。", "sourceName": "Toda Peace", "sourceURL": "https://toda.org/global-outlooks/an-empty-chair-in-new-york-japan-and-the-first-tpnw-review-conference/" }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "台湾“九合一”选举与核能公投结果揭晓：国民党守住 11 县市，重启核电过关", "body": "昨举行的台湾地方选举今日揭晓结果，国民党守住台北、新北等 11 县市，民进党沈伯洋等新星虽在台北败选但受关注；同日公投以 700 万张同意票通过终止“非核家园”政策，大陆重申统一不可阻挡。", "sourceName": "Taipei Times / Hindu", "sourceURL": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573" },
+            { "title": "西班牙今日举行提前大选，极右翼势力崛起牵动欧洲南翼政局", "body": "西班牙今日（11 月 29 日）举行全国提前大选投票，民调显示传统左右翼执政联盟均面临严峻挑战，极右翼政党有望在组阁谈判中扮演关键角色，欧盟高度关注财政与移民政策转向。", "sourceName": "Modern Diplomacy", "sourceURL": "https://moderndiplomacy.eu/2026/11/29/spain-faces-political-shift-as-far-right-eyes-path-to-government/" },
+            { "title": "伊朗国安主管警告“外国势力”勿介入伊拉克—伊朗经济与能源合作", "body": "在美国总统特朗普称赞伊拉克总理打击库尔德斯坦石油走私并谈及伊朗战事后，伊朗国安高官穆赫森·雷扎伊今日警告外部势力勿干涉伊拉克与伊朗的双边经贸与能源往来。", "sourceName": "CBS News", "sourceURL": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/" },
+            { "title": "八国联合呼吁巴勒斯坦权力机构最迟于 2027 年初举行全国大选", "body": "八个国家今日发表联合声明敦促巴勒斯坦权力机构加快政治改革并最迟在 2027 年初举行大选，同时埃及在巴勒斯坦人民声援日重申支持巴勒斯坦建国。", "sourceName": "Kathmandu Post", "sourceURL": "https://kathmandupost.com/world/2026/11/29/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027" },
+            { "title": "孟加拉国局势持续动荡，政府宣布部署准军事部队维护首都及工业区秩序", "body": "随着围绕前总理哈西娜返国议题的街头抗议升级，孟加拉国当局今日在全国多地部署准军事部队维稳，持续示威已导致服装出口与交通运输承压。", "sourceName": "Kathmandu Post", "sourceURL": "https://kathmandupost.com/world/2026/11/29/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027" },
+            { "title": "阿富汗学校爆炸案伤亡人数更新：已致 7 名学生遇难、多达 99 人受伤", "body": "据今日最新通报，昨日发生在阿富汗一所中学附近的严重爆炸事件已造成至少 7 名学生丧生，伤者人数升至多达 99 人，救援与调查仍在继续。", "sourceName": "Kathmandu Post", "sourceURL": "https://kathmandupost.com/world/2026/11/29/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027" },
+            { "title": "瑞士今日就上调增值税与修订《战争物资法》举行全民公投", "body": "瑞士选民今日（11 月 29 日）就提高增值税（VAT）以填补养老金缺口及放宽军工出口限制的《战争物资法》修正案投票，结果将直接影响瑞士中立政策与欧洲金融市场情绪。", "sourceName": "Admiral Markets", "sourceURL": "https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview" },
+            { "title": "洪都拉斯发生严重巴士坠毁事故，造成至少 9 人死亡、28 人受伤", "body": "中美洲国家洪都拉斯今日通报一起重大长途巴士交通事故，车辆失控酿成至少 9 人遇难、28 人受伤，当地交通与应急部门正全力救治伤员。", "sourceName": "Kathmandu Post", "sourceURL": "https://kathmandupost.com/world/2026/11/29/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "OPEC+ 第 42 届部长级会议今日召开，拟将现行配额展期至 2027 年一季度", "body": "因伊朗战事已令集团总产量自 2 月以来萎缩约 960 万桶/日且海湾多国实际产能难以核查，OPEC+ 今日会议倾向暂缓全年新基准谈判，原则同意将现行产量目标延续至明年一季度。", "sourceName": "House of Saud / Gazette", "sourceURL": "https://houseofsaud.com/opec-2027-quotas-iran-war-baselines/" },
+            { "title": "伊拉克拒绝独立机构产能评估，要求将 2027 年石油配额基准上调至 600 万桶/日", "body": "在 OPEC+ 会议上，伊拉克正式反对 DeGolyer & MacNaughton 给出的 490 万桶/日产能评估，坚持自身可持续产能达 520 万桶/日并争取 600 万桶/日配额，令内部分歧公开化。", "sourceName": "Express Tribune", "sourceURL": "https://tribune.com.pk/story/2642867/iraq-seeks-higher-opec-oil-production-quota" },
+            { "title": "美国“黑五”周末消费势头强劲，假日季零售总额冲击 1 万亿美元关口", "body": "随着美国黑五促销延烧至周日并与明日“网购星期一”无缝衔接，亚马逊、百思买等零售商周末持续放价，行业机构预计今年美国假日季消费总额将逼近 1 万亿美元大关。", "sourceName": "Profile News / Mashable", "sourceURL": "https://www.profilenews.com/en/opec-meeting-november-29-2026-oil-quotas/" },
+            { "title": "中欧明日密集揭榜 11 月制造业 PMI，检验年末全球工业景气度", "body": "北京时间明日（11 月 30 日）09:30 中国将公布 11 月官方制造业及非制造业 PMI；同日下午 17:55 与 18:00 德国及欧元区也将陆续发布 11 月制造业 PMI 终值。", "sourceName": "搜狐/株探", "sourceURL": "https://www.sohu.com/a/1107834910_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" },
+            { "title": "霍尔木兹海峡石油通行量跌至战前 49%–54%，沙特前三季油气产量降 13.7%", "body": "最新航运评估显示霍尔木兹海峡通行量已降至战前约一半水平，608 艘船只滞留排队；受管道受袭与封锁影响，沙特阿美前三季度油气当量日产同比下降 13.7%，沙特财赤扩大。", "sourceName": "House of Saud", "sourceURL": "https://houseofsaud.com/opec-2027-quotas-iran-war-baselines/" },
+            { "title": "沙特阿美大幅下调对亚洲原油官价贴水，创 2020 年 6 月以来最大折扣", "body": "为在战时物流受阻下守住亚洲市场份额，沙特阿美将 11 月销往亚洲的阿拉伯轻质原油官方售价定为较阿曼/迪拜基准贴水 5 美元，贴水幅度创六年多来新高。", "sourceName": "House of Saud", "sourceURL": "https://houseofsaud.com/opec-2027-quotas-iran-war-baselines/" },
+            { "title": "《GTA VI》上线首 24 小时狂揽 37.9 亿美元，刷新全球娱乐产业吸金纪录", "body": "据最新媒体汇总数据，备受瞩目的《侠盗猎车手 VI》（GTA VI）上市首 24 小时销售额高达 37.9 亿美元，一举打破游戏、电影及所有数字娱乐产品的单日商业纪录。", "sourceName": "Kathmandu Post", "sourceURL": "https://kathmandupost.com/world/2026/11/29/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027" }
+          ]
+        },
+        {
+          "title": "今日全球科技新闻（含影像器材）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "特朗普拟为台积电亚利桑那州千亿美元扩建项目破土，预计创 2.1 万岗位", "body": "美国总统特朗普将出席台积电亚利桑那州新阶段扩建工程破土仪式，该项目涉及 1,000 亿美元追加投资，预计在当地创造约 21,000 个建筑与高科技制造岗位，强化美本土先进制程供给。", "sourceName": "Nepal News", "sourceURL": "https://english.nepalnews.com/s/international/trump-to-break-ground-on-tsmcs-arizona-expansion-expected-to-generate-21000-jobs/" },
+            { "title": "新加坡 AI 推理芯片初创 Symatics 融资 2,900 万美元，加速扩招芯片工程师", "body": "总部位于新加坡的 AI 推理半导体公司 Symatics 宣布完成 2,900 万美元融资，将重点投入低功耗数据中心推理芯片流片及东南亚半导体研发团队扩张。", "sourceName": "HireDeveloper.sg", "sourceURL": "https://hiredeveloper.sg/employer-blog/symatics-29-million-singapore-ai-inference-chip-november-2026-semiconductor-engineer-hiring" },
+            { "title": "AI 数据中心建设热潮正严重挤压美国建筑业技术工人供给", "body": "最新行业报告指出，超大规模 AI 算力中心在全美多州密集动工，正引发电工、暖通及精密工程建筑技工的严重短缺与用工成本飙升，反过来拖慢部分算力园区交付周期。", "sourceName": "Emergent", "sourceURL": "https://emergent.sh/news/ai-temporal-analysis-predicting-future-past" },
+            { "title": "“中国科技第一展”高交会落幕，韩国采购商现场求购中国人形机器人", "body": "随着第 28 届高交会收官，人工智能与具身智能深度扎根制造业一线的成果备受瞩目，多位韩国采购商现场点赞并洽谈采购中国产人形机器人，加速技术出海。", "sourceName": "中新网", "sourceURL": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml" },
+            { "title": "美消保与 FTC 紧盯 AI“个性化动态定价”争议，算法歧视再成监管焦点", "body": "美媒今日刊文指出，零售与出行平台利用 AI 结合用户画像实施“个性化实时定价”引发消费者强烈不满，美国联邦贸易委员会（FTC）已对相关算法定价机制展开审视。", "sourceName": "CT Mirror", "sourceURL": "https://ctmirror.org/2026/11/29/you-cant-spell-pain-without-a-i/" },
+            { "title": "客制化机械键盘 Rainy75 V2 在 Kickstarter 众筹突破 54 万美元", "body": "今晨最新数据显示，高人气客制化铝坨坨键盘 Rainy75 V2 在 Kickstarter 平台已获 3,450 名支持者、众筹金额突破 54 万美元，成为年末外设圈热门单品。", "sourceName": "Green Keys", "sourceURL": "https://green-keys.info/en/rainy75-v2-kickstarter-540k/" },
+            { "title": "影像器材｜松下发布紧凑型电影机 LUMIX SHX1；富士官宣将推新款 Instax", "body": "松下（Panasonic）本月正式推出 L 卡口紧凑型电影摄影机 LUMIX SHX1，抢占便携电影创作市场；同周富士（Fujifilm）亦预告即将发布全新 Instax 拍立得新品。", "sourceName": "Panasonic / Yomiuri", "sourceURL": "https://news.panasonic.com/global/press/en261117-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD・摄影・社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            { "title": "II 期 FIRELIGHT-1 亚组研究公布积极数据，Tovorafenib 在罕见基因变异实体瘤显效", "body": "西班牙 VHIO 肿瘤研究所公布 II 期 DAY101-102a（FIRELIGHT-1）亚组最新数据，口服泛 RAF 抑制剂 tovorafenib 单药在携带罕见 MAPK 通路基因组变异的实体瘤患者中展现出明确抗肿瘤活性，凸显全面基因组测序筛查价值。", "sourceName": "VHIO", "sourceURL": "https://vhio.net/2026/11/26/novel-targeted-therapy-shows-antitumor-activity-in-patients-with-solid-tumors-harboring-rare-genomic-alterations/" },
+            { "title": "阿斯利康持续推进 ctDNA 液体活检用于早期肺癌复发监测与新辅助疗效评估", "body": "阿斯利康（AstraZeneca）本周更新肿瘤早筛与液体活检科研进展，强调基于高灵敏度循环肿瘤 DNA（ctDNA）的动态监测正成为比传统影像学更早发现微小残留病灶（MRD）与指导精准干预的关键工具。", "sourceName": "AstraZeneca", "sourceURL": "https://www.astrazeneca.com/what-science-can-do.html" },
+            { "title": "乌干达联合 Moderna 启动非洲首个 mRNA 埃博拉疫苗人体临床试验", "body": "乌干达病毒研究所（UVRI）与 Moderna 于 11 月 27 日正式启动非洲首个针对本迪布焦型埃博拉病毒的 mRNA 疫苗临床试验，拟招募约 224 名受试者，验证 mRNA 平台在传染病应急领域的可及性。", "sourceName": "CASRAI", "sourceURL": "https://casrai.org/news/uganda-first-mrna-bundibugyo-ebola-vaccine-trial-moderna-2026" },
+            { "title": "《Biomedicines》综述液体活检新技术：细胞外囊泡与 mRNA 生物标志物加速临床转化", "body": "MDPI 旗下《Biomedicines》刊发最新综述，系统总结了循环肿瘤细胞（CTC）、外泌体及游离 mRNA 生物标志物在肿瘤无创诊断与耐药监测中的技术突破，指出多组学联合检测将显著提升早筛灵敏度。", "sourceName": "MDPI Biomedicines", "sourceURL": "https://www.mdpi.com/2227-9059/14/12/2731" },
+            { "title": "EMA 更新 2026/2027 季节性流感疫苗推荐指南，首次正式纳入 mRNA 核酸疫苗组分建议", "body": "欧洲药品管理局（EMA）本月正式更新 2026/2027 流感季疫苗株推荐文件，首次将 mRNA 核酸路线疫苗纳入官方组分建议清单，标志着 mRNA 技术在常规季节性传染病防线全面落地。", "sourceName": "EMA", "sourceURL": "https://www.ema.europa.eu/en/news/eu-recommendations-2026-2027-seasonal-flu-vaccine-composition" }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "《Nature Cancer》构建 454 例 NSCLC 单细胞图谱 LuCaS+，锁定高转移肿瘤细胞亚群", "body": "柏林、科隆与慕尼黑多中心团队本月在《Nature Cancer》发布包含 454 名 NSCLC 患者逾 250 万个细胞核的单细胞 RNA 测序图谱 LuCaS+，成功识别出与致癌信号、免疫逃逸及早期肺腺癌不良预后强相关的高转移潜能细胞亚群。", "sourceName": "Nature Cancer / LungSummit", "sourceURL": "https://lungsummit.org/articles/a-454-patient-single-cell-atlas-links-nsclc-tumour-cell-states-to-metastasis-and-survival/" },
+            { "title": "《Current Oncology》发表 ctDNA-MRD 预后荟萃分析，阳性患者生存率显著降低", "body": "11 月 26 日刊出的最新 16 页系统综述与荟萃分析证实，肿瘤治疗后外周血 ctDNA 呈阳性的 MRD 患者生存率显著低于阴性患者（61.8% vs. 85.9%），进一步夯实 ctDNA 作为术后复发高危分层金标准的临床证据。", "sourceName": "MDPI Current Oncology", "sourceURL": "https://www.mdpi.com/1718-7729/33/12/737" }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "charcoal",
+          "layout": "single-col",
+          "items": [
+            { "title": "适马为佳能 RF 卡口三支 APS-C 镜头推送固件，支持机身菜单切换控制环功能", "body": "适马（Sigma）近日为佳能 RF 卡口 12mm F1.4 DC、15mm F1.4 DC 与 17-40mm F1.8 DC Art 推出新版固件，用户可在兼容佳能机身的菜单中直接自定义或切换对焦/控制环功能，提升视频与街拍操控体验。", "sourceName": "Cineview Studios", "sourceURL": "https://www.cineviewstudios.com/sigma-canon-rf-lens-firmware-ring-control" },
+            { "title": "DxO PhotoLab 11 月 27 日更新相机与镜头光学模块库，新增多支唯卓仕镜头支持", "body": "后期修图软件 DxO 于 11 月 27 日发布最新光学模块更新，正式囊括多款最新上市机身及国产品牌唯卓仕（Viltrox）镜头校正配置，进一步完善第三方副厂镜头的 RAW 畸变与暗角自动修复。", "sourceName": "DxO Forum", "sourceURL": "https://forum.dxo.com/t/dxo-software-new-cameras-lenses-support-27-november-2026-update/11735/1168" },
+            { "title": "佳能发布免费“Camera Control Centre”应用，强化多机位视频与远程监看协同", "body": "佳能本月正式推出免费桌面及移动端辅助工具“Camera Control Centre”，旨在简化小型团队的跨机位视频参数同步、实时状态监控与录制触发流程，提升单兵及工作室视频制作效率。", "sourceName": "Canon", "sourceURL": "https://my.canon/en/consumer/introduces-camera-control-centre-application-to-support-video-production/news" },
+            { "title": "明日中日六城晴朗通透宜扫街，清晨低温注意电池保暖与温差防雾", "body": "明日（30 日）上海、天津、东京、大阪、名古屋、福冈均以晴朗天气为主且白天风力转弱，非常适合晨昏扫街；唯名古屋（3℃）、大阪福冈（5℃）及天津（3℃）清晨偏冷，由室外进入暖气室内时请用密封袋过渡以防镜片结露。", "sourceName": "tenki.jp", "sourceURL": "https://tenki.jp/forecast/5/26/5110/23100/10days.html" }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "single-col",
+          "items": [
+            { "title": "“国产可口可乐不再标生产日期”引热议，食品标签“只标保质期至”成讨论焦点", "body": "近日社交平台“国产可口可乐不再标生产日期”话题冲上热搜，不少网友讨论瓶身喷码仅保留到期日而隐去生产日期是否便于判断新鲜度，呼吁饮料企业保留双日期透明标注。", "sourceName": "中新网", "sourceURL": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml" },
+            { "title": "“安徽太和板面煮出 200 亿元产业”出圈，地方特色小吃靠标准化供应链逆袭", "body": "中新网今日关注安徽太和板面借助预制料包、冷链配送与跨省连锁加盟，从街头巷尾的草根美食成长为年产值突破 200 亿元的县域支柱产业，成为地方文旅餐饮融合新样本。", "sourceName": "中新网", "sourceURL": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml" },
+            { "title": "“日本丈夫向 AI 倾诉抱怨妻子”引发日网婚姻与 AI 边界大讨论", "body": "读卖新闻今日一篇探讨“丈夫把 AI 当树洞吐槽伴侣”的社会话题引发日本网友热议，不少人认为向大模型倾诉虽能缓解情绪，但过度依赖 AI 情绪价值恐进一步削弱家庭真实沟通。", "sourceName": "Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜日程・文化・小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件（2026–11–30 周一）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            { "title": "中国 11 月官方制造业及非制造业 PMI 公布（09:30 BJT）", "body": "国家统计局将于明日上午 9:30 发布 11 月官方制造业采购经理指数（PMI）、非制造业商务活动指数与综合 PMI，检验四季度末宏观经济景气度与稳增长政策成效。", "sourceName": "搜狐/统计局", "sourceURL": "https://www.sohu.com/a/1107834910_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" },
+            { "title": "A 股融资保证金比例下限正式下调至 80%", "body": "两融新规将于明日（11 月 30 日）起正式施行，融资保证金最低比例下调至 80%，市场关注早盘券商及权重板块资金流向与成交量变化。", "sourceName": "搜狐财经", "sourceURL": "https://m.sohu.com/a/1107509450_114984?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334" },
+            { "title": "美国“网购星期一（Cyber Monday）”全面开抢", "body": "继“黑五”线下及线上大促后，美国零售业将于明日迎来全年最大线上消费日“网购星期一”，亚马逊、苹果及各大数码品牌将释放年末最后一批重磅折扣。", "sourceName": "National Day", "sourceURL": "https://nationaldaycalendar.com/november/30" },
+            { "title": "德国及欧元区 11 月制造业 PMI 终值出炉", "body": "北京时间明日傍晚 17:55 德国与 18:00 欧元区将相继公布 11 月制造业 PMI 终值，市场借此评估欧洲工业在能源成本高企下的复苏韧性。", "sourceName": "株探", "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202611290057" },
+            { "title": "RIETI 举办 IMF《世界经济展望》专题线上研讨会（12:15 JST）", "body": "日本经济产业研究所（RIETI）明日午间举办线上研讨会，围绕 IMF 最新《世界经济展望：承压下的韧性与紧迫选择》探讨 2027 年全球增长与关税风险。", "sourceName": "RIETI", "sourceURL": "https://www.rieti.go.jp/en/events/26113001/info.html" },
+            { "title": "日本四大国立博物馆周一例行休馆提醒 & 国博《罗工柳文献展》闭幕", "body": "明日为周一，东京、京都（明起换展休厅至 12/21）、奈良、九州四大日本国立博物馆均例行休馆；中国国家博物馆《求索与担当——罗工柳艺术文献展》明日迎收官日。", "sourceName": "京博/国博", "sourceURL": "https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/" }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "charcoal",
+          "layout": "single-col",
+          "items": [
+            { "title": "明日中日六大空港天气整体晴朗平稳，星悦航空宣布加密北九州—台北航线", "body": "明日（30 日）上海、天津及东京、大阪、名古屋、福冈均以晴朗天气为主，东京羽田/成田清晨弱北风后转微风，福冈南风 3–4m/s，中日间航班起降气象条件良好；此外星悦航空今日宣布将加密北九州往返台北航班，为九州跨境出行提供更多选择。", "sourceName": "tenki.jp / Yomiuri", "sourceURL": "https://japannews.yomiuri.co.jp/business/companies/20261129-361564/" }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递（演展・舞台中日均衡）",
+          "theme": "crimson",
+          "layout": "single-col",
+          "items": [
+            { "title": "日本国立博物馆巡礼｜东博《大德寺》、奈博《坂本青铜器》、九博《卑弥呼之镜》、京博收官", "body": "东京国立博物馆《大德寺：本朝无双之禅苑》特展正火热展出（至 12/6）；奈良国立博物馆现正举办《中国古代青铜器〈坂本藏品〉》及《珠玉佛像精选》；九州国立博物馆推出特别展《卑弥呼之镜——三角缘神兽镜与大和王权》（10/31–1/11）；京都国立博物馆《源氏物语》大展今日闭幕后明日进入换展休厅。", "sourceName": "东博/奈博/九博/京博", "sourceURL": "https://www.kyuhaku.jp/exhibition/exhibition_s78.html" },
+            { "title": "日本城市美术馆｜大阪中之岛《大英博物馆江户绘画》双展，横滨美术馆换展期提示", "body": "大阪中之岛美术馆现正双展并进：《大英博物馆日本美术收藏 百花缭乱——漂洋过海的江户绘画》（10/31–1/31）及《NHK 日曜美术馆 50 年展》（至 12/20）；神户市立博物馆常规馆藏持续开放；横滨美术馆 11/24–12/10 处于换展布展期，仅开放咖啡厅与艺术商店。", "sourceName": "大阪中之岛/横滨美术馆", "sourceURL": "https://nakka-art.jp/exhibition-post/daiei-ten2026/" },
+            { "title": "江浙沪文博｜苏博《宝藏姑苏》、浙江美术馆今日新展启幕、南博清乾隆转旋盖瓶", "body": "苏州博物馆新推《宝藏姑苏——苏州文物商店移交文物展》（11/25–2027/2/28）及《奇招妙贴：本馆 20 周年海报展》；浙江美术馆《长生——王依雅作品展》今日正式开幕；南京博物院推出《大成至巧——清乾隆“行围图”转旋盖瓶》特展；上海博物馆东馆《黄金帝国：秘鲁马丘比丘珍品展》持续展至明年，下月还将联手美日机构举办八大山人 400 周年大展。", "sourceName": "苏博/浙江新闻/上博", "sourceURL": "https://www.szmuseum.com/Wap/Activity/Details/jyhd?guid=11e5b90e738449d19dccde0ac4a297ea" },
+            { "title": "京津文博｜国家博物馆《罗工柳文献展》明日闭幕，首博《玛雅与安第斯文明展》夜场开放", "body": "北京中国国家博物馆《求索与担当——罗工柳艺术文献展》明日（11/30）收官，《大河之东——运城与中华文明肇兴》及《明礼华章——九龙九凤冠》专题展持续热展；首都博物馆汇集墨西哥与秘鲁 800 件珍品的《玉米·黄金·美洲豹——玛雅与安第斯古代文明大展》同步开放夜场观展。", "sourceName": "国家博物馆/首都博物馆", "sourceURL": "https://yangbo.cctv.com/2026/11/10/ARTIQMxpWFk5IcSBfFYSwQiH261110.shtml" }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            { "title": "小春日和（こはるびより）", "body": "指晚秋至初冬时节（农历十月“小春”）在凛冽寒风过后突然出现如春天般温暖晴朗、风和日丽的好天气。明日中日六城齐迎阳光，12 月初东京、大阪与江南更将回暖至 20℃ 上下，正是冬日里最惬意的「小春日和」。", "sourceName": "日本岁时记", "sourceURL": "" }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "周日的京都国立博物馆送别《源氏物语》最后一拨赏画人潮，东京府中草地见证了英国赛驹时隔二十余年的日本杯凯旋；而上海明日冲上 21℃ 的暖阳，正与下周开局的 11 月 PMI 与两融新规一道拉开岁末序幕。趁着今夜安稳好眠，迎接十二月前最后一个晴朗周一吧。"
+      }
+    }
+  ]
+}
