@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-02",
+  "editionTitle": "2026年12月2日（水）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 21/13℃ 阴转多云(AQI 55) ｜ 天津 8/2℃ 晴转多云(AQI 59) ｜ 东京 19/9℃ 阴间晴(AQI 53) ｜ 大阪 19/11℃ 晴有雨(AQI 78)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/05)还有 3 天 ｜ 🇨🇳 周三工作日（本周无调休补班） ｜ 🇯🇵 水曜日（本周无祝日，稳步迎双休）"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 30 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 30 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 161.18 ｜ CNY/JPY 24.19 ｜ USD/CNY 6.66（12/02 18:46 JST 实时参考）"
+    },
+    {
+      "label": "亚太收盘",
+      "value": "日经225 60,632.73 (▲0.46%) ｜ 上证 3,667.76 (▲0.40%) ｜ 深成 11,062.43 (▲0.55%) ｜ 韩国KOSPI 5,348.86 (▲1.22%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 50,935.33 (▲0.22%) ｜ 标普500 7,404.20 (▲0.81%) ｜ 纳斯达克 24,800.05 (▲1.31%)（12/01 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月3日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "⛅ 阴转多云 21 / 13℃",
+      "meta": "风力<3级｜暂无预警｜花粉极不易发｜US AQI 55（中等・PM2.5）",
+      "advice": "穿衣：薄外套+长袖，雨歇转爽宜出行",
+      "url": "https://www.weather.com.cn/weather/101020100.shtml"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "⛅ 晴转多云 8 / 2℃",
+      "meta": "风力<3级｜暂无预警｜花粉极低｜US AQI 59（中等・PM2.5）",
+      "advice": "穿衣：羽绒服/厚大衣，早晚近冰点防寒",
+      "url": "https://www.weather.com.cn/weather/101030100.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "⛅ 阴有时晴 19 / 9℃",
+      "meta": "降水40%｜暂无警报｜非飞散期｜US AQI 53（中等・PM2.5）",
+      "advice": "穿衣：轻薄风衣+针织，午后体感偏暖",
+      "url": "https://weathernews.jp/onebox/tenki/tokyo/13100/week.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌦️ 晴有时雨 19 / 11℃",
+      "meta": "降水60%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：夹克+备伞，留意阵雨出行",
+      "url": "https://www.toshin.com/weather/detail?id=60694"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "⛅ 阴转多云 18 / 9℃",
+      "meta": "降水30%｜暂无警报｜非飞散期｜US AQI 34（优・PM2.5）",
+      "advice": "穿衣：风衣+薄毛衣，空气清新宜漫步",
+      "url": "https://weathernews.jp/onebox/tenki/aichi/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌧️ 雨转阴 17 / 12℃",
+      "meta": "降水60%｜暂无警报｜非飞散期｜US AQI 65（中等・PM2.5）",
+      "advice": "穿衣：防水外套+折叠伞，气温较今日回落",
+      "url": "https://weathernews.jp/onebox/tenki/fukuoka/40130/week.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬季点灯・雪场雪况・温泉季（12月轮换）",
+    "body": "气象实况显示，明日（12/3）北海道受寒气影响将迎来湿润大雪，日本海侧雪场积雪持续增厚，而东京丸之内香槟金灯饰大道、六本木之丘及上海豫园、外滩冬季光影季正迎客流高峰；与此同时，东亚本周末将现反常偏暖，预计12月6日福冈冲上24℃、上海周日冲上27℃、12月7日大阪达23℃，此后中东部大范围雨雪降温接踵而至，建议抓紧晴暖窗口赏灯或提前规划下周温泉行程。",
+    "sources": [
+      {
+        "name": "Weathernews",
+        "url": "https://weathernews.jp/onebox/tenki/week/"
+      },
+      {
+        "name": "中国天气网",
+        "url": "https://www.weather.com.cn/weather40d/101020100.shtml"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "李强在厦门同主要国际经济组织负责人举行“1+10”对话会",
+              "body": "国务院总理李强12月2日上午在厦门同世界银行、IMF、WTO、新开发银行及亚投行等十大国际经济组织负责人举行对话会，围绕“以创新推动持续增长，以开放促进共同发展”深入交流。",
+              "sourceName": "工信部转发新华社",
+              "sourceURL": "https://www.sastind.gov.cn/n10086200/n10086319/c10819120/content.html"
+            },
+            {
+              "title": "习近平彭丽媛与金正恩夫妇中南海茶叙，蔡奇陪同参访中央党校",
+              "body": "继昨日人民大会堂正式会谈后，习近平与彭丽媛12月2日在中南海同金正恩夫妇茶叙并举行午宴；同日蔡奇陪同金正恩参访中共中央党校，双方商定进一步加强两党治国理政交流互鉴。",
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261202-10092893"
+            },
+            {
+              "title": "2026“读懂中国”国际会议在广州开幕，习近平复信“读懂中国之友”",
+              "body": "12月2日“读懂中国”国际会议在广州拉开帷幕，习近平主席复信30余位国际前政要与专家学者组成的“读懂中国之友”，强调今年是中国“十五五”开局之年，中国将为世界注入更多确定性。",
+              "sourceName": "国务院港澳办",
+              "sourceURL": "https://www.hmo.gov.cn/2026/12/02/ARTIq5wvVYpkoCXyEQCJ7qX5261202.shtml"
+            },
+            {
+              "title": "“中餐”申遗成功！中国非遗总数达46个稳居世界第一",
+              "body": "据12月2日最新消息，“中餐”正式列入联合国教科文组织非物质文化遗产名录，至此中国入选世界非遗项目总数增至46个，继续稳居全球首位，中华饮食文化国际影响力再上新台阶。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "国资委：中央企业资产总额历史性迈上100万亿元新台阶",
+              "body": "国务院国资委最新披露数据显示，我国中央企业资产总额首次突破100万亿元人民币大关，在高端装备制造、能源安全保供及战略性新兴产业投资中的“压舱石”作用进一步凸显。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "“2026年十大流行语”发布：词元、手搓、China Haul等上榜",
+              "body": "12月2日发布的“2026年十大流行语”折射出AI与消费新趋势，「词元」「手搓」「一人公司」「中国购物开箱（China Haul）」「中式DNA觉醒」「夯爆了」等十大热词脱颖而出。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "北京扩大入境消费新政：游客可办临时驾照并享以旧换新补贴",
+              "body": "北京今日推出入境消费升级举措，允许短期入境游客便捷申领临时驾驶许可自驾游览，并首次向符合条件的外籍游客开放家电与数码产品“以旧换新”消费补贴，持续放大免签政策红利。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "大额存单门槛降至10万元，中小银行加速上新抢抓年底揽储",
+              "body": "随着大额存单起存门槛下调至10万元，12月初多家中小商业银行密集上新年末专享大额存单产品，同时12月国内部分航线机票价格环比大幅回落60%，年末出行与理财均迎窗口期。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本与全球政经",
+      "sections": [
+        {
+          "title": "日本国内动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225实现五连涨收报60,632.73点，日元跌破161关口",
+              "body": "12月2日东京股市早盘一度大涨逾千点冲上61,764点，终场收涨0.46%报60,632.73点实现五连涨；与此同时外汇市场美元走强推动USD/JPY升破161关口至161.18附近。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://s.kabutan.jp/news/n202612021142/"
+            },
+            {
+              "title": "日本修订《国家安全保障战略》拟将AI研发纳入防卫相关开支",
+              "body": "随着《国家安全保障战略》等三文件修订临近，日本防卫省与财务省12月2日进入预算协调最终阶段，政府拟将“历史性变革期”写入战略文件，并考虑把AI等前沿军民两用技术纳入防卫费统计。",
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/defense-security/20261202-361768/"
+            },
+            {
+              "title": "外国游客租车事故激增50%，日本政府拟强化多语种安全警示",
+              "body": "伴随访日自驾游人数创新高，涉及外国游客的租车交通事故同比激增50%；日本国土交通省与警察厅拟联合租车协会加强多语种交规测试及高风险路口警示，严控冬季雪地自驾风险。",
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/defense-security/20261202-361768/"
+            },
+            {
+              "title": "“日本威士忌”有望获地理标志（GI）认证，严明酿造产区标准",
+              "body": "日本国税厅与洋酒业界推进的“日本威士忌（Japanese Whisky）”地理标志（GI）制度化迎来关键节点，新规将明确原料、糖化发酵及日本国内熟陈三年以上等硬性标准，打击海外贴牌仿冒。",
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/defense-security/20261202-361768/"
+            },
+            {
+              "title": "自民党人口战略本部发布新提言，兼顾少子化“缓解”与社会“创造”",
+              "body": "日本自民党人口战略本部12月2日整理四大核心课题并发布官方提言，主张从提升青年育儿意愿（缓解）与重构少子化社会制度（创造）双轨发力；同日党内呼吁上调令和9年度介护报酬。",
+              "sourceName": "自由民主党",
+              "sourceURL": "https://www.jimin.jp/news/information/214747.html"
+            },
+            {
+              "title": "经产省举办第6届亚洲CCUS网络论坛，深化液化CO2跨境运输",
+              "body": "日本经济产业省12月2日在东京日比谷国际大厦举办第6届亚洲CCUS网络论坛，面向东盟各国展示日本先进的液化二氧化碳船舶运输与封存技术，推动亚太脱碳基础设施互联。",
+              "sourceName": "日本经产省",
+              "sourceURL": "https://www.meti.go.jp/press/2026/12/20261202001.html"
+            },
+            {
+              "title": "卡西欧G-SHOCK荣膺“2026日本命名大赏”传奇奖（Legend）",
+              "body": "卡西欧12月2日宣布旗下经典耐冲击腕表品牌“G-SHOCK”获颁“日本ネーミング大賞2026”最高荣誉之一的传奇奖，评审团高度肯定其四十余年来极简直观又深入人心的全球品牌命名。",
+              "sourceName": "Casio Japan",
+              "sourceURL": "https://www.casio.co.jp/release/2026/1202-g-shock/"
+            },
+            {
+              "title": "日本红十字会携手NHK启动2026年度海外人道援助联合募捐",
+              "body": "日本红十字会与NHK于12月2日正式启动年度“海外たすけあい”人道援助募捐活动，善款将定向用于支援全球冲突地区、自然灾害及传染病高发区医疗与生活救助。",
+              "sourceName": "日本红十字会",
+              "sourceURL": "https://www.jrc.or.jp/chapter/niigata/about/topics/2026/1202_057288.html"
+            }
+          ]
+        },
+        {
+          "title": "全球政治聚焦",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "乌军方披露俄军遭850架无人机跨夜袭扰，泽连斯基称将扩大远程打击",
+              "body": "12月2日俄方宣称击落逾850架乌军无人机，乌总统泽连斯基同日表示将扩大远程打击范围以施压莫斯科坐上谈判桌；美国务卿鲁比奥今日在布鲁塞尔出席北约—乌克兰理事会会议协调立场。",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+            },
+            {
+              "title": "冬季风暴加剧加沙人道主义危机，无国界医生警告医疗条件恶化",
+              "body": "12月2日一场强冬季风暴席卷加沙地带，大量流离失所民众的帐篷营地遭雨水倒灌；无国界医生（MSF）同日警告在救援物资受限背景下，当地传染病与失温风险急剧攀升。",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation"
+            },
+            {
+              "title": "以色列正直党领导人艾森科特：反对派达成组阁协议拟取代内塔尼亚胡",
+              "body": "以色列正直党领导人艾森科特12月2日透露，其所在反对派阵营各政党已就联合组阁达成初步协议，正加速推进组建新政府议程，以期在议会替代现任内塔尼亚胡政府。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "伊朗放话若再开战将瞄准美方经济目标，特朗普称无意达成协议",
+              "body": "美伊紧张局势12月2日再度升温，伊朗强硬表态若爆发新一轮军事冲突将直接瞄准美国在中东的经济与能源设施；美国总统特朗普则回应称当前已无意与伊朗重新达成协议。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "巴西宣布延长对华公民免签政策有效期至2028年底",
+              "body": "巴西政府12月2日正式宣布将对持普通护照中国公民的免签政策延长至2028年底，与中方昨日延长对巴西等49国单方面免签举措形成双向对等便利，助推中巴商贸与文旅往来。",
+              "sourceName": "Plataforma Media",
+              "sourceURL": "https://www.plataformamedia.com/zh-hant/2026/12/02/%E5%B7%B4%E8%A5%BF%E5%AE%A3%E5%B8%83%E5%BB%B6%E9%95%B7%E5%B0%8D%E8%8F%AF%E5%85%8D%E7%B0%BD%E6%94%BF%E7%AD%96-%E6%9C%89%E6%95%88%E6%9C%9F%E8%87%B32028%E5%B9%B4%E5%BA%95/"
+            },
+            {
+              "title": "韩国拟放宽精神疾病患者入伍标准，应对兵源减少近三成困境",
+              "body": "受低生育率冲击，韩国适龄兵源近年大幅减少近三成；继此前放宽肥胖人群入伍门槛后，韩国防部近日拟进一步调整体检标准，放宽部分轻症精神疾病及心理评估界限。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济与科技",
+      "sections": [
+        {
+          "title": "全球经济与金融",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "欧洲股市延续温和反弹，德国通胀放缓缓解欧央行紧缩忧虑",
+              "body": "受欧元区主要经济体通胀数据温和回落提振，欧洲主要股指12月2日盘中延续修复走势，公用事业与消费板块领涨，但能源价格与美欧利差走阔仍限制欧元反弹空间。",
+              "sourceName": "SANA",
+              "sourceURL": "https://sana.sy/en/economic/2363647/"
+            },
+            {
+              "title": "印度股市早盘重挫896点失守25,700关口，油价与美债收益率承压",
+              "body": "印度孟买Sensex指数12月2日早盘大跌896点，Nifty 50指数跌破25,700点大关，主因外资受美债收益率高企与印度央行货币政策观望情绪影响持续减仓。",
+              "sourceName": "HDFC Sky",
+              "sourceURL": "https://hdfcsky.com/news/bse-nse-sensex-december-2-2026-open-report-sensex-sheds-896-pts-nifty-slips-below-25700-in-early-trade-as-oil-us-yields-rbi-caution-weigh"
+            },
+            {
+              "title": "OpenAI预计2026年现金消耗激增至450亿美元，算力军备竞赛白热化",
+              "body": "路透社12月2日援引最新报告披露，OpenAI预计2026年全年现金消耗规模将飙升至450亿美元，高企的GPU集群租用与大模型训练开支令硅谷一级市场对其长期盈利路径高度关注。",
+              "sourceName": "Reuters / NDTV",
+              "sourceURL": "https://www.ndtv.com/authors/reuters-83"
+            },
+            {
+              "title": "OpenAI基金会披露资产规模跃居全美最大公共慈善机构",
+              "body": "据12月2日最新公布的税务申报文件显示，依托OpenAI估值飙升，OpenAI基金会截至2025年底净资产规模已跃居美国最大公共慈善机构之列，引发硅谷对AI公益治理结构的讨论。",
+              "sourceName": "Emergent",
+              "sourceURL": "https://emergent.sh/news/openai-foundation-america-s-largest-public"
+            },
+            {
+              "title": "泰国拟推三项清洁能源汽车转型方案，下调燃油附加费降油价",
+              "body": "泰国财政部12月2日宣布将推进三项清洁能源汽车转型补贴计划并于12月4日车展正式发布；同日起泰国下调燃油基金征费并动用33.47亿泰铢炼油厂超额利润平抑国内成品油零售价。",
+              "sourceName": "Thai Enquirer",
+              "sourceURL": "https://www.thaienquirer.com/76655/thai-enquirer-news-summary-december-2-2026/?amp"
+            },
+            {
+              "title": "泰国央行重拳整顿家庭债务与换汇店，信用卡转5年期低息贷",
+              "body": "泰国央行12月2日披露系列金融减负与反洗钱新规：拟将守信信用卡债务转为利率低于10%的五年期分期贷，同时对全国2,037家换汇机构实施80万泰铢单日现金兑换上限。",
+              "sourceName": "Thai Enquirer",
+              "sourceURL": "https://www.thaienquirer.com/76655/thai-enquirer-news-summary-december-2-2026/?amp"
+            },
+            {
+              "title": "泰国东部经济走廊推进70–80亿美元主题公园招商，出口前十月增27%",
+              "body": "泰国东部经济走廊办公室（EECO）12月2日表示正与3至4家全球顶级IP方洽谈24小时主题公园与体育综合体项目；泰前10个月出口同比大增27%已超去年全年总额。",
+              "sourceName": "Thai Enquirer",
+              "sourceURL": "https://www.thaienquirer.com/76655/thai-enquirer-news-summary-december-2-2026/?amp"
+            }
+          ]
+        },
+        {
+          "title": "全球科技与影像前沿",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "索尼12月2日起向个人摄影师开放“Camera Verify”相机真实性验证",
+              "body": "索尼欧洲12月2日正式宣布将此前仅面向新闻机构的“相机真实性解决方案”全面开放给专业及个人摄影师：即日起个人创作者可通过Camera Verify生成带硬件数字签名的网页验证报告，一键自证非AI生成。",
+              "sourceName": "Sony Europe",
+              "sourceURL": "https://www.sony.eu/presscentre/sony-expands-its-camera-authenticity-solution-to-photographers"
+            },
+            {
+              "title": "富士X Summit巴黎峰会今日18:00 JST开幕，X-T6与50-140 II成焦点",
+              "body": "富士胶片纪念摄影发明200周年，于12月2日18:00 JST在巴黎举行全球X Summit峰会；市场高度聚焦X-T6（传闻40MP新传感、X-Processor 6、8档防抖及370%高亮度EVF）与XF 50-140mm f/2.8 II的亮相。",
+              "sourceName": "Notebookcheck",
+              "sourceURL": "https://www.notebookcheck.net/Fujifilm-X-T6-Last-minute-leaks-reveal-370-brighter-EVF-and-other-upgrades.1464612.0.html"
+            },
+            {
+              "title": "AI驱动电影与剧照数字档案库“Arkivism”免费上线，收录400万张照片",
+              "body": "12月2日一位专业视频剪辑师利用AI检索技术打造的免费影像档案库“Arkivism”正式引发摄影圈关注，站内收录超400万张高清剧照与2.7万段电影胶片素材供创作者学习参考。",
+              "sourceName": "Digital Camera World",
+              "sourceURL": "https://www.digitalcameraworld.com/photography/websites-and-stock-photography/a-free-to-access-photo-archive-of-over-4-million-stills-and-27-000-film-clips-arkivism-is-exactly-how-ai-should-be-used"
+            },
+            {
+              "title": "乌克兰Fourth Law与Odd Systems联手量产无人机AI视觉导引模块",
+              "body": "《基辅独立报》12月2日报道，两家乌克兰初创防务科技公司宣布合并产能，大规模生产集成机载热成像与边缘AI自主导引的无人机相机系统，以应对前线高强度电子干扰。",
+              "sourceName": "Kyiv Independent",
+              "sourceURL": "https://kyivindependent.com/ukraines-fourth-law-and-odd-systems-combine-to-scale-drone-cameras-and-ai/"
+            },
+            {
+              "title": "前Kimi工程师唐飞虎离职转投Anthropic，大模型人才争夺再引热议",
+              "body": "据《联合早报》12月2日消息，月之暗面（Kimi）前核心工程师唐飞虎因近期争议言论离职后，已正式转投美国AI巨头Anthropic，折射中美头部大模型研发团队间的人才流动与竞争。",
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261202-10092893"
+            },
+            {
+              "title": "东京农工大学与ATAC签署全面合作协议，加速科研成果社会落地",
+              "body": "日本东京农工大学12月2日宣布与ATAC签署全面产学研合作协议，双方将联合搭建学术成果商业化孵化机制，重点推动农业生物科技、新材料与环保技术的产业转化。",
+              "sourceName": "东京农工大学",
+              "sourceURL": "https://www.tuat.ac.jp/outline/disclosure/pressrelease/2026/20261202_01.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD医学・社媒・明日日程",
+      "sections": [
+        {
+          "title": "IVD 伴随诊断与顶级期刊前沿",
+          "theme": "crimson",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "【Nature】NeoCOAST-2研究证实早期ctDNA清除可预测可切除NSCLC无事件生存",
+              "body": "都柏林圣詹姆斯医院与圣三一学院12月2日公布刊登于《Nature》的NeoCOAST-2最新临床转化成果（doi:10.1038/s41586-026-11328-3）：在可切除早期非小细胞肺癌（NSCLC）患者中，新辅助治疗期实现外周血ctDNA早期清零的患者术后无事件生存期显著延长，为基于MRD动态监测精准筛选辅助治疗获益人群与“降阶梯”减负提供了高质量循证依据。",
+              "sourceName": "St James's Hospital / Nature",
+              "sourceURL": "https://www.stjames.ie/aboutus/news/2026/clinicaltrialshowspromisingpathtoreducinglungcancerrecurrence.html"
+            },
+            {
+              "title": "【The Lancet】ScreenTrustMRI随机试验：AI筛选补充MRI使漏检晚期乳腺癌降81%",
+              "body": "瑞典卡罗林斯卡医学院在《柳叶刀》发表的ScreenTrustMRI大型随机对照试验结果引发临床界高度关注：针对常规乳腺X线筛查阴性但AI风险评分高危的女性补充一次MRI检查，在27个月随访期内将延迟检出（含间期癌、>15mm浸润癌或淋巴结阳性）发生率从对照组的26.1/1000大幅降至4.8/1000（p=0.0021），证明AI分层影像筛查可显著优化医疗资源配置。",
+              "sourceName": "CASRAI / The Lancet",
+              "sourceURL": "https://casrai.org/news/lancet-karolinska-ai-guided-breast-cancer-mri-screening-trial-2026"
+            },
+            {
+              "title": "【Nature】科学家揭示“肿瘤—大脑神经回路”借β2肾上腺素能信号抑制肺癌免疫",
+              "body": "最新发表于《Nature》的一项神经免疫学突破发现，肺部肿瘤可通过特定迷走神经传入信号与大脑中枢建立双向通讯回路，进而激活交感神经β2肾上腺素能受体信号抑制肿瘤微环境中的抗肿瘤T细胞免疫应答，为联合β受体阻滞剂提升NSCLC免疫检查点抑制剂疗效开辟全新靶点。",
+              "sourceName": "OncoDaily / Nature",
+              "sourceURL": "https://oncodaily.com/lung-oncology/lung-cancer-brain"
+            },
+            {
+              "title": "克利夫兰医学中心发布NSCLC 11基因NGS生物标志物临床指南更新",
+              "body": "克利夫兰医学中心12月2日更新NSCLC精准诊疗患者与临床指引，明确指出几乎所有确诊非小细胞肺癌的患者均应在治疗前通过组织或血液NGS全面检测EGFR、ALK、ROS1、KRAS、MET、BRAF、HER2、RET、NTRK、NRG1及STK11等核心靶点，确保一线精准匹配靶向或免疫方案。",
+              "sourceName": "Cleveland Clinic",
+              "sourceURL": "https://health.clevelandclinic.org/non-small-cell-lung-cancer-biomarkers"
+            },
+            {
+              "title": "四代脑渗透EGFR抑制剂Silevertinib获FDA二期结束反馈，拟明年Q2启动Ⅲ期",
+              "body": "Black Diamond Therapeutics近期披露，其靶向EGFR突变NSCLC与胶质母细胞瘤的第四代可入脑EGFR MasterKey抑制剂Silevertinib已完成FDA Ⅱ期临床结束（EOP2）沟通，累计入组超200例患者，计划于2027年第二季度正式启动一线EGFR突变NSCLC全球Ⅲ期临床试验。",
+              "sourceName": "Black Diamond Therapeutics",
+              "sourceURL": "https://investors.blackdiamondtherapeutics.com/news-releases/news-release-details/black-diamond-therapeutics-participate-upcoming-investor-8/"
+            }
+          ]
+        },
+        {
+          "title": "社交媒体热点风向",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“中餐”申遗成功+“中式DNA觉醒”登热搜，海内外食客晒年夜菜",
+              "body": "今日“中餐”申遗成功的消息与2026十大流行语中的「中式DNA觉醒」「China Haul」形成共振，小红书与X平台大批中外网友晒出地方非遗名菜与赴华扫货清单。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "索尼开放Camera Verify验证，摄影圈热议“防AI造假徽章”",
+              "body": "索尼12月2日宣布个人摄影师也能使用硬件数字签名验证照片真伪后，海外摄影论坛与微博器材区围绕“商业约拍是否将强制要求附带Camera Verify认证链接”展开热议。",
+              "sourceName": "Sony Europe",
+              "sourceURL": "https://www.sony.eu/presscentre/sony-expands-its-camera-authenticity-solution-to-photographers"
+            },
+            {
+              "title": "日本今冬先暖后冷反常波动，本周末24℃预报引日本网友吐槽",
+              "body": "Weathernews预测12月6日福冈达24℃、7日大阪达23℃后，日本SNS上“十二月到底穿大衣还是短袖”“北海道大雪而九州像初夏”成为今日午后最热门的生活话题。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/week/"
+            },
+            {
+              "title": "富士X Summit巴黎峰会今晚揭幕，X-T6高亮度EVF传闻引期待",
+              "body": "随着富士X-T6疑似搭载亮度提升370%的新型电子取景器与40MP传感器的最后时刻谍报流出，中日富士胶片用户群今日傍晚集体蹲守巴黎峰会直播。",
+              "sourceName": "Notebookcheck",
+              "sourceURL": "https://www.notebookcheck.net/Fujifilm-X-T6-Last-minute-leaks-reveal-370-brighter-EVF-and-other-upgrades.1464612.0.html"
+            }
+          ]
+        },
+        {
+          "title": "明日重要日程预告（12月3日）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美国11月ISM非制造业PMI指数重磅发布",
+              "body": "北京时间明晚23:00（EST 10:00）美国将公布11月ISM非制造业采购经理人指数，作为美联储12月议息前服务业通胀与就业景气度的重要风向标，将直接影响美元与美债走势。",
+              "sourceName": "Scotiabank",
+              "sourceURL": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+            },
+            {
+              "title": "德意志银行全球金融服务大会 & 锂电池供应链年会召开",
+              "body": "12月3日德意志银行将举行全球金融服务线上大会，同日举行德银年度锂电池供应链大会（MP Materials等稀土与新能源材料企业首席财务官出席发表演讲）。",
+              "sourceName": "MP Materials",
+              "sourceURL": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-to-Participate-in-Deutsche-Bank-Annual-Lithium-Battery-Supply-Chain-Conference/default.aspx"
+            },
+            {
+              "title": "东京举办“日—东盟国际税制与跨境供应链研讨会”",
+              "body": "12月3日13:00–16:30 JST将在东京千代田区砂防会馆举办日—东盟跨境税务与转让定价专题论坛，聚焦东南亚制造基地关税重构与区域供应链合规。",
+              "sourceName": "Asahi Networks",
+              "sourceURL": "https://www.asahinetworks.com/en/library/japan_library/8525"
+            },
+            {
+              "title": "CSIS“韧性与改革：美中关系与全球经济秩序”公开论坛",
+              "body": "华盛顿战略与国际研究中心（CSIS）将于12月3日（EST 9:30–12:30）举办美中经贸与全球经济秩序专题线上研讨会；同日中美关系研究所（ICAS）亦召开2026年会。",
+              "sourceName": "CSIS",
+              "sourceURL": "https://www.csis.org/analysis/resilience-and-reform-us-china-relations-and-global-economic-order"
+            },
+            {
+              "title": "雅加达举办“2026亚太经济论坛”聚焦区域供应链韧性",
+              "body": "日本国际经济交流财团（JEF）与东盟及东亚经济研究院（ERIA）将于12月3日在印尼雅加达联合举办2026亚太论坛，探讨变局下的亚太经贸可持续增长。",
+              "sourceName": "日本经产省",
+              "sourceURL": "https://www.meti.go.jp/policy/economy/economic_security/gfw2/english/index.html"
+            },
+            {
+              "title": "纽约冬季另类数据峰会 & 花旗2026全球医疗健康大会",
+              "body": "汇集750余名量化投资与AI数据买方的“2026纽约冬季数据峰会”明日在纽约召开；同日花旗全球医疗大会在迈阿密举行，基因编辑企业Prime Medicine等发表炉边谈话。",
+              "sourceName": "Neudata",
+              "sourceURL": "https://www.neudata.co/events/new-york-winter-data-summit-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・文化・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "12月航线迎错峰窗口期，部分国内及国际航线票价环比降幅达60%",
+              "body": "随着秋季假期出游热度退潮，12月初航空出行迎来明显错峰低谷，部分热门航线票价环比降幅高达60%；叠加中国对49国免签延至2028年底与巴西对等免签延期，跨国差旅成本显著降低。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "北京入境便利再升级：外籍游客可办临时驾照并享消费补贴",
+              "body": "北京今日推出入境消费便利措施，持短期签证入境的日本及外籍游客可在京便捷办理临时驾驶执照自驾游，并可参与数码家电以旧换新补贴，进一步提升入境商务与休闲体验。",
+              "sourceName": "微语简报",
+              "sourceURL": "https://wucea.com/commerce/9763.html"
+            },
+            {
+              "title": "明日上海转多云东京19℃晴暖，福冈大阪降雨须预留地面交通缓冲",
+              "body": "12月3日上海由雨转多云（13–21℃）、东京阴间晴（9–19℃），两地机场起降气象条件优良；飞往大阪（降水60%）与福冈（雨转阴）的旅客建议预留地面雨天接驳时间。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/week/"
+            },
+            {
+              "title": "北海道明日迎湿润大雪，新千岁等北方航线留意除冰与延误提示",
+              "body": "受冷空气南下影响，北海道地区12月3日预计出现湿雪及强风天气，近期计划经由札幌新千岁或旭川机场前往滑雪场的旅客请提前在航司App确认航班除冰与准点动态。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/week/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递（周三特辑）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本国立馆】东博《歌川广重》特展倒计时 & 国立新美术馆文艺复兴展",
+              "body": "东京国立博物馆特别展《歌川广重 江户的最佳视角》展期至12月20日，尽显浮世绘江户雨景名作；六本木国立新美术馆《卢浮宫美术馆展 文艺复兴》将于12月13日闭幕（12月8日周二临时开馆）。",
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/"
+            },
+            {
+              "title": "【日本关西与奈良】京瓷美术馆《禅与吉卜力》热映 & 奈良博12月新展预热",
+              "body": "京都市京瓷美术馆正在热展《禅与吉卜力》及《松延总司：壁》（至12/20），12月19日将迎第119回日展京都展；奈良国立博物馆12月12日将揭幕年末重磅特展，当前名品展“奈良博佛像精选”正常开放。",
+              "sourceName": "京都市京瓷美术馆",
+              "sourceURL": "https://kyotocity-kyocera.museum/"
+            },
+            {
+              "title": "【中国上海】上博东馆《大音希声——八大山人》水墨大展备受瞩目",
+              "body": "2026年12月上海博物馆重磅推出《大音希声——八大山人的艺术世界》特展，系统梳理朱耷冷逸简远的写意花鸟与山水精神；同步可结合上博东馆“海上书画馆”常设陈列一并打卡。",
+              "sourceName": "上观新闻",
+              "sourceURL": "https://www.jfdaily.com/sgh/detail?id=4102106"
+            },
+            {
+              "title": "【全球光影纪念】2026迎世界首张照片诞生200周年，富士X峰会致敬巴黎",
+              "body": "1826年法国发明家尼埃普斯拍摄出人类首张永久性照片，今年恰逢摄影术诞生200周年纪念；富士胶片今日特选巴黎举办X Summit峰会致敬影像百年传承，海内外多座摄影画廊亦同步推出百年致敬展。",
+              "sourceName": "Fotokoch",
+              "sourceURL": "https://www.fotokoch.mt/Fujifilm-Neuheit-2-Dezember-2026_74082.html"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬木立（ふゆこだち / Fuyu-kodachi）・冬日林立",
+              "body": "意指步入冬季后叶片落尽、只剩挺拔枝干在寒风与冬阳下清晰勾勒出轮廓的树林。少了繁叶遮挡，反而更能看清树木本身的骨骼与天空的澄澈通透，在俳句中常用来表现初冬清晨的凛冽静美与东京丸之内街道树挂满冬灯前的素净线条。",
+              "sourceName": "日本岁时记",
+              "sourceURL": "https://tenki.jp/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "今天12月2日的新闻像一首双城协奏曲：一边是“中餐”申遗成功把中国世界非遗推向46项全球第一，另一边是摄影术诞生200周年之际富士把峰会搬回巴黎、索尼也开始给个人摄影师发放防伪数字签名。天气同样耐人寻味——北海道明日落雪，而福冈周末却要暖回24℃。正如冬季季语「冬木立」一般，褪去浮华后的清晰轮廓才最动人。趁着12月机票回落60%、周末天气晴暖，不妨约上朋友吃顿地道中餐，再去上野或东馆看一场好展。"
+      }
+    }
+  ]
+}
