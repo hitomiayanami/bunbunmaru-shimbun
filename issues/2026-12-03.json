@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-03",
+  "editionTitle": "2026年12月3日（木）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 20/18℃ 多云(AQI 55) ｜ 天津 10/2℃ 阴转雨(AQI 59) ｜ 东京 19/8℃ 晴暖(AQI 53) ｜ 大阪 16/8℃ 晴(AQI 78)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/05)还有 2 天 ｜ 🇨🇳 周四工作日（距周五收官只差1天，本周无调休） ｜ 🇯🇵 木曜日（再撑1天迎双休）"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 29 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 29 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 160.45 ｜ CNY/JPY 24.09 ｜ USD/CNY 6.66（12/03 19:20 JST 实时参考）"
+    },
+    {
+      "label": "亚太收盘",
+      "value": "日经225 61,609.90 (▲1.61%) ｜ 上证 3,664.02 (▼0.10%) ｜ 深成 11,035.20 (▼0.25%) ｜ 韩国KOSPI 5,518.27 (▲3.17%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 51,257.32 (▲0.63%) ｜ 标普500 7,401.26 (▼0.04%) ｜ 纳斯达克 24,689.01 (▼0.45%)（12/02 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月4日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "⛅ 多云 20 / 18℃",
+      "meta": "风力<3级｜暂无预警｜花粉极不易发｜US AQI 55（中等・PM2.5）",
+      "advice": "穿衣：薄外套+长袖，昼夜温差仅2℃舒适",
+      "url": "https://www.weather.com.cn/weather/101020100.shtml"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "🌦️ 阴转小雨 10 / 2℃",
+      "meta": "风力<3转4-5级｜暂无预警｜花粉极低｜US AQI 59（中等・PM2.5）",
+      "advice": "穿衣：防风羽绒服+伞，午后转雨风力加大",
+      "url": "https://www.weather.com.cn/weather/101030100.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "☀️ 晴朗偏暖 19 / 8℃",
+      "meta": "降水10%｜暂无警报｜非飞散期｜US AQI 53（中等・PM2.5）",
+      "advice": "穿衣：风衣+针织衫，早晚凉午后阳光暖",
+      "url": "https://weathernews.jp/news/202612/030191/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "☀️ 晴天 16 / 8℃",
+      "meta": "降水10%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：外套+卫衣，天晴宜下班逛灯饰",
+      "url": "https://weathernews.jp/news/202612/030191/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "☀️ 晴天 16 / 7℃",
+      "meta": "降水10%｜暂无警报｜非飞散期｜US AQI 34（优・PM2.5）",
+      "advice": "穿衣：大衣/厚夹克，空气清新体感佳",
+      "url": "https://weathernews.jp/news/202612/030191/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "☀️ 晴朗偏暖 18 / 10℃",
+      "meta": "降水10%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：轻薄外套，日照充足体感舒适",
+      "url": "https://weathernews.jp/news/202612/030191/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬季点灯・雪场雪况・温泉季（12月轮换）",
+    "body": "今日日本海侧与北海道湿雪持续，札幌白天仅2℃上下，北海道及日本海侧滑雪场积雪条件进一步改善；而关东以西至中国江南则迎来罕见冬日暖意，明日（12/4）东京芝公园圣诞市集正式开幕、东京/大阪/福冈全线放晴，周六晚间台场彩虹烟火（19:00）也将如期绽放。国内方面，中国气象局今日预警12月将有4次冷空气过程且中东部雨雪来袭，建议把握明日晴暖窗口赏灯夜游。",
+    "sources": [
+      { "name": "Weathernews", "url": "https://weathernews.jp/news/202612/030191/" },
+      { "name": "中国天气网", "url": "https://www.weather.com.cn/weather40d/101020100.shtml" }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "外交部：金正恩访华取得圆满成功，两国高层作出顶层设计",
+              "body": "中国外交部发言人毛宁12月3日主持例行记者会表示，朝鲜劳动党总书记、国务委员长金正恩此次对华国事访问期间，两党两国最高领导人进行了长时间深入交流，为中朝关系作出顶层设计和战略指引，访问取得圆满成功。",
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261203-10099271"
+            },
+            {
+              "title": "第十三届中国—中亚合作论坛在南京开幕，发布《南京倡议》",
+              "body": "《人民日报》12月3日报道，第十三届中国—中亚合作论坛在江苏南京开幕，全国政协副主席沈跃跃出席并发表主旨讲话，论坛聚焦地方互利合作与高质量发展，正式发布《南京倡议》。",
+              "sourceName": "人民网",
+              "sourceURL": "http://js.people.com.cn/n2/2026/1203/c358232-41767977.html"
+            },
+            {
+              "title": "工信部公开征求《人形机器人伦理设计要求》等8项强制性国标",
+              "body": "据新华网12月3日报道，工业和信息化部就《人形机器人伦理设计要求》《人形机器人电气安全要求》及机械安全等8项强制性国家标准制修订计划公开征求意见（12月3日至9日），补齐行业安全伦理底线。",
+              "sourceName": "中国经济网/新华网",
+              "sourceURL": "http://tech.ce.cn/yw/202612/t20261203_3318129.shtml"
+            },
+            {
+              "title": "2026中国企业家博鳌论坛启幕，聚焦“智能经济—变革与机遇”",
+              "body": "12月3日中国企业家博鳌论坛在海南博鳌召开，来自金融、科技与制造领域的企业家围绕“智能经济”展开研讨，中国人寿等金融巨头分享以“可感可信”AI重塑实体金融服务模式的前瞻研判。",
+              "sourceName": "新华网",
+              "sourceURL": "https://app.xinhuanet.com/news/article.html?articleId=202612031286c17052604db9b2fffca3412133ac"
+            },
+            {
+              "title": "中国气象局：12月将有4次冷空气来袭，明起中东部迎大范围雨雪",
+              "body": "中国天气网12月3日发布最新气候趋势通报，预计本月共有4次冷空气过程影响我国，明日（12/4）起中东部将现大范围雨雪冰冻天气，南方则先经历破纪录暖热而后迎来剧烈降温。",
+              "sourceName": "中国天气网",
+              "sourceURL": "https://www.weather.com.cn/weather40d/101020100.shtml"
+            },
+            {
+              "title": "受贿亿元警界高官叶寒冰因立功从宽判处死缓",
+              "body": "据《联合早报》12月3日消息，涉案金额逾亿元的警界落马高官叶寒冰案一审宣判，鉴于其检举揭发他人重大犯罪事实构成重大立功表现，法院依法对其从宽判处死刑、缓期二年执行。",
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261202-10092893"
+            },
+            {
+              "title": "总台《财经调查》曝光个别农村饮水工程“建而不用”引发整治",
+              "body": "央广网12月3日《新闻和报纸摘要》重点关注民生饮水保障，针对总台《财经调查》曝光的个别地区农村饮水工程蓄水池无水、供水站落灰成“摆设”问题，各地已迅速启动排查整改。",
+              "sourceName": "央广网",
+              "sourceURL": "https://china.cnr.cn/news/yphf/20261203/t20261203_527890732.shtml"
+            },
+            {
+              "title": "A股三大指数窄幅震荡微跌，沪指收报3,664.02点",
+              "body": "12月3日A股全天呈现震荡整理格局，上证指数微跌0.10%报3,664.02点，深证成指小幅收跌0.25%报11,035.20点，市场在前期连续修复后观望明日美国非农数据与年末政策窗口。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/000001:SHA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本与全球政经",
+      "sections": [
+        {
+          "title": "日本国内动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225大涨977点实现六连涨，收报61,609.90点逼近前高",
+              "body": "受美元兑日元一度冲破161.50日元及Alphabet加码数据中心投资利好带动，12月3日东京股市全线走强，日经225指数大涨977点（▲1.61%）收报61,609.90点，TOPIX同步明确突破200日均线。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "日本熊本县发生M4.5级地震最大震度4，无海啸风险",
+              "body": "据Weathernews气象防灾通报，当地时间12月3日13:07熊本县熊本地方发生M4.5级地震，当地观测到最大震度4级摇晃；气象厅确认此次地震无海啸担忧，九州新干线等干线未受长期停运影响。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "日本海侧焚风效应刷新12月高温纪录，长冈寺泊飙至21.5℃",
+              "body": "受低气压南侧暖空气与焚风效应叠加，12月3日日本北陆与冲绳多地打破12月观测史最高温纪录，新潟县长冈市寺泊录得21.5℃、东京都心达19.3℃，而北海道札幌白天仅2.8℃伴湿雪。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "三菱重工等防卫股大涨，传日本拟为防卫装备出口设定数值目标",
+              "body": "受媒体披露日本政府拟在防卫装备转移指针修订中设定出口数值目标消息提振，三菱重工等军工防卫板块连续大幅走高，配合《国家安全保障战略》修订预算博弈成为东京市场焦点。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "富士胶片宣布将在SEMICON Japan 2026推出历届最大半导体展台",
+              "body": "富士胶片12月3日在东京宣布将参展12月9日至11日举办的SEMICON Japan 2026，打造史上最大规模展台，全面展示面向“物理AI”与先进封装的CMP研磨液及光刻胶前沿材料。",
+              "sourceName": "Fujifilm",
+              "sourceURL": "https://www.fujifilm.com/tw/en/news/hq/14250"
+            },
+            {
+              "title": "瑞银及麦格理上调日精工、Socionext评级至买入/强于大盘",
+              "body": "据株探12月3日评级日报，瑞银证券将精密机械巨头日精工（NSK）评级从中性上调至买入（目标价1,320日元），麦格理证券则将芯片设计公司Socionext上调至跑赢大盘（目标价2,400日元）。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://s.kabutan.jp/news/n202612031075/"
+            },
+            {
+              "title": "东京新大谷饭店官宣2027新春巨人队与MLB球星冈本和真脱口秀",
+              "body": "东京新大谷饭店12月3日宣布，将于2027年1月10日举办新春特别脱口秀，邀请读卖巨人丸佳浩、岸田行伦携手今年转战MLB多伦多蓝鸟队的冈本和真同台对话，12月9日公开发售。",
+              "sourceName": "PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000004035.000014571.html"
+            },
+            {
+              "title": "日本2027新年百货与博物馆跨年安排陆续出炉，东博元旦下午开馆",
+              "body": "东京都内主要美术馆与百货新年营业日程公布：东京国立博物馆将于12月26日至31日年末休馆，2027年1月1日元旦当天12:00起特别开馆迎客，JR东日本跨年夜也将加开山手线通宵列车。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E5%B9%B4-12-%E6%9C%88%E4%B8%9C%E4%BA%AC%E6%B4%BB%E5%8A%A8/"
+            }
+          ]
+        },
+        {
+          "title": "全球政治聚焦",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "俄军空袭基辅与哈尔科夫造成至少16人遇难，德国使馆与歌剧院受损",
+              "body": "12月3日俄军巡航导弹击中哈尔科夫早高峰公交站致6死13伤，同日俄无人机夜袭基辅造成至少10死50伤，并波及德国驻乌使馆与基辅歌剧院，战火连续第三天直击乌首都民用设施。",
+              "sourceName": "Wikipedia / Reuters",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "伊朗战争冲击波：伊朗赛帕银行英国分支倒闭，IEA警示史上最大能源威胁",
+              "body": "美伊冲突进入第280天之际，受严厉制裁影响伊朗赛帕银行（Bank Sepah）在英国宣告倒闭；国际能源署（IEA）署长比罗尔警告冲突已累计造成28亿桶原油及600亿立方米天然气供应损失。",
+              "sourceName": "Times of Israel",
+              "sourceURL": "https://www.timesofisrael.com/iran-war-sparked-largest-threat-to-energy-security-in-history-says-energy-agency/"
+            },
+            {
+              "title": "以色列反对派“团结党”议员倒戈，助推艾森科特加速筹组新政府",
+              "body": "《以色列时报》12月3日报道，前总理贝内特所在政党多名议员宣布脱离现阵营，转而支持正直党领导人艾森科特组建新联合政府，内塔尼亚胡执政联盟在议会面临实质性替代压力。",
+              "sourceName": "Times of Israel",
+              "sourceURL": "https://www.timesofisrael.com/iran-war-sparked-largest-threat-to-energy-security-in-history-says-energy-agency/"
+            },
+            {
+              "title": "阿联酋宣布退出苏丹内战四国和平斡旋机制",
+              "body": "据12月3日国际要闻通报，阿拉伯联合酋长国正式宣布退出旨在结束苏丹内战的四国联合和平斡旋框架，令本已陷入僵局的苏丹停火外交与人道救援通道再生变数。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "西班牙大选结果揭晓：费霍领导的人民党赢得议会最多席位",
+              "body": "西班牙全国大选最新计票结果显示，阿尔韦托·努涅斯·费霍（Alberto Núñez Feijóo）领导的中右翼人民党在西班牙议会赢得最多席位，下一步将展开组阁谈判。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "墨西哥警方逮捕贩毒集团核心头目，引发多条联邦高速公路封锁",
+              "body": "墨西哥安全部队在纳亚里特州特皮克市成功逮捕哈利斯科新生代卡特尔核心暗杀小组头目阿胡马达·里维拉，随后引发贩毒武装在联邦15号及15D号高速公路多处设障报复。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济与科技",
+      "sections": [
+        {
+          "title": "全球经济与金融",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“股神”沃伦·巴菲特逝世享年96岁，全球金融界深切悼念",
+              "body": "据12月3日国际要闻权威确认，伯克希尔·哈撒韦缔造者、一代传奇价值投资大师与慈善家沃伦·巴菲特（Warren Buffett）逝世，享年96岁；其数十载坚守的价值投资哲学深远影响了全球资本市场。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "美股道指七连涨创去年5月以来最长连阳，科技股获利回吐",
+              "body": "受年末消费旺季销售亮眼及防御性医疗板块走强带动，道琼斯工业指数12月2日收涨0.63%报51,257.32点实现七连涨；但前期领涨的科技股遭遇获利了结，纳斯达克微跌0.45%、标普500微跌0.04%。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "韩国KOSPI大涨3.17%突破5,500关口，领跑亚太主要股指",
+              "body": "12月3日韩国综合股价指数（KOSPI）强势飙升3.17%收报5,518.27点（盘中最高触及5,548点），受全球AI数据中心资本开支加码提振，韩国存储芯片与电力设备板块全线爆发。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/KOSPI:KRX"
+            },
+            {
+              "title": "美财长贝森特警告对伊朗金融制裁将迎“更多关停与查封”",
+              "body": "在伊朗赛帕银行英国分支因制裁崩溃之际，美国财政部长斯科特·贝森特12月3日强硬表态，美方针对涉伊金融机构的跨境制裁打击仍处于推进阶段，后续将有更多银行关停与资产查封行动。",
+              "sourceName": "EA WorldView",
+              "sourceURL": "https://eaworldview.com/"
+            },
+            {
+              "title": "Alphabet宣布加码巨额数据中心投资，引爆美日韩AI算力链行情",
+              "body": "谷歌母公司Alphabet最新宣布将推进新一轮巨额AI数据中心资本开支计划，直接刺激12月3日东京、首尔两地半导体制造设备、光纤光缆及数据中心电源板块集体大涨。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "美元兑日元回落至160.45附近震荡，市场屏息以待明晚美国非农",
+              "body": "USD/JPY今日盘中一度升破161.50后于欧盘时段回落至160.45附近交投，CNY/JPY报24.09；交易员在明晚22:30 JST（EST 8:30）美国11月非农就业报告出炉前保持谨慎。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/USD-JPY"
+            }
+          ]
+        },
+        {
+          "title": "全球科技与影像前沿",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "尼康正式发布APS-C旗舰Z70：4100万像素+120fps连拍+8K60p RAW",
+              "body": "尼康映像日本12月3日重磅发布DX画幅微单Nikon Z70！搭载全新4100万像素背照式CMOS与EXPEED 7处理器，实现全球最快约120张/秒高速连拍（2.4x裁切）、首款APS-C内录8K/60p 12-bit RAW视频及1.4x/2.0x数码增距镜。",
+              "sourceName": "Nikon Global",
+              "sourceURL": "https://www.nikon.com/company/news/2026/1203_01/"
+            },
+            {
+              "title": "中国工信部启动人形机器人伦理与安全强制国标制定，填补监管空白",
+              "body": "工信部12月3日起正式就《人形机器人伦理设计要求》等8项强制性国家标准征求意见，旨在从设计源头确立全生命周期伦理规范与机械电气安全底线，护航具身智能商业化落地。",
+              "sourceName": "中国经济网",
+              "sourceURL": "http://tech.ce.cn/yw/202612/t20261203_3318129.shtml"
+            },
+            {
+              "title": "富士胶片发力“物理AI”半导体材料，下周东京Big Sight大秀肌肉",
+              "body": "富士胶片12月3日宣布将在下周SEMICON Japan 2026展会上全面展示面向机器人与自动驾驶“物理AI”芯片的先进封装聚酰亚胺及光刻材料解决方案，加速向高附加值AI半导体供应链转型。",
+              "sourceName": "Fujifilm",
+              "sourceURL": "https://www.fujifilm.com/tw/en/news/hq/14250"
+            },
+            {
+              "title": "英伟达股价因高管机密信息管理争议微挫，市场关注合规后续",
+              "body": "据株探美股复盘，尽管AI基建需求依旧旺盛，但因CEO机密信息管理问题引发部分机构投资者担忧，英伟达（NVIDIA）在12月2日美股交易中逆势收跌，拖累纳指短暂回调。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "谷歌Alphabet新一轮AI基建支出落地，算力供应链迎结构性订单",
+              "body": "Alphabet宣布大规模扩建新一代AI数据中心，不仅带动亚洲半导体设备与存储芯片板块飙升，也进一步印证全球科技巨头在2026年末仍维持高强度AI算力军备竞赛。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612031044"
+            },
+            {
+              "title": "博鳌热议“隐性知识资产”成AI时代金融业核心护城河",
+              "body": "在12月3日中国企业家博鳌论坛上，与会产业领袖指出AI竞争壁垒正从显性手册转向沉淀在复杂业务中的“隐性经验与场景智慧”，只有将流程再造与AI一体推进才能释放生产力。",
+              "sourceName": "新华网",
+              "sourceURL": "https://app.xinhuanet.com/news/article.html?articleId=202612031286c17052604db9b2fffca3412133ac"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD医学・社媒・明日日程",
+      "sections": [
+        {
+          "title": "IVD 伴随诊断与顶级期刊前沿",
+          "theme": "crimson",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "Guardant Health携手D3 Bio开启三年肿瘤研发合作，赋能KRAS G12C一线NSCLC",
+              "body": "12月3日液体活检巨头Guardant Health宣布与德昇济医药（D3 Bio）达成三年期深度合作，利用Guardant全球基因组学分析平台为KRAS G12C抑制剂elisrasib（单药一线NSCLC ORR达78.0%，联合帕博利珠单抗达81.3%）及D3S-003的Ⅰ期临床提供全面生物标志物与耐药机制转化研究。",
+              "sourceName": "Briefs Finance",
+              "sourceURL": "https://www.briefs.co/news/guardant-health-teams-with-d3-bio-as-elisrasib-posts-standou/"
+            },
+            {
+              "title": "Biodesix今日在RSNA公布“血液+影像”多模态肺结节数字诊断首秀数据",
+              "body": "肺部诊断公司Biodesix于12月3日在北美放射学会年会（RSNA）正式发布其全新Digital Diagnostics多模态检测平台首批临床数据，将现有血液蛋白质组/基因组检测与胸部CT影像AI生物标志物融合，预计2028年商业化落地，提升肺结节良恶性无创鉴别精度。",
+              "sourceName": "Biodesix",
+              "sourceURL": "https://investors.biodesix.com/news-releases/news-release-details/biodesix-adds-digital-diagnostics-lung-pipeline-creating-new/"
+            },
+            {
+              "title": "靶向巨噬细胞驱动纤维化或可预防胸腔粘连，日本团队揭示新机制",
+              "body": "据Asia Research News最新披露的日本研究团队成果，研究人员通过滑石粉小鼠胸膜粘连模型与基因表达谱分析发现，肺表面损伤后聚集的巨噬细胞会显著激活胶原生成细胞；利用药物清除巨噬细胞后胸腔粘连明显减轻，为胸外科术后防粘连提供新靶点。",
+              "sourceName": "Asia Research News",
+              "sourceURL": "https://www.asiaresearchnews.com/country/japan"
+            },
+            {
+              "title": "Catalyst在NACLC 2026发布SCLC伴发LEMS真实世界诊疗与检测缺口数据",
+              "body": "Catalyst Pharmaceuticals公布将在2026北美肺癌会议（NACLC）展示的小细胞肺癌（SCLC）伴发Lambert-Eaton肌无力综合征（LEMS）真实世界研究，揭示当前临床在肿瘤神经系统副肿瘤抗体检测与早期识别方面仍存在显著筛查缺口。",
+              "sourceName": "BioSpace",
+              "sourceURL": "https://www.biospace.com/press-releases/real-world-data-on-potential-gaps-in-lambert-eaton-myasthenic-syndrome-lems-recognition-testing-and-treatment-in-patients-with-small-cell-lung-cancer-sclc-to-be-presented-at-the-naclc-2026-from-study-co-sponsored-by-catalyst-pharmaceuticals-inc"
+            },
+            {
+              "title": "肿瘤学速递：ALTAIR研究提示ctDNA阳性肠癌术后辅助延迟复发仍具探索价值",
+              "body": "Oncology News Central汇总近期关键Ⅲ期肿瘤试验进展：尽管ALTAIR试验在影像学无复发但ctDNA MRD阳性结直肠癌患者中未达DFS主要终点，但亚组ctDNA动态分析仍提示精准干预有望延缓分子学复发。",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/oncology/recent-cancer-trial-setbacks-rapid-roundup"
+            }
+          ]
+        },
+        {
+          "title": "社交媒体热点风向",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“股神”巴菲特与英国影帝迈克尔·凯恩同日离世消息刷屏全球社媒",
+              "body": "96岁沃伦·巴菲特与93岁英国传奇演员迈克尔·凯恩（Michael Caine）离世的消息12月3日在海内外社交平台引发海量追思，无数投资者与影迷转发巴菲特股东信金句与《黑暗骑士》经典台词。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "尼康Z70突发官宣引爆器材圈：“120fps+8K60p RAW”成APS-C新标杆",
+              "body": "尼康Z70今日正式发布后，微博、Reddit与X摄影区瞬间被“4100万像素半画幅终于来了”“8K60p内录RAW下放太香了”刷屏，生态鸟类摄影师高度赞赏其1.4x/2.0x数码增距与旋转多重选择器。",
+              "sourceName": "Nikon Global",
+              "sourceURL": "https://www.nikon.com/company/news/2026/1203_01/"
+            },
+            {
+              "title": "日本北陆长冈12月测出21.5℃，日网热议“圣诞节要穿短袖了？”",
+              "body": "12月3日新潟长冈寺泊刷新12月史上最高温21.5℃、东京达19.3℃后，日本X平台“12月なのに夏日並み”冲上热榜，不少关东网友晒出在室外喝冰咖啡的午休照片。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "工信部征求人形机器人伦理国标，“别让AI替人背锅”引热议",
+              "body": "《人形机器人伦理设计要求》等8项强标征求意见消息一出，国内科技社区围绕“机器人在养老陪护与家庭场景中的隐私边界及责任归属”展开热烈讨论。",
+              "sourceName": "中国经济网",
+              "sourceURL": "http://tech.ce.cn/yw/202612/t20261203_3318129.shtml"
+            }
+          ]
+        },
+        {
+          "title": "明日重要日程预告（12月4日）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美国11月非农就业报告（NFP）与失业率压轴登场",
+              "body": "美国东部时间12月4日8:30（JST 22:30 / CST 21:30）美国劳工部将公布11月非农就业人数与失业率，作为美联储12月议息前最重磅的劳动力数据，将直接引爆全球汇市与美债波动。",
+              "sourceName": "FedRateCalc",
+              "sourceURL": "https://fedratecalc.com/us-economic-calendar/"
+            },
+            {
+              "title": "2026东京圣诞市集芝公园会场明日正式开幕",
+              "body": "以东京铁塔为背景的经典暖冬盛会“2026东京圣诞市集芝公园会场”将于12月4日（周五）正式开门迎客，现场汇集14米圣诞金字塔、热红酒及手工玻璃工坊。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E5%B9%B4-12-%E6%9C%88%E4%B8%9C%E4%BA%AC%E6%B4%BB%E5%8A%A8/"
+            },
+            {
+              "title": "泰国总理阿努廷将在2026车展正式发布清洁能源汽车转型计划",
+              "body": "泰国总理阿努廷将于12月4日在曼谷Motor Expo 2026车展现场正式揭晓财政部牵头的三项清洁能源汽车转型激励计划，推动东南亚电动车产业链升级。",
+              "sourceName": "Thai Enquirer",
+              "sourceURL": "https://www.thaienquirer.com/76655/thai-enquirer-news-summary-december-2-2026/?amp"
+            },
+            {
+              "title": "2026弗吉尼亚经济峰会暨国际贸易论坛在里士满举行",
+              "body": "美国东部时间12月4日9:00–14:00，2026弗吉尼亚经济峰会暨国际贸易论坛将聚焦全球供应链选址、航空国防制造及“蓝图2035”区域贸易合作。",
+              "sourceName": "VMA",
+              "sourceURL": "https://members.vamanufacturers.com/calendar/Details/2026-virginia-economic-summit-and-forum-on-international-trade-1988865?sourceTypeId=Website"
+            },
+            {
+              "title": "中国中东部大范围雨雪天气明日正式上线",
+              "body": "据中国天气网预报，12月4日起我国中东部地区将迎来新一轮大范围雨雪降温过程，天津午后转小雨伴4–5级风，华北与东北需提前防范道路湿滑。",
+              "sourceName": "中国天气网",
+              "sourceURL": "https://www.weather.com.cn/weather40d/101020100.shtml"
+            },
+            {
+              "title": "国际经济预测与数据分析大会论文截稿节点",
+              "body": "2026国际经济预测与数据分析大会（ICEFDA）明日迎来最终论文提交截止日期，聚焦AI机器学习在宏观经济预测与金融风控中的前沿应用。",
+              "sourceName": "ICA",
+              "sourceURL": "https://internationalconferencealerts.com/event-icefda-san-francisco-us-202612-100907895"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・周末生活・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明日东京/大阪/福冈全线晴朗，上海多云天津午后转雨",
+              "body": "12月4日日本四大都市圈天气晴朗、降水概率仅10%，羽田/成田/关西/福冈机场起降条件极佳；上海全天多云（18–20℃）准点率稳健，飞往天津航班须留意午后转小雨伴4–5级大风。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "北海道日本海侧湿雪持续至明晨，新千岁航班留意除冰提示",
+              "body": "Weathernews 12月3日傍晚发布提醒，北海道日本海侧及鄂霍次克海沿岸湿雪将持续至明日清晨，经新千岁或旭川转机前往雪场的旅客请预留充足中转时间。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "熊本M4.5地震未影响九州交通干线，福冈/熊本往返正常",
+              "body": "今日13:07熊本发生M4.5级（震度4）地震后，福冈及周边机场、新干线运行平稳正常，明日九州全境转晴气温回升至18℃，周末赴九州观光不受影响。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            },
+            {
+              "title": "日本租车事故同比增50%，自驾游须警惕冬季路面与交规差异",
+              "body": "日本国土交通省通报外国游客租车事故激增50%，近期计划在北海道、东北或关西租车自驾赏灯的旅客，务必确认雪胎配置并熟悉“止まれ”一时停止等本地交规。",
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/defense-security/20261202-361768/"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食与特展推荐（周四特辑）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【东京周末】芝公园圣诞市集明日开幕 & 周六晚19:00台场彩虹烟火",
+              "body": "12月4日起芝公园东京铁塔下圣诞市集正式营业，搭配丸之内行幸通15间哈利波特主题木屋市集与惠比寿巴卡拉水晶灯饰；周六（12/5）19:00台场冬季彩虹烟火准时绽放，适合约上朋友夜游晚餐。",
+              "sourceName": "LIVE JAPAN",
+              "sourceURL": "https://livejapan.com/zh-tw/article-a0005572/"
+            },
+            {
+              "title": "【关西与北海道】大阪天芝德式热红酒市集 & 札幌大通公园圣诞市集",
+              "body": "大阪天王寺天芝公园圣诞市集（免费入场）供应现烤香肠、动物造型热可可与阿倍野夜景；若在北海道，札幌大通公园2丁目正举办正宗慕尼黑风情圣诞市集并同步联动白色灯树节。",
+              "sourceName": "LIVE JAPAN",
+              "sourceURL": "https://livejapan.com/zh-tw/article-a0005572/"
+            },
+            {
+              "title": "【名馆最后冲刺】东博《大德寺》与奈良大和文华馆本周末12/6闭幕",
+              "body": "东京国立博物馆《大德寺》特展及奈良大和文华馆《杭州与吴越国》特展均将在本周日（12月6日）正式收官；东博《歌川广重》与京瓷美术馆《禅与吉卜力》则展至12月20日。",
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/"
+            },
+            {
+              "title": "【上海与天津周末】上博东馆《八大山人》水墨大展 & 天博织锦展倒计时",
+              "body": "周末上海偏暖（20–26℃），推荐打卡上海博物馆东馆《大音希声——八大山人的艺术世界》配周边暖冬本帮菜；天津周末可抓紧最后几天逛天津博物馆《指间经纬——南方少数民族织锦展》（至12/9）。",
+              "sourceName": "上观新闻",
+              "sourceURL": "https://www.jfdaily.com/sgh/detail?id=4102106"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬暖か（ふゆあたたか / Fuyu-atataka）・冬日和暖",
+              "body": "俳句中的初冬季语，指在寒冷的冬日里意外出现的阳光明媚、温暖如春的天气。正如今日日本北陆测出21.5℃、本周末上海与福冈直逼24–26℃的反常暖意，这种“冬日小阳春”最适合轻装出门晒太阳、逛市集或看一场冬日烟火。",
+              "sourceName": "日本岁时记",
+              "sourceURL": "https://weathernews.jp/news/202612/030191/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "12月3日的新闻里满是时代的交接与告别：96岁的巴菲特与93岁的迈克尔·凯恩同日谢幕，留下跨世纪的投资与光影传奇；另一边，尼康Z70以4100万像素和120张连拍刷新APS-C上限，Guardant与D3 Bio也在肺癌一线靶向赛道加速奔跑。再撑一天就迎周末，明晚芝公园圣诞市集开幕、周六台场烟火绽放，东博与大和文华馆特展也只剩最后三天——趁着这波罕见的「冬暖か」好天气，周末一定要出门走走。"
+      }
+    }
+  ]
+}
