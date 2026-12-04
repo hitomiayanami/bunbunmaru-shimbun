@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-04",
+  "editionTitle": "2026年12月4日（金）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 25/18℃ 小雨(AQI 137) ｜ 天津 3/2℃ 小雨转阴(AQI 87) ｜ 东京 17/6℃ 晴(AQI 45) ｜ 大阪 17/8℃ 晴(AQI 160)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/05)还有 1 天 ｜ 🇨🇳 今日收官！撑完今天迎周末双休（本周无调休） ｜ 🇯🇵 本日最終日！明日からは週末の二連休"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 28 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 28 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 161.08 ｜ CNY/JPY 24.18 ｜ USD/CNY 6.66（12/04 18:30 JST 实时参考）"
+    },
+    {
+      "label": "亚太收盘",
+      "value": "日经225 59,944.73 (▼2.70%) ｜ 上证 3,618.69 (▼1.24%) ｜ 深成 10,701.06 (▼3.03%) ｜ 韩国KOSPI 5,241.55 (▼5.01%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 51,156.87 (▼0.20%) ｜ 标普500 7,405.98 (▲0.06%) ｜ 纳斯达克 24,773.02 (▲0.34%)（12/03 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月5日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌧️ 小雨 25 / 18℃",
+      "meta": "风力<3级｜暂无预警｜过敏极不易发｜US AQI 137（敏感不健康・PM2.5）",
+      "advice": "穿衣：薄外套+长袖并备雨伞，体感偏暖湿",
+      "url": "https://www.weather.com.cn/weather/101020100.shtml"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "🌧️ 小雨转阴 3 / 2℃",
+      "meta": "风力4-5转3-4级｜暂无预警｜过敏极低｜US AQI 87（中等・PM2.5）",
+      "advice": "穿衣：防风羽绒服+围巾+雨伞，湿冷严寒",
+      "url": "https://www.weather.com.cn/weather/101030100.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "☀️ 晴朗偏暖 17 / 6℃",
+      "meta": "降水10%｜暂无警报｜非飞散期｜US AQI 45（优・PM2.5）",
+      "advice": "穿衣：轻夹克/风衣，午后不用穿大衣宜赏灯",
+      "url": "https://www.toshin.com/weather/forecast90days?id=56681"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "☀️ 晴天 17 / 8℃",
+      "meta": "降水20%｜暂无警报｜非飞散期｜US AQI 160（不健康・PM2.5）",
+      "advice": "穿衣：长袖+薄外套，敏感人群外出宜戴口罩",
+      "url": "https://japantravel.navitime.com/zh-tw/area/jp/weather/A05270001/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "⛅ 晴间多云 18 / 6℃",
+      "meta": "降水10%→40%｜暂无警报｜非飞散期｜US AQI 104（敏感不健康・PM2.5）",
+      "advice": "穿衣：轻薄外套，午后云量略增注意空气防护",
+      "url": "https://weathernews.jp/onebox/tenki/aichi/23100/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "☁️ 阴天 21 / 14℃",
+      "meta": "降水40%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：薄长袖+防风外套并备伞，午后易有雨",
+      "url": "https://weathernews.jp/onebox/tenki/fukuoka/40130/week.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬季点灯・雪场雪况・温泉季（12月轮换）",
+    "body": "明日（12/5）西・东日本迎来“无需穿大衣”的冬日晴暖峰值，东京/大阪最高17℃、福冈冲上21℃，极利于周末逛六本木之丘榉坂灯饰、芝公园圣诞市集与台场彩虹烟火（19:00），但日本海侧及九州北部午后转雨须备伞；北海道明日清晨湿雪渐止。中国方面，今日至12月8日中东部大范围雨雪冰冻正自北向南铺展，天津湿冷仅3℃，南方周末先暖后急转，赏灯夜游注意冷暖切换。",
+    "sources": [
+      {
+        "name": "Weathernews",
+        "url": "https://weathernews.jp/news/202612/040151/"
+      },
+      {
+        "name": "中国天气网",
+        "url": "http://news.weather.com.cn/2026/12/4880691.shtml"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2026年第十三个“国家宪法日”，央视今晚揭晓年度法治人物",
+              "body": "12月4日迎来我国第十三个国家宪法日，由中央宣传部、司法部、全国普法办与中央广播电视总台联合制作的《宪法的精神 法治的力量——2026年度法治人物》发布盛典今晚播出，现场揭晓10位年度法治人物及5位致敬英雄。",
+              "sourceName": "人民网",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1204/c164113-40845489.html"
+            },
+            {
+              "title": "彭博：中国2027年经济工作或优先“科技自主”而非强刺激内需",
+              "body": "彭博社12月4日分析称，随着美国收紧对华先进AI芯片出口限制，即将召开的中央政治局会议与中央经济工作会议预计将2027年工作重心进一步向供应链自主可控倾斜，多家投行预测明年GDP目标将设在4.5%左右。",
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261204-10103290"
+            },
+            {
+              "title": "央行今日开展8000亿元3个月期买断式逆回购操作",
+              "body": "为保持年末银行体系流动性充裕，中国人民银行12月4日以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日。",
+              "sourceName": "群益期货",
+              "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/GlobalArticle?ContentId=C26120400240"
+            },
+            {
+              "title": "国家发改委向民企集中推介46个项目，总投资达901亿元",
+              "body": "国家发改委民营局近日围绕农业、水利、市政、交通与能源等领域公开推介46个重点项目，预计总投资901亿元并计划引入民间资本88亿元，同时建立“储备—推介—调度—服务—落地”闭环工作机制。",
+              "sourceName": "群益期货",
+              "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/GlobalArticle?ContentId=C26120400240"
+            },
+            {
+              "title": "外交部介绍中老铁路通车五周年“硬联通”“软联通”双跃升",
+              "body": "中国外交部12月4日发布消息回顾中老铁路通车五周年成果，指出五年来跨境客货运输量质齐升，区域互联互通与通关便利化持续扩能增效，成为共建“一带一路”标志性示范工程。",
+              "sourceName": "搜狐新闻",
+              "sourceURL": "https://m.sohu.com/a/1110149194_121107000"
+            },
+            {
+              "title": "11月新能源新势力洗牌：小鹏首破6万辆、小米连两月破5万",
+              "body": "12月4日行业统计显示，11月造车新势力年终冲刺发力，零跑稳居高位、小鹏首次突破6万辆、小米汽车连续两个月交付破5万辆，理想环比大增超50%，前十强月销门槛已抬升至3万辆。",
+              "sourceName": "新浪汽车",
+              "sourceURL": "https://auto.sina.cn/2026-12-04/detail-inkaycth9778693.d.html?vt=4"
+            },
+            {
+              "title": "今起至12月8日中东部迎大范围雨雪冰冻，南方周末先暖后剧降",
+              "body": "中国天气网12月4日提醒，今日至8日我国中东部将现大范围雨雪冰冻天气，华北、黄淮及江淮多地气温骤降；而江南、华南本周末最高气温冲至25—30℃后亦将迎来显著冷暖急转。",
+              "sourceName": "中国天气网",
+              "sourceURL": "http://news.weather.com.cn/2026/12/4880691.shtml"
+            },
+            {
+              "title": "A股12月4日全线下挫，沪指跌1.24%收3,618.69点、深成跌3.03%",
+              "body": "受亚太科技与AI板块集体回调拖累，12月4日A股承压下行，上证指数跌1.24%报3,618.69点，深证成指大跌3.03%报10,701.06点，抗量子密码及部分防御性板块相对抗跌。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/000001:SHA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本要闻与全球政经",
+      "sections": [
+        {
+          "title": "日本要闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225暴跌1,665点失守6万大关，AI与半导体权重股遭集中抛售",
+              "body": "12月4日东京股市受美国AI产业链波动及OpenAI相关报道冲击大幅跳水，日经平均股价收报59,944.73点（-2.70%），时隔多日失守6万点关口，软银集团、铠侠与东京电子等核心科技股领跌。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202612041211"
+            },
+            {
+              "title": "高市早苗政府拍板强化各省厅基金治理，长期滞留资金将收归国库",
+              "body": "日本政府12月4日召开第6次行政改革推进会议，正式决定加强各省厅所管基金的透明化与合规管理，明确长期滞留未使用资金须返还国库；高市早苗首相强调这是推进“负责任的积极财政”的必要前提。",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/FNN/1165206"
+            },
+            {
+              "title": "自民党外国人政策本部审议特定技能与育成就劳制度改定案",
+              "body": "自民党外国人政策本部与法务部会通报已批准《特定技能・育成就劳制度》分野别运用方针改定案，新增航空领域并把部分名额调配至紧缺的看护分野，同时推进“高度人才积分制”严格化审查。",
+              "sourceName": "自由民主党",
+              "sourceURL": "https://www.jimin.jp/news/information/214773.html"
+            },
+            {
+              "title": "国民民主党浅野哲因议员会馆政治资金派对风波辞去全部党职",
+              "body": "国民民主党干事长榛叶贺津也12月4日在例行记者会上通报，众议员浅野哲因涉电机联合劳组在众议院议员会馆内举办政治资金派对，已于今日中午主动提出辞去党副代表及税调会长等全部党职。",
+              "sourceName": "国民民主党",
+              "sourceURL": "https://new-kokumin.jp/news/business/20261204_1"
+            },
+            {
+              "title": "日本流感患者数连续6周攀升创本季新高，下周天气痛预警连发",
+              "body": "Weathernews 12月4日援引最新疫情通报称，日本全国流感患者数已连续6周增加并刷新本季最高纪录；同时受锋面波动影响，东京等地周末至下周初持续发布“天气痛”警戒提示。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/040161/"
+            },
+            {
+              "title": "日本44家企业联手推进国产多模态AI模型“FRONTia”亮相横滨",
+              "body": "12月4日在横滨太平洋会展中心“国际图像技术展2026”上，SB Intuitions CEO井尻善久发表特别演讲，介绍由索尼、软银、NEC、本田等44家日本企业出资推进的国产基础模型“FRONTia”。",
+              "sourceName": "note / Adcom Media",
+              "sourceURL": "https://note.com/adcommedia/n/nfae77730fa39?hl=en"
+            },
+            {
+              "title": "大阪海游馆12月7日起公开展示4头美国阿拉斯加获救海獭",
+              "body": "《科学新闻》12月4日报道，大阪海游馆作为日本首家通过美国农业部饲养认证的设施，将从12月7日起正式展出由阿拉斯加海洋生态中心（ASLC）托付的4头无法放归野外的保护海獭。",
+              "sourceName": "科学新闻",
+              "sourceURL": "https://sci-news.co.jp/column/11662/"
+            }
+          ]
+        },
+        {
+          "title": "全球政治要闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "胡塞武装袭击沙特海军基地致叙利亚海军司令等4名高官死亡",
+              "body": "也门胡塞武装袭击沙特海军基地，导致包括叙利亚海军司令在内的4名叙利亚高级军官身亡、7人受伤，叙利亚国防部首次正式承认叙军驻扎沙特；沙特防空系统另在利雅得市中心上空拦截导弹致4伤。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "俄军弹道导弹击中基辅购物中心，已致4人死亡26人受伤",
+              "body": "据最新战报通报，一枚俄罗斯弹道导弹击中乌克兰首都基辅市一处购物中心并引发严重损毁，截至目前事件已造成4人死亡、26人受伤，当地紧急救援部门仍在现场搜救。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "伊朗强硬警告美以勿再发动袭击，重申霍尔木兹海峡封锁条件",
+              "body": "面对美国与以色列近期发出的军事警告，伊朗方面12月4日强硬回应称若遭新袭击将采取果断反制，并重申霍尔木兹海峡通行条件及要求美西方解冻其海外资产的立场。",
+              "sourceName": "The Daily Star",
+              "sourceURL": "https://www.thedailystar.net/news/world/news/iran-warns-us-israel-against-new-attacks-after-trump-netanyahu-threats-4312506"
+            },
+            {
+              "title": "尼泊尔政府正式宣告8月尼藏特大洪水3,915名失踪人员遇难",
+              "body": "尼泊尔政府正式发布公告，将2026年8月尼泊尔—西藏跨境特大洪水及泥石流灾害中失踪的3,915人正式宣告遇难，成为今年南亚地区最惨重的自然灾害善后定案。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "瑞典大选后乌尔夫·克里斯特松再度组阁，组建中右翼少数派政府",
+              "body": "瑞典议会大选尘埃落定，温和联合党党首乌尔夫·克里斯特松正式完成组阁并继续领导中右翼少数派联合政府，重点聚焦能源安全、防务预算与北欧区域合作议程。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技与医药IVD",
+      "sections": [
+        {
+          "title": "全球经济与科技",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美NSA警示AI加密破解风险引爆网安股暴涨，道指七连涨止步",
+              "body": "美国国家安全局（NSA）指出AI迅速演进正加剧企业与基础设施网络安全风险，刺激CrowdStrike等网安板块逆势大涨；受能源与部分科技股拖累，道指12月3日微跌0.20%止步七连涨，纳指则微升0.34%。",
+              "sourceName": "Yahoo Finance Japan",
+              "sourceURL": "https://finance.yahoo.co.jp/news/detail/fa5241b1439e86dcedd523694f147931f4cc8ff5"
+            },
+            {
+              "title": "韩国KOSPI单日暴跌5.01%，下周聚焦FOMC、美11月CPI与博通财报",
+              "body": "12月4日亚洲市场风声鹤唳，韩国KOSPI指数重挫5.01%收报5,241.55点；外媒指出下周全球市场将迎来美联储FOMC议息会议、美国11月CPI通胀数据及芯片巨头博通财报三大重磅考验。",
+              "sourceName": "外媒汇兑 / Gaitame",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/04/172827"
+            },
+            {
+              "title": "全球加快后量子密码迁移：中国启动NGCC算法征集，美欧划定时间表",
+              "body": "应对量子计算潜在破译威胁，美国已要求国安系统新购设备自2027年起支持后量子密码算法，欧盟规划2030年底完成高风险迁移，中国亦正式启动新一代商用密码算法（NGCC）全球征集。",
+              "sourceName": "群益期货",
+              "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/GlobalArticle?ContentId=C26120400240"
+            },
+            {
+              "title": "日本TBS控股上调期末分红20日元，IDHD医疗数据技术获美专利",
+              "body": "日本市场今日不乏亮点：TBS控股（9401）宣布上调本财年期末分红20日元并扩大股票回购规模；IDHD（4709）医疗数据管理技术正式获得美国专利授权，带动个股逆势走强。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202612041211"
+            }
+          ]
+        },
+        {
+          "title": "医药、IVD与生物科技（含NSCLC前沿）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "重磅！小野药品VELEXBRU（tirabrutinib）获FDA批准用于PCNSL",
+              "body": "12月4日小野药品工业与Deciphera宣布，FDA正式批准BTK抑制剂VELEXBRU用于复发或难治性原发性中枢神经系统淋巴瘤（PCNSL）；PROSPECT II期临床ORR达68%、CR达45%，成美首款获批该适应症的BTK抑制剂。",
+              "sourceName": "Ono Pharmaceutical",
+              "sourceURL": "https://www.ono-pharma.com/en/news/20261204.html"
+            },
+            {
+              "title": "第67届日本肺癌学会年会今日（12/4）在神户召开“临床需求实验室”",
+              "body": "第67届日本肺癌学会（JLCS）年会于12月4日在神户波多比亚酒店举办特别企划“Clinical Needs Lab”，现场聚焦全国临床一线亟待解决的肺癌早筛、精准伴随诊断与医疗器械创新转化需求。",
+              "sourceName": "Med-Device Japan",
+              "sourceURL": "https://www.med-device.jp/en/event/7014/"
+            },
+            {
+              "title": "Eikon Therapeutics首席医学官今日举办NSCLC治疗格局KOL专题研讨",
+              "body": "美国临床后期生物药企Eikon Therapeutics（Nasdaq: EIKN）首席医学官Roy Baynes博士于美东时间12月4日8:30出席美银主持的KOL专题会，深入剖析非小细胞肺癌（NSCLC）当前治疗格局与在研管线演进。",
+              "sourceName": "National Law Review",
+              "sourceURL": "https://natlawreview.com/press-releases/eikon-therapeutics-participate-kol-event-current-non-small-cell-lung-cancer"
+            },
+            {
+              "title": "Moleculin关键MIRACLE试验：FLT3突变AML单周期完全缓解率38%",
+              "body": "生物制药公司Moleculin Biotech披露关键性MIRACLE II/III期试验积极数据，针对FLT3突变急性髓系白血病（AML）患者单周期治疗即实现38%（n=8）完全缓解，并将于今日美东14:00召开分析师与投资者日。",
+              "sourceName": "GlobeNewswire",
+              "sourceURL": "https://www.globenewswire.com/news-release/2026/12/03/3414737/0/en/moleculin-reports-complete-remissions-of-38-n-8-flt3-mutated-aml-subjects-after-a-single-cycle-in-pivotal-miracle-trial.html"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊精选（Nature Medicine / 临床医学）",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "《Nature Medicine》：MD安德森癌症中心验证NK细胞联合西妥昔单抗清除结直肠癌MRD",
+              "body": "12月4日国内医药媒体重点编译《Nature Medicine》最新刊发的美国MD安德森癌症中心Ib期临床成果：针对根治术后影像学阴性但外周血ctDNA仍呈阳性的分子残留病灶（MRD）高复发风险结直肠癌患者，创新性采用脐带血来源自然杀伤（NK）免疫细胞联合靶向药西妥昔单抗，展现出强劲的MRD清除与抗癌潜力，为实体瘤术后基于ctDNA指导的精准免疫干预提供全新循证思路。",
+              "sourceName": "医麦客 / Nature Medicine",
+              "sourceURL": "https://m.sohu.com/a/1110101821_120088173"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜影像器材・社交热议与明日大事",
+      "sections": [
+        {
+          "title": "相机与摄影器材速递",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "菲律宾Photolympics 2026今日开赛，理光GR/富士/尼康/索尼等六大厂同台",
+              "body": "东南亚大型摄影赛事Photolympics 2026于12月4日正式拉开帷幕，理光GR、佳能、富士胶片、尼康、索尼与松下Lumix六大影像品牌联合开设实拍体验与街头人文挑战赛，成为年末胶片与微单玩家交流盛会。",
+              "sourceName": "CameraHaus",
+              "sourceURL": "https://camerahaus.com/blogs/events/photolympics-2026-brand-launch-announcement"
+            },
+            {
+              "title": "横滨“国际图像技术展2026”聚焦AI视觉与多模态成像落地",
+              "body": "12月4日在横滨太平洋会展中心举行的“国际图像技术展2026”汇聚机器视觉、光学传感与生成式图像前沿成果，日本国产基础模型FRONTia的多模态视觉生成应用成为全场关注焦点。",
+              "sourceName": "note / Adcom Media",
+              "sourceURL": "https://note.com/adcommedia/n/nfae77730fa39?hl=en"
+            }
+          ]
+        },
+        {
+          "title": "日本 / 全球社交与文化热议",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“明天西・东日本不用穿大衣”登上日本天气热搜，反常冬暖引热议",
+              "body": "Weathernews 12月4日傍晚发布的“12月5日西・东日本无需穿大衣（コート要らずの暖かさ）”预报在X与Yahoo!新闻迅速发酵，网友纷纷晒出12月仍可轻装赏红叶与逛圣诞市集的罕见体验，同时相互提醒应对昼夜温差。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/040151/"
+            },
+            {
+              "title": "大阪海游馆即将迎来4只阿拉斯加海獭，日本海洋馆萌物话题升温",
+              "body": "随着鸟羽水族馆此前仅存两头海獭之一于上月离世，日本民众对“海獭珍稀化”颇为惋惜；今日大阪海游馆官宣12月7日起展出4只获救阿拉斯加海獭，迅速成为日本社交平台周末打卡热门话题。",
+              "sourceName": "科学新闻",
+              "sourceURL": "https://sci-news.co.jp/column/11662/"
+            }
+          ]
+        },
+        {
+          "title": "明日大事预告（2026年12月5日・土曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇯🇵 东京台场冬季彩虹烟火（19:00 JST）& 大相扑一月场所公开发售",
+              "body": "明日19:00台场海滨公园将准时燃放冬季彩虹烟火，自由女神像与彩虹大桥同框夜景绝佳；同日上午10:00起，2027年1月东京大相扑初场所门票正式面向公众发售。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E5%B9%B4-12-%E6%9C%88%E4%B8%9C%E4%BA%AC%E6%B4%BB%E5%8A%A8/"
+            },
+            {
+              "title": "🇯🇵 京都岚山“光之幻想列车”临时加开 & 涩谷ANTENA专场演出",
+              "body": "嵯峨野观光铁道明日（12/5—6）临时加开夜间点灯专列“光之幻想列车”，穿梭枫叶与光影溪谷；东京Tower Records涩谷店B1F将于明日17:30举办摇滚乐队ANTENA专场演唱会。",
+              "sourceName": "乐吃购 / Shazam",
+              "sourceURL": "https://osaka.letsgojp.com/archives/288195/"
+            },
+            {
+              "title": "🇯🇵 舞台剧《魔法使的约定》5周年交响音乐会 & 大阪PACFES vol.12",
+              "body": "人气IP舞台剧《魔法使的约定》5周年纪念交响音乐会明日18:00 JST鸣奏，由大管弦乐团现场演绎经典曲目；大阪明日13:00起亦将迎来音乐节PACFES vol.12热力开唱。",
+              "sourceName": "Dwango Ticket",
+              "sourceURL": "https://dwango-ticket.jp/project/JAfrPwamY9"
+            },
+            {
+              "title": "🇭🇰 Stray Kids世界巡演香港站明日17:00启德主场馆震撼开唱",
+              "body": "韩国人气男团Stray Kids World Tour《RUN IT HONG KONG》将于2026年12月5日17:00在香港全新地标启德体育园主场馆举行，预计吸引数万名海内外乐迷赴港观演。",
+              "sourceName": "启德体育园",
+              "sourceURL": "https://www.kaitaksportspark.com.hk/tc/events-tickets/stray-kids-world-tour-run-it-hong-kong"
+            },
+            {
+              "title": "🇰🇷 首尔MBC《Show! Music Core》ILLIT特别MC & 粉丝见面会",
+              "body": "女团ILLIT成员明日将担任韩国MBC《Show! Music Core》特别MC，并于节目结束后在首尔举办限定粉丝见面会，与全球粉丝近距离互动。",
+              "sourceName": "Weverse",
+              "sourceURL": "https://weverse.io/illit/notice/41561"
+            },
+            {
+              "title": "🇺🇸 电音制作人John Summit奥克兰体育馆（Oakland Arena）专场演出",
+              "body": "格莱美提名电音制作人John Summit明日将在美国加州奥克兰体育馆举办大型专场视听演出，成为北美本周末最受瞩目的电子音乐现场之一。",
+              "sourceName": "Shazam",
+              "sourceURL": "https://www.shazam.com/zh-tw/event/649d35a6-70b4-4103-91f1-6947dd149dc0"
+            },
+            {
+              "title": "🇯🇵 惠比寿巴卡拉水晶灯饰 & 新宿LUMINE 1屋顶市集周末迎客",
+              "body": "惠比寿花园广场Baccarat《Eternal Lights》水晶灯饰与圣诞市集明日全天开放；新宿LUMINE 1屋顶L Terrace圣诞市集亦迎来首个完整周末，主打热红酒与纽约芝士蛋糕。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E4%B8%9C%E4%BA%AC%E5%9C%A3%E8%AA%95%E5%B8%82%E9%9B%86/"
+            },
+            {
+              "title": "🇨🇳 上海中国电影120周年大展 & 世界技能博物馆AI特展周末开放",
+              "body": "明日上海电影博物馆《到上海去——纪念中国电影诞生120周年特展》正常开放迎客；杨浦滨江世界技能博物馆“人工智能：打开新世界的技能”互动科普展周末免费预约参观。",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・周末生活・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明日东京/大阪晴朗无雨，上海小雨、天津湿冷大风须留余量",
+              "body": "12月5日羽田/成田/关西机场能见度极佳、降水概率仅10%–20%，起降极为稳健；福冈午后降水概率升至40%；国内方面上海全天小雨（18–25℃）、天津小雨伴4–5级大风，出行宜预留机场地面交通时间。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/040151/"
+            },
+            {
+              "title": "北海道明日清晨湿雪渐止，新千岁航班早班机留意除冰延误",
+              "body": "Weathernews预报显示，北海道今夜至明日清晨仍有湿雪并伴随路面湿滑积雪，明日午后降雪区域逐步缩小，搭乘新千岁或旭川早班机转乘的旅客建议提前核对航司动态。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/040151/"
+            },
+            {
+              "title": "日本流感连续6周增加创本季新高，中日往返旅客建议备齐口罩",
+              "body": "受日本流感患者连续6周攀升且本周末大阪（AQI 160）/上海（AQI 137）PM2.5偏高影响，乘坐密闭机舱或新干线长途出行的旅客务必佩戴高防护口罩并注意勤洗手。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/040161/"
+            },
+            {
+              "title": "横滨红砖仓库圣诞市集明起延长至22:00，当日门票仅收现金",
+              "body": "计划周末前往横滨红砖仓库逛圣诞市集（含宝可梦30周年纪念灯饰）的游客注意：12月5日起营业延长至22:00，但现场当日普通门票仅支持现金支付（2号馆1楼设有ATM）。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E4%B8%9C%E4%BA%AC%E5%9C%A3%E8%AA%95%E5%B8%82%E9%9B%86/"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食与特展推荐（周五特辑）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【东京市集与灯饰】新丰洲/芝公园双主场 + 六本木榉坂“SNOW & BLUE”",
+              "body": "2026东京圣诞市集移师新丰洲与芝公园双主场（芝公园今日开幕，14米圣诞金字塔与东京塔同框，热红酒与德式烤肠飘香）；六本木之丘市集免费入场，17:00–22:00榉坂蓝白灯海准时点亮。",
+              "sourceName": "Japan Pro",
+              "sourceURL": "https://www.thejapanpro.com/blog/zh/2026-%E4%B8%9C%E4%BA%AC%E5%9C%A3%E8%AA%95%E5%B8%82%E9%9B%86/"
+            },
+            {
+              "title": "【日本国立名馆】东博《歌川广重》& 西洋美术馆泰特《透纳展》",
+              "body": "上野公园文化周末一站打卡：东京国立博物馆《歌川广重 江戸のベストアングル》（至12/20）与国立西洋美术馆《泰特美术馆 透纳展》（周五/六延时闭馆至20:00）联袂展出，出馆即可步行逛上野免费圣诞降临市集。",
+              "sourceName": "东京国立博物馆 / 国立西洋美术馆",
+              "sourceURL": "https://www.tnm.jp/modules/r_free_page/index.php?id=1255"
+            },
+            {
+              "title": "【东北与关西】仙台圣诞市集今日开幕 & 大阪国立国际美术馆冬日特展",
+              "body": "东北仙台圣诞市集今日（12/4）同步启幕（免费入场），配一碗热气腾腾的仙台牛舌汤最惬意；关西方面，大阪国立国际美术馆《コトバの重なる場所》特展正热展中，可顺道游览中之岛光之文艺复兴灯海。",
+              "sourceName": "Tokyo Art Beat / Japan Pro",
+              "sourceURL": "https://www.tokyoartbeat.com/articles/-/best-exhibitions-starting-in-december-2026-202611"
+            },
+            {
+              "title": "【上海周末展味】上海电影博物馆120周年大展 & 世技馆免费AI科普展",
+              "body": "上海明起小雨微暖（18–25℃），适合室内看展：徐汇区上海电影博物馆《到上海去——纪念中国电影诞生120周年特展》近八成展品首秀（可顺道品尝周边老字号本帮热菜），杨浦世界技能博物馆AI科普展免费开放。",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            },
+            {
+              "title": "【上海近郊与京津】金山区博物馆宋画大展 & 天津3℃暖胃砂锅炖菜",
+              "body": "上海金山区博物馆正呈现《中国历代绘画大系》306件（套）宋代绘画珍品图像；天津周末仅2–3℃湿冷有雨，极宜约上亲友围炉品尝津味砂锅炖菜或铜锅涮肉，并抓紧参观天津博物馆南方少数民族织锦展。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261201A09EFM00"
+            },
+            {
+              "title": "【上海预告与周末夜宵】浦东美术馆声音剧场月内启幕 & 豫园冬夜美食",
+              "body": "浦东美术馆本月（12/18起）将推出瑞士声音艺术家迪米特里·德·佩罗全球最大规模个展《声音剧场》；本周末夜游外滩或豫园，来一碗热腾腾的蟹粉小笼与酒酿圆子最解湿暖微雨。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261201A09EFM00"
+            },
+            {
+              "title": "【关西与京都夜游】大阪天王寺天芝德式市集 & 岚山光之幻想列车",
+              "body": "周末在关西可白天逛大阪国立国际美术馆，傍晚前往天王寺天芝公园圣诞市集品尝现烤德式香肠与热可可；或赴京都搭乘明日临时加开的嵯峨野“光之幻想列车”，沉浸式打卡夜间红叶光影溪谷。",
+              "sourceName": "乐吃购日本",
+              "sourceURL": "https://osaka.letsgojp.com/archives/288195/"
+            },
+            {
+              "title": "【沪津双城文艺】上海琉璃艺术博物馆25周年展 & 天津冬夜暖锅地图",
+              "body": "上海琉璃艺术博物馆正举行《璃光共曜廿五载》现代玻璃艺术联展，适合雨天静心赏艺；天津本周末气温仅2–3℃并伴小雨大风，下班后约上好友打卡津味铜锅涮羊肉或老字号砂锅炖菜最驱寒。",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "小春日和（こはるびより / Koharu-biyori）・小阳春晴日",
+              "body": "日本岁时记中极具诗意的初冬季语，专指农历十月至仲冬寒流间隙里，阳光温和、风轻云淡宛如春日的晴朗好天气。恰逢明日东京、大阪齐现17℃且不用穿大衣的暖阳，无论傍晚去台场看冬日彩虹烟火，还是在六本木榉坂点亮前喝一杯热红酒，都是今年十二月最温柔的周末开场。",
+              "sourceName": "日本岁时记",
+              "sourceURL": "https://weathernews.jp/news/202612/040151/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "12月4日是本周最后一个工作日：资本市场上，日经225失守6万点、韩国KOSPI重挫5%，AI板块的剧烈波动提醒我们年末波动率正在放大；但在实验室与临床一线，小野药品VELEXBRU获FDA批准改写PCNSL治疗空白，MD安德森《Nature Medicine》用NK细胞清扫ctDNA阳性MRD的探索也令人振奋。撑完今天就是双休，不管是在上海听雨看电影120周年展，还是在东京趁着“小春日和”去芝公园与台场看烟火，周末记得好好犒劳自己！"
+      }
+    }
+  ]
+}
