@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-05",
+  "editionTitle": "2026年12月5日（土）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 27/17℃ 多云夜降温(AQI 137) ｜ 天津 3/1℃ 雨夹雪(AQI 87) ｜ 东京 16/9℃ 阴有雨(AQI 45) ｜ 大阪 21/15℃ 有雨(AQI 160)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距下个周末(12/12)还有 7 天 ｜ 🇨🇳 🎉 周六愉快！尽情享受今日与明日双休 ｜ 🇯🇵 🎉 素敵な週末を！今夜はゆっくり羽を伸ばしましょう"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 27 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 27 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 160.72 ｜ CNY/JPY 24.09 ｜ USD/CNY 6.67（12/05 18:50 JST 实时参考）"
+    },
+    {
+      "label": "亚太前收",
+      "value": "日经225 59,944.73 (▼2.70%) ｜ 上证 3,618.69 (▼1.24%) ｜ 深成 10,701.06 (▼3.03%) ｜ 韩国KOSPI 5,241.55 (▼5.01%)"
+    },
+    {
+      "label": "美股收盘",
+      "value": "道琼斯 50,760.79 (▼0.77%) ｜ 标普500 7,297.07 (▼1.47%) ｜ 纳斯达克 24,186.78 (▼2.37%)（12/04 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月6日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "⛅ 多云夜转冷 27 / 17℃",
+      "meta": "风力<3级｜暂无预警｜过敏极不易发｜US AQI 137（敏感不健康・PM2.5）",
+      "advice": "穿衣：白天薄长袖/外套，夜间冷空气抵沪须添衣",
+      "url": "https://www.info.gov.hk/gia/wr/202612/05/P2026120500303.htm"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "🌨️ 小雨转雨夹雪 3 / 1℃",
+      "meta": "东北风3-4级｜暂无预警｜过敏极低｜US AQI 87（中等・PM2.5）",
+      "advice": "穿衣：防风羽绒服+防水防滑鞋+伞，体感0℃上下",
+      "url": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkauhky9255154.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌦️ 阴有时有雨 16 / 9℃",
+      "meta": "降水80%｜暂无警报｜非飞散期｜US AQI 45（优・PM2.5）",
+      "advice": "穿衣：防风外套+雨伞，全天多雨宜室内观展",
+      "url": "https://weathernews.jp/onebox/tenki/tokyo/13100/week.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌧️ 雨有时止 21 / 15℃",
+      "meta": "降水90%｜暂无警报｜非飞散期｜US AQI 160（不健康・PM2.5）",
+      "advice": "穿衣：薄外套+雨具，气温反常偏暖但全天多雨",
+      "url": "https://weathernews.jp/onebox/tenki/osaka/27203/week.html"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "🌦️ 阴有时有雨 19 / 12℃",
+      "meta": "降水90%→80%｜暂无警报｜非飞散期｜US AQI 104（敏感不健康・PM2.5）",
+      "advice": "穿衣：轻薄防雨外套+伞，体感偏暖湿",
+      "url": "https://weathernews.jp/onebox/tenki/aichi/23100/week.html"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌧️ 全天有雨 22 / 21℃",
+      "meta": "降水90%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：薄长袖+防水外套+伞，昼夜温差仅1℃",
+      "url": "https://weathernews.jp/onebox/tenki/fukuoka/40130/week.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬季点灯・雪场雪况・温泉季（12月轮换）",
+    "body": "今晚（12/5）日本冬夜灯火璀璨：东京台场19:00彩虹烟火与札幌大仓山冬季音乐烟火同步点亮冬空，札幌大通公园白色灯树节亦在积雪映衬下迎客；明日（12/6）受锋面影响日本四城全线转雨、大阪/福冈飙至21–22℃反常暖湿，宜转往美术馆或温泉设施。国内方面，明日上海冲上27℃有望挑战12月上旬百年高温纪录后于夜间迎冷空气降温，天津则现小雨转雨夹雪，冰火两重天出行须留意。",
+    "sources": [
+      {
+        "name": "夜景FAN",
+        "url": "https://yakei-fan.com/magazine/fireworks/hokkaido/okurayama-fuyuhanabi2026.html"
+      },
+      {
+        "name": "上观/腾讯",
+        "url": "https://news.qq.com/rain/a/20261202A0CHDZ00"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国家航天局：天问二号探测器12月5日首次成功开展小行星采样",
+              "body": "人民网12月5日电，记者从国家航天局获悉，天问二号探测器于今日对近地小行星2016HO3实施首次采样操作，成功获取到小行星样品，标志着我国深空小天体采样探测任务迈出关键一步。",
+              "sourceName": "人民网",
+              "sourceURL": "http://finance.people.com.cn/"
+            },
+            {
+              "title": "央行《大额存单管理办法》降低认购门槛，个人起点降至10万元",
+              "body": "人民网12月5日报道，中国人民银行近期发布《大额存单管理办法》，将个人投资人认购起点金额由20万元下调至10万元，机构投资人认购起点从1000万元下调至500万元，助力家庭储蓄多元化配置。",
+              "sourceName": "人民网",
+              "sourceURL": "http://finance.people.com.cn/"
+            },
+            {
+              "title": "福建宁德沈海高速福鼎段隧道货车起火，已致26人遇难10人受伤",
+              "body": "新华社及央视12月5日通报，福建宁德沈海高速福鼎段一处公路隧道零点前后发生货车起火事故，造成22人当场遇难、4人经医院抢救无效死亡，另有10人因烟雾吸入受伤住院（含2名ICU重症）。",
+              "sourceName": "Associated Press / 新华社",
+              "sourceURL": "https://www.ksat.com/news/world/2026/12/05/fire-breaks-out-in-chinese-traffic-tunnel-killing-26/"
+            },
+            {
+              "title": "东航上海—奥克兰—布宜诺斯艾利斯航线今起加密至每周四班",
+              "body": "《人民日报》12月5日报道，在“全球最长航线”开航一周年之际，东航自今日起将其加密至每周四班往返，并联合奥克兰机场发布《南向通道多方共建机制》，筹备开通上海—奥克兰—智利圣地亚哥新航线。",
+              "sourceName": "人民网",
+              "sourceURL": "http://sh.people.com.cn/BIG5/n2/2026/1205/c134768-41770574.html"
+            },
+            {
+              "title": "今起国内航线800公里以上燃油附加费上调10元至150元",
+              "body": "据国内多家航司通知，自2026年12月5日起调整国内航线旅客运输燃油附加费征收标准：800公里（含）以下航段维持每位成人80元，800公里以上航段上调10元至150元。",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8yUYqPPojw0"
+            },
+            {
+              "title": "南京大屠杀纪念馆2026年新征290件文物史料，揭批日方篡改企图",
+              "body": "《人民日报海外版》12月5日报道，侵华日军南京大屠杀遇难同胞纪念馆公布2026年新征290件（套）文物史料，含连续报道“百人斩”的日本战时报纸及日军相册；馆方严正驳斥日本长崎核爆资料馆改称“南京事件”的企图。",
+              "sourceName": "人民日报海外版",
+              "sourceURL": "http://js.people.com.cn/BIG5/n2/2026/1205/c360303-41770413.html"
+            },
+            {
+              "title": "颜宁长文否认《Nature》合作论文造假，主动申请第三方独立评估",
+              "body": "《明报》12月5日报道，中国科学院院士、深圳医学科学院创始院长颜宁就近日PubPeer质疑其通讯作者《Nature》论文涉嫌数据问题发布长文回应，否认学术造假并解释系遗留“垃圾数据”，已正式申请第三方评估。",
+              "sourceName": "明报",
+              "sourceURL": "https://news.mingpao.com/pns/%E4%B8%AD%E5%9C%8B/article/20261205/s00013/1796404591676/%E8%A2%AB%E6%8C%87%E7%AF%A1%E6%94%B9%E6%95%B8%E6%93%9A-%E9%A1%8F%E5%AF%A7%E7%94%B3%E7%AC%AC%E4%B8%89%E6%96%B9%E8%A9%95%E4%BC%B0-nature%E5%90%88%E4%BD%9C%E8%AB%96%E6%96%87%E6%83%B9%E8%AD%B0-%E7%A8%B1%E5%B1%AC%E9%81%BA%E7%95%99%E3%80%8C%E5%9E%83%E5%9C%BE%E6%95%B8%E6%93%9A%E3%80%8D"
+            },
+            {
+              "title": "天衣谷循环科技完成商务部绿色流通服务企业备案公示",
+              "body": "12月5日商务部绿色流通服务企业备案公开信息显示，位于浙江绍兴的天衣谷（浙江）循环科技有限公司已进入备案公示阶段，标志着长三角绿色循环再生服务合规体系进一步扩容。",
+              "sourceName": "搜狐新闻",
+              "sourceURL": "https://m.sohu.com/a/1110684378_122014422"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本要闻与全球政经",
+      "sections": [
+        {
+          "title": "日本要闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "高市早苗首相政治资金团体被曝支出500万日元美容费引争议",
+              "body": "12月5日《赤旗报》与FNN披露，高市早苗首相担任代表的资金管理团体“新時代政策研究会”支出约500万日元用于美容相关费用引发舆论质疑，在要求高龄者提高医疗负担背景下格外刺眼。",
+              "sourceName": "赤旗报 / FNN",
+              "sourceURL": "https://www.jcp.or.jp/akahata/aik26/2026-12-05/2026120501_06_0.php"
+            },
+            {
+              "title": "《禁核武器条约》首届审议大会闭幕，日本政府仍决定不出席",
+              "body": "FNN 12月5日报道，联合国总部召开的《禁止核武器条约》首次审议大会通过政治宣言，直指核威慑理念“错误”并警惕AI介入核指挥系统；依赖美国“核保护伞”的日本政府本次依然放弃以观察员身份参会。",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1165674"
+            },
+            {
+              "title": "《读卖新闻》社论：日本实现2%物价目标，政策重心应转向结构改革",
+              "body": "《日本新闻》12月5日刊文指出，日本央行行长植田和男近期将达成2%物价稳定目标称为“里程碑”，结束长达13年的通缩争论后，政府与央行亟须把重心转向提升生产率的基础经济改革。",
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/editorial/political-pulse/20261205-362409/"
+            },
+            {
+              "title": "第110届日本田径锦标赛万米：田中希实首夺冠且达标北京世锦赛",
+              "body": "12月5日举行的第110届日本锦标赛10000米决赛中，女子名将田中希实以30分38秒82（日本历史第二好成绩）首夺冠军并直接锁定北京世界田径锦标赛参赛资格；男子组由铃木芽吹成功卫冕。",
+              "sourceName": "月陆Online",
+              "sourceURL": "https://www.rikujyokyogi.co.jp/archives/224649"
+            },
+            {
+              "title": "札幌大仓山冬花火2026今晚点亮，增设“夜间泡泡秀”与免费博物馆",
+              "body": "12月5日晚19:00札幌1972年冬奥会场地大仓山举办音乐同步冬季烟火秀，17:30起新增夜间灯光泡泡秀并向持票观众免费开放札幌奥林匹克博物馆；受积雪影响主办方呼吁穿冬靴防滑。",
+              "sourceName": "夜景FAN",
+              "sourceURL": "https://yakei-fan.com/magazine/fireworks/hokkaido/okurayama-fuyuhanabi2026.html"
+            },
+            {
+              "title": "茨城县北部今日凌晨发生M3.7地震，最大震度2无海啸风险",
+              "body": "Yahoo!天气灾害通报，北京时间12月5日0:25（日本时间1:25）茨城县北部发生里氏3.7级浅源地震，最大震度2，未对首都圈新干线与电网运行造成影响。",
+              "sourceName": "Yahoo!天气灾害",
+              "sourceURL": "https://typhoon.yahoo.co.jp/weather/jp/earthquake/list/"
+            },
+            {
+              "title": "日本今年青森/长野苹果迎“大丰收年”，昼夜温差大促糖度提升",
+              "body": "《读卖新闻》12月5日《编辑手帐》关注今年冬季日本果蔬市场：经历前两年酷暑减产后，今年青森与长野苹果喜获丰收，秋季显著的昼夜温差令苹果个头饱满、甜度出众且价格亲民。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/note/hensyu-techo/20261205-GYT8T00001/"
+            }
+          ]
+        },
+        {
+          "title": "全球政治要闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美军F-16战机在霍尔木兹海峡附近坠毁，无人艇成功救起飞行员",
+              "body": "据《华尔街日报》与美联社12月5日消息，一架美国空军F-16战机在霍尔木兹海峡附近坠毁，五角大楼怀疑可能遭伊朗导弹击落；美军无人水面艇迅速展开搜救并安全救起飞行员，特朗普称其“状态极佳”。",
+              "sourceName": "Iran International / AP",
+              "sourceURL": "https://www.iranintl.com/en/liveblog/202612032147"
+            },
+            {
+              "title": "特朗普誓言若无法达成持久协议将再打击伊朗，IRGC强硬回应",
+              "body": "12月5日伊朗伊斯兰革命卫队（IRGC）通过官方媒体强硬表态，若美方发动任何新一轮军事打击必将予以更猛烈反击；特朗普则在福克斯新闻采访中重申除非达成持久协议否则将再度动武。",
+              "sourceName": "Iran International",
+              "sourceURL": "https://www.iranintl.com/en/liveblog/202612032147"
+            },
+            {
+              "title": "《禁核武器条约》首届审议大会在纽约闭幕，75国加入但拥核国缺席",
+              "body": "为期五天的《禁止核武器条约》（TPNW）首次审议大会12月4日在联合国纽约总部闭幕，目前已获75个国家和地区批准、101方签署，但美俄中英法等核武器拥有国均未加入。",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1165674"
+            },
+            {
+              "title": "美HUD推出HUGS门户，要求50余个联邦拨款项目引入LLM辅助财报审核",
+              "body": "美国住房与城市发展部（HUD）正式启用HUGS RePortal系统，要求逾50个联邦资助项目的受助机构通过集成大语言模型辅助提取与汇总的平台提交财务报告，并保留人工复核机制。",
+              "sourceName": "explainx.ai",
+              "sourceURL": "https://explainx.ai/catch-up-on-ai/2026-12-05"
+            },
+            {
+              "title": "英媒：美政府与机构加速评估AI安全防线，Anthropic与OpenAI权重防护受瞩",
+              "body": "据12月5日援引《金融时报》评估报道，Anthropic与OpenAI的模型权重防窃取安全等级目前处于或低于RAND SL-3标准，学界与行业专家呼吁加强联邦层面支持与防护审计。",
+              "sourceName": "explainx.ai / FT",
+              "sourceURL": "https://explainx.ai/catch-up-on-ai/2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技与医药IVD",
+      "sections": [
+        {
+          "title": "全球经济与科技",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美股12月4日全线收跌：纳指跌2.37%、标普跌1.47%、道指跌0.77%",
+              "body": "12月4日美股延续科技与AI板块调整，纳斯达克综合指数重挫2.37%收报24,186.78点，标普500下跌1.47%报7,297.07点，道琼斯工业指数下跌0.77%报50,760.79点。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/.IXIC:INDEXNASDAQ"
+            },
+            {
+              "title": "OECD警示全球经济“缓冲垫正变薄”，AI抛售潮恐拖累增长",
+              "body": "OECD 12月5日发布最新经济展望，虽微幅上调2026年全球GDP增速预期至3.2%（2027—2028年3.3%），但严厉警告高能源价格、主权债务风险与AI股估值回调可能叠加冲击脆弱的经济缓冲层。",
+              "sourceName": "CNBC Africa",
+              "sourceURL": "https://www.cnbcafrica.com/2026/world-economys-buffers-wearing-thin-as-oecd-warns-ai-sell-off-could-hamper-global-growth"
+            },
+            {
+              "title": "英伟达治理危机发酵：黄仁勋国会听证260次答“不记得”且财报延后",
+              "body": "《财富》与FNN 12月5日持续追踪英伟达治理风波：黄仁勋12月3日在美参议院银行委员会就出口管制听证会上260余次回答“记不清”，且英伟达财报提交延后；苹果硬件高级副总裁Johny Srouji被传成接班热门人选。",
+              "sourceName": "Fortune / FNN",
+              "sourceURL": "https://fortune.com/2026/12/04/nvidia-board-jensen-huang-reinstated-ai-investors-transparency/"
+            },
+            {
+              "title": "台湾11月外资汇出超1万亿台币创历史新高，央行力守33元关口",
+              "body": "钜亨网12月5日报道，台湾外汇存底降至逾一年半新低，台湾央行披露11月外资净汇出规模突破1万亿新台币创史上纪录，同时台股已公布11月营收的大型企业（资本额≥50亿）中逾半数实现年增超25%。",
+              "sourceName": "TradingView / 钜亨网",
+              "sourceURL": "https://www.tradingview.com/news/cnyes:08c4c292cacdf:0/"
+            },
+            {
+              "title": "开源防卫AI新配方：UltraCyber RL基于Qwen4-35B-A3B发布",
+              "body": "AI安全研究者Ben Burtenshaw今日开源UltraCyber强化学习配方与数据集，采用TRL AsyncGRPO训练Qwen4-35B-A3B模型专门执行经过代码验证的防御性网络安全任务，引发GitHub开发者热议。",
+              "sourceName": "explainx.ai",
+              "sourceURL": "https://explainx.ai/catch-up-on-ai/2026-12-05"
+            }
+          ]
+        },
+        {
+          "title": "医药、IVD与生物科技（含NSCLC前沿）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "重磅！勃林格殷格翰Zongertinib一线治疗HER2突变NSCLC mPFS达16.5个月",
+              "body": "12月5日ESMO Asia 2026新加坡大会重磅公布Beamion LUNG-1更新数据：HER2突变初治NSCLC患者接受zongertinib（HERNEXEOS）中位PFS延长至16.5个月（较《NEJM》年初发表的14.4个月再增2.1个月），ORR升至78%、DCR达96%。",
+              "sourceName": "Clinical Trial Vanguard",
+              "sourceURL": "https://www.clinicaltrialvanguard.com/news/zongertinib-reaches-16-5-month-median-pfs-in-updated-her2-mutant-nsclc-trial/"
+            },
+            {
+              "title": "Verastem今日口头报告KRAS G12D抑制剂VS-7375肺癌最新临床数据",
+              "body": "在12月4–6日举行的IASLC/ASCO 2026北美肺癌大会（NACLC26）上，Verastem Oncology于今日（12/5）首场口头摘要专场公布口服KRAS G12D（ON/OFF）抑制剂VS-7375在既往经治转移性NSCLC中的I/II期最新疗效与安全性。",
+              "sourceName": "Verastem Oncology",
+              "sourceURL": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-announces-late-breaking-oral-presentation-vs/"
+            },
+            {
+              "title": "日立高科与Gencurix今日在神户联合举办“肺癌伴随诊断现状与未来”专题会",
+              "body": "第67届日本肺癌学会年会12月5日在神户国际会议场进入高潮，日立高新技术与韩国分子诊断企业Gencurix联合主办午餐研讨会，由庆应义塾大学寺井秀树教授主持探讨肺癌CDx伴随诊断前沿趋势。",
+              "sourceName": "Hitachi High-Tech",
+              "sourceURL": "https://www.hitachi-hightech.com/jp/ja/events/67jlcs.html"
+            },
+            {
+              "title": "日本东北临床试验组（NEJSG）今日在神户集中汇报3项NSCLC重磅口演",
+              "body": "12月5日第67届日本肺癌学会年会上，NEJSG集中口头报告NEJ041（高龄NSCLC老年综合评估干预）、NEJ048A/NEXUS（初治鳞状NSCLC联合免疫Ⅰ/Ⅱ期）及NEJ050B（恶病质合并晚期NSCLC一线联合阿那莫林）成果。",
+              "sourceName": "NEJSG",
+              "sourceURL": "https://nejsg.jp/nej/wp-content/uploads/2026/09/%E7%AC%AC67%E5%9B%9E%E6%97%A5%E6%9C%AC%E8%82%BA%E7%99%8C%E5%AD%A6%E4%BC%9A%E5%AD%A6%E8%A1%93%E9%9B%86%E4%BC%9A-NEJ%E8%A9%A6%E9%A8%93%E3%81%AE%E7%99%BA%E8%A1%A8.pdf"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊精选（NEJM 随访延伸 / 肿瘤学）",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "《NEJM》Beamion LUNG-1长期随访对比：Zongertinib巩固HER2突变NSCLC一线标杆",
+              "body": "继年初《新英格兰医学杂志》（NEJM）发表Beamion LUNG-1初步结果（74例初治HER2突变NSCLC患者ORR 71%、mPFS 14.4个月、mDOR 15.2个月，并据此于2026年2月获FDA一线批准）后，12月5日ESMO Asia最新长期随访证实其完全缓解率达11%、中位缓解持续时间延长至16.7个月且35%患者仍在持续用药，进一步夯实HER2突变非小细胞肺癌精准靶向一线治疗的循证基石。",
+              "sourceName": "Clinical Trial Vanguard / NEJM",
+              "sourceURL": "https://www.clinicaltrialvanguard.com/news/zongertinib-reaches-16-5-month-median-pfs-in-updated-her2-mutant-nsclc-trial/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜影像器材・社交热议与明日大事",
+      "sections": [
+        {
+          "title": "相机与摄影器材速递",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士FUJIFILM X-T6今日在东京中城举办AF研发团队实拍漫步体验",
+              "body": "12月5日下午15:00，富士胶片在东京中城举办“X系列最新款FUJIFILM X-T6街拍漫步（Photowalk）”，由富士数码相机AF自动对焦设计团队成员现场带队讲解对焦调校理念并出借样机体验。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://houseofphotography-store-jp.fujifilm.com/content/204/detail"
+            },
+            {
+              "title": "友都八喜今日举办索尼微单“自拍与人像构图”免费实操讲座",
+              "body": "12月5日友都八喜相机卖场联合索尼举办多场30分钟免费微单人像与自拍构图实战讲座，现场演示瞳孔对焦追踪、柔肤色温设定与轻便定焦镜头搭配技巧，吸引不少周末入店玩家。",
+              "sourceName": "Yodobashi Camera",
+              "sourceURL": "https://www.yodobashi.com/ec/news/2000101374/?kind=0002&store=0018"
+            }
+          ]
+        },
+        {
+          "title": "日本 / 全球社交与文化热议",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“高市首相500万日元美容费”登顶日本政坛与SNS周末热议",
+              "body": "12月5日关于高市早苗首相资金管理团体列支约500万日元美容费用的报道在日本X平台与新闻评论区持续发酵，民众聚焦政治资金透明度与“积极财政下普通家庭医疗负担”的鲜明反差。",
+              "sourceName": "赤旗报",
+              "sourceURL": "https://www.jcp.or.jp/akahata/aik26/2026-12-05/2026120501_06_0.php"
+            },
+            {
+              "title": "J1联赛第18轮周六战火正酣：京都紫桑加对阵东京绿茵、长崎迎战清水",
+              "body": "12月5日明治安田J1联赛第18轮展开多场焦点战，京都紫桑加主场迎战东京绿茵，静冈等地亦开设V·法伦长崎对阵清水鼓动的商场大屏公开观赛活动，周末足球氛围热烈。",
+              "sourceName": "京都紫桑加 / AEON",
+              "sourceURL": "https://www.sanga-fc.jp/game/report/2026120504"
+            }
+          ]
+        },
+        {
+          "title": "明日大事预告（2026年12月6日・日曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇯🇵 第40届那霸（NAHA）马拉松明日9:00鸣枪，限额3万人盛大开跑",
+              "body": "日本冬季代表性城市路跑赛事“第40届那霸马拉松”将于12月6日9:00从冲绳奥武山公园起跑，全程42.195公里限时6小时15分，今日领物现场气氛火热。",
+              "sourceName": "Run Japan",
+              "sourceURL": "https://runjapan.jp/entry/runtes/smp/competitiondetail.do?raceId=E337611&div=1"
+            },
+            {
+              "title": "🇯🇵 明治安田J1第18轮柏太阳神“Hitachi Day 2026”迎战福冈黄蜂",
+              "body": "12月6日16:00 JST，J1联赛柏太阳神坐镇三协Frontier柏体育场迎战福冈黄蜂并举办“Hitachi Day 2026”特别开球礼，LaLaport福冈1楼媒体园同步举行免费大屏观赛会。",
+              "sourceName": "柏太阳神 / LaLaport福冈",
+              "sourceURL": "https://www.reysol.co.jp/news/event/126hitachi-day-2026.html"
+            },
+            {
+              "title": "🇯🇵 东京国立博物馆《大德寺》& 奈良大和文华馆《吴越国》明日闭幕",
+              "body": "明天（12月6日）是东京国立博物馆重磅特展《大德寺》以及奈良大和文华馆《杭州与吴越国》特展的最后展期，尚未打卡的文博爱好者切勿错过明日终展日。",
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/"
+            },
+            {
+              "title": "🇯🇵 神户美利坚公园“Meriken Music Nights 2026冬”12组艺人免费开唱",
+              "body": "神户海滨美利坚公园明日（12/6）举办免费入场音乐盛会“Meriken Music Nights ～2026冬～”，12组音乐人轮番登台献唱并由现场观众投票决出年度大奖。",
+              "sourceName": "Kiss PRESS",
+              "sourceURL": "https://kisspress.jp/event/66818/"
+            },
+            {
+              "title": "🇯🇵 JRA中央赛马明日阪神11R“Rinku Stakes” & 涉谷Hall演奏会",
+              "body": "明日日本中央赛马会（JRA）将上演阪神第11场“Rinku Stakes (OP)”竞逐；同日19:00 JST东京涉谷SHIBUYA HALL&STUDIO将举行“Selection Concert 12月6日”专场演出。",
+              "sourceName": "netkeiba / Miyata",
+              "sourceURL": "https://race.netkeiba.com/odds/index.html?race_id=202609050211"
+            },
+            {
+              "title": "🇸🇬 ESMO Asia 2026新加坡年会 & 北美肺癌大会（NACLC26）明日收官",
+              "body": "在新加坡举行的ESMO Asia 2026与北美IASLC/ASCO 2026肺癌大会（NACLC26）将于12月6日迎来最后一天议程，多场晚期NSCLC靶向与免疫疗法壁报讨论集中收尾。",
+              "sourceName": "Clinical Trial Vanguard / Verastem",
+              "sourceURL": "https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-announces-late-breaking-oral-presentation-vs/"
+            },
+            {
+              "title": "🇨🇳 上海冲刺27℃百年暖热极值，明夜起冷空气南下气温骤降10℃",
+              "body": "上海市气象台预计明日（12/6）白天最高气温冲至26–27℃，有望刷新徐家汇站12月上旬百年最高纪录，随后明日夜间冷空气正式抵沪，周一最高温将骤降至16–17℃。",
+              "sourceName": "腾讯新闻 / 东方网",
+              "sourceURL": "https://news.qq.com/rain/a/20261202A0CHDZ00"
+            },
+            {
+              "title": "🇨🇳 天津明日小雨转雨夹雪，12月8日前华北黄淮持续湿冷阴雪",
+              "body": "天津市气象台预报明日（12/6）市区全天仅1–3℃并现小雨转雨夹雪，体感降至0到-1℃，下周一（12/7）续有小雪转阴，周末出行注意防滑防寒。",
+              "sourceName": "新浪财经",
+              "sourceURL": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkauhky9255154.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明日日本四城全线转雨，羽田/关西/福冈降水概率飙升至80%–90%",
+              "body": "12月6日受锋面东移影响，东京（16/9℃ 80%）、大阪（21/15℃ 90%）、名古屋（19/12℃ 80%–90%）与福冈（22/21℃ 90%）全天多雨，乘坐早晚航班或新干线须预留交通余量。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/tokyo/13100/week.html"
+            },
+            {
+              "title": "东航上海—奥克兰—布宜诺斯艾利斯今起加密至每周4班，筹备智利航线",
+              "body": "12月5日起东航“全球最长航线”由每周2班增至每周4班往返，一年来经奥克兰中转旅客占比超51%（辐射日韩及东南亚）；东航同步筹备开通上海—奥克兰—圣地亚哥第二条超长航线。",
+              "sourceName": "人民网",
+              "sourceURL": "http://sh.people.com.cn/BIG5/n2/2026/1205/c134768-41770574.html"
+            },
+            {
+              "title": "国内航线800公里以上燃油附加费今起上调至150元",
+              "body": "自2026年12月5日起国内航线800公里以上航段成人燃油附加费由140元上调至150元，800公里（含）以下维持80元不变，近期购买春运前夕机票的旅客可留意税费微调。",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8yUYqPPojw0"
+            },
+            {
+              "title": "明日津沪两地冷暖悬殊：天津雨夹雪湿滑、上海夜间强降温",
+              "body": "12月6日天津滨海机场气温仅1–3℃且有雨夹雪，须防范跑道湿滑与地面拥堵；上海浦东/虹桥白天晴暖多云（27℃），但夜间冷空气压境伴风力增大，接机注意添衣。",
+              "sourceName": "香港天文台 / 新浪",
+              "sourceURL": "https://www.info.gov.hk/gia/wr/202612/05/P2026120500303.htm"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本国立馆演展】九州国立博物馆12/23音乐剧圣诞会 & 京博新春羊展",
+              "body": "福冈太宰府九州国立博物馆宣布12月23日年内最终开馆日邀请应援大使、音乐剧名家井上芳雄举办270席限定圣诞迷你音乐会（附特展门票）；京都国立博物馆12月22日起亦将连开《新春羊生肖展》与《茶之汤道具》双特展。",
+              "sourceName": "Japan News Break / 京都国立博物馆",
+              "sourceURL": "https://japannewsbreak.com.tw/article/ATZ5DCjo"
+            },
+            {
+              "title": "【北海道与京都美术馆】札幌艺术之森《五大浮世绘师》& 京瓷吉卜力《禅》展",
+              "body": "北海道札幌艺术之森美术馆正展《五大浮世绘师：歌麿、写乐、北斋、广重、国芳》（至1/11），12月19日还将接档《抽象绘画展》；京都京瓷美术馆由吉卜力工作室企划制作的《白隐禅师之禅》京都展将于12月17日启幕。",
+              "sourceName": "札幌艺术之森 / Tokyo Art Beat",
+              "sourceURL": "https://artpark.or.jp/tenrankai-event/abstract_painting_2026/"
+            },
+            {
+              "title": "【中国文博与交响】南京博物院镇院清乾隆转旋盖瓶展 & 国家大剧院19周年音乐会",
+              "body": "南京博物院《大成至巧——藏清乾隆“行围图”转旋盖瓶》特展正呈现外蓝釉金彩与内绘粉彩东巡长卷；北京国家大剧院12月策划建院十九周年特别交响音乐会与利兹银奖钢琴家陈俊言“邂逅室内乐”，中国交响乐团亦同步献演谭盾《九歌》与贝九。",
+              "sourceName": "Trip.com / 国家大剧院",
+              "sourceURL": "https://www.sohu.com/a/1107914187_121119387"
+            },
+            {
+              "title": "【本月书影推荐】《读卖新闻》岁时俳句选 & 上海电影博物馆120周年致敬影像",
+              "body": "今日《读卖新闻》推荐日本国文学者坪内稔典名著《ねんてんさんの名句百選》，以俳句赏味冬日星夜与青森苹果丰收；影迷则可赴上海电影博物馆打卡建馆以来规模最大的中国电影诞生120周年特展，近八成珍贵影像史料首次公开展出。",
+              "sourceName": "读卖新闻 / Meet in Shanghai",
+              "sourceURL": "https://www.yomiuri.co.jp/note/hensyu-techo/20261205-GYT8T00001/"
+            },
+            {
+              "title": "【日本国立馆夜场】国立西洋美术馆泰特《透纳展》& 东博《歌川广重》",
+              "body": "上野公园两大国立馆本周末持续迎客：国立西洋美术馆《泰特美术馆 透纳展》（周六延时至20:00闭馆）呈现崇高风景画与当代艺术对话；东京国立博物馆《歌川广重 江戸最佳视角》则展至12月20日。",
+              "sourceName": "国立西洋美术馆 / 东博",
+              "sourceURL": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html"
+            },
+            {
+              "title": "【沪上艺术双展】上海琉璃艺术博物馆25周年展 & 浦东美术馆《声音剧场》预告",
+              "body": "上海琉璃艺术博物馆正举行《璃光共曜廿五载》现代玻璃艺术联展，周末适逢晴暖与夜雨交替，适合室内观展；浦东美术馆将于12月18日揭幕瑞士声音艺术家迪米特里·德·佩罗全球最大规模个展《声音剧场》。",
+              "sourceName": "Meet in Shanghai / 腾讯",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            },
+            {
+              "title": "【沪津文博收官提示】上海金山306件宋画特展 & 天津博物馆织锦展倒计时",
+              "body": "上海金山区博物馆正依托《中国历代绘画大系》呈现306件（套）宋代绘画珍品图像；天津博物馆《指间经纬——南方少数民族织锦展》即将于12月9日收官，趁周末抓紧前往打卡。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261201A09EFM00"
+            },
+            {
+              "title": "【科技与历史双展】上海世技馆免费AI科普展 & 南京大屠杀纪念馆新征史料",
+              "body": "杨浦滨江上海世界技能博物馆“人工智能：打开新世界的技能”互动科普展本周末免费开放；南京方面，侵华日军南京大屠杀遇难同胞纪念馆2026年新征290件（套）文物史料已正式入藏并对外发布。",
+              "sourceName": "Meet in Shanghai / 人民日报",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬花火（ふゆはなび / Fuyu-hanabi）・冬日焰火",
+              "body": "现代日本俳句与岁时记中极具浪漫色彩的冬季季语。相较于夏夜闷热喧嚣的花火大会，十二月清冽干燥的空气令夜空透明度极高，焰火色彩更加锐利璀璨。今晚19:00东京台场彩虹烟火与札幌大仓山雪夜音乐烟火双城同放，正是「冬花火」最迷人的时刻。",
+              "sourceName": "夜景FAN / 日本岁时记",
+              "sourceURL": "https://yakei-fan.com/magazine/fireworks/hokkaido/okurayama-fuyuhanabi2026.html"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "周六的新闻版面像是一场冷暖交织的万花筒：在38万公里外的深空，天问二号今天首次从小行星2016HO3成功采样，人类探索未知的脚步又向前迈出一寸；而在地面上，上海明日冲刺27℃百年暖极值后明夜骤降10℃，天津已飘起雨夹雪，美股与OECD则共同提醒我们AI狂飙背后的估值与安全隐忧。好在医疗前线传来佳音，Zongertinib在HER2突变NSCLC把中位PFS推进到16.5个月。周末夜晚，不妨在「冬花火」或暖茶里好好放松一晚。"
+      }
+    }
+  ]
+}
