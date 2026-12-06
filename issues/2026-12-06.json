@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-06",
+  "editionTitle": "2026年12月6日（日）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 19/16℃ 阵雨雷雨(AQI 137) ｜ 天津 2/-1℃ 小雪转阴(AQI 87) ｜ 东京 14/10℃ 阴有雨(AQI 45) ｜ 大阪 19/16℃ 阴转雨(AQI 160)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距下个周末(12/12)还有 6 天 ｜ 🇨🇳 🌙 周日收尾！明早迎接周一新一周（本周无调休） ｜ 🇯🇵 🌙 日曜日の夜、明日からまた一週間頑張りましょう"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 26 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 26 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 160.72 ｜ CNY/JPY 24.09 ｜ USD/CNY 6.67（12/06 18:55 JST 实时参考）"
+    },
+    {
+      "label": "亚太前收",
+      "value": "日经225 59,944.73 (▼2.70%) ｜ 上证 3,618.69 (▼1.24%) ｜ 深成 10,701.06 (▼3.03%) ｜ 韩国KOSPI 5,241.55 (▼5.01%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 50,760.79 (▼0.77%) ｜ 标普500 7,297.07 (▼1.47%) ｜ 纳斯达克 24,186.78 (▼2.37%)（12/04 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月7日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "⛈️ 阵雨或雷雨 19 / 16℃",
+      "meta": "风力3-4级｜暂无预警｜过敏极不易发｜US AQI 137（敏感不健康・PM2.5）",
+      "advice": "穿衣：厚外套+长裤+伞，冷空气抵沪后周二续跌",
+      "url": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "🌨️ 小雪转阴 2 / -1℃",
+      "meta": "东北风3-4级｜暂无预警｜过敏极低｜US AQI 87（中等・PM2.5）",
+      "advice": "穿衣：加厚羽绒服+防滑靴，体感-1到-3℃注意防滑",
+      "url": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkauhky9255154.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌦️ 早晚有雨 14 / 10℃",
+      "meta": "降水70%→80%｜暂无警报｜非飞散期｜US AQI 45（优・PM2.5）",
+      "advice": "穿衣：厚外套+折叠伞，白天湿冷与昨日判若两季",
+      "url": "https://weathernews.jp/news/202612/060231/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌦️ 阴转雨 19 / 16℃",
+      "meta": "降水70%→80%｜暂无警报｜非飞散期｜US AQI 160（不健康・PM2.5）",
+      "advice": "穿衣：防风薄外套+长柄伞，午后至夜间雨势转强",
+      "url": "https://weathernews.jp/news/202612/060231/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "🌦️ 阴有时有雨 18 / 14℃",
+      "meta": "降水80%→90%｜暂无警报｜非飞散期｜US AQI 104（敏感不健康・PM2.5）",
+      "advice": "穿衣：防雨外套+伞，体感潮湿注意空气防护",
+      "url": "https://weathernews.jp/onebox/tenki/aichi/23100/week.html"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌧️ 阴转雨 21 / 17℃",
+      "meta": "降水70%→80%｜九州北部大雨灾害警戒｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：防雨夹克+防水鞋，远离河道边坡防次生灾害",
+      "url": "https://weathernews.jp/news/202612/060231/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】九州线状降水带防灾追踪・冬季点灯与冷暖急转",
+    "body": "今日（12/6）活跃锋面横扫西日本，福冈、佐贺、大分出现“线状降水带”及Level 4大雨危险警报，导致福冈国际马拉松中止及九州多条铁路停运；明日（12/7）锋面停滞，九州暂缓后再迎降雨，关西/关东早晚亦有雨，夜间逛大阪中之岛或神户灯饰请备伞并避开山区河道。中国方面，上海昨日25.2℃破12月纪录后今夜冷空气杀到，明日转雷阵雨且下周中跌破10℃；天津明日小雪转阴，严寒全面回归。",
+    "sources": [
+      {
+        "name": "Weathernews",
+        "url": "https://weathernews.jp/news/202612/060231/"
+      },
+      {
+        "name": "FNN",
+        "url": "https://www.fnn.jp/articles/-/1165968"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国家航天局发布《重复使用运载火箭标准体系（1.0版）》",
+              "body": "新华社12月6日电，国家航天局今日正式发布《重复使用运载火箭标准体系（1.0版）》，涵盖10个一级板块、65个二级分支，以设计、试验、制造、发射、回收、复用为主线，推动规模化进入空间能力跃升。",
+              "sourceName": "人民网 / 新华社",
+              "sourceURL": "https://finance.people.com.cn/n1/2026/1206/c1004-40846557.html"
+            },
+            {
+              "title": "2026珠海论坛开幕，聚焦“十五五”航天强国与大湾区商业航天协同",
+              "body": "12月6日2026珠海论坛在珠海开幕，香港特首政策组组长黄元山出席主论坛致辞，回顾今年5月首位香港航天员黎家盈博士随神舟二十三号入轨，提出粤港澳大湾区错位共建商业航天生态。",
+              "sourceName": "香港政府新闻公报",
+              "sourceURL": "https://www.info.gov.hk/gia/general/202612/06/P2026120400457.htm"
+            },
+            {
+              "title": "中央气象台发布海洋天气公报：渤海现9级阵风，黄海东海现浓雾",
+              "body": "12月6日18时中央气象台通报，今日渤海出现7–8级、阵风9级东北风，黄海南部与东海西北部部分海域及长江口、杭州湾能见度不足1公里；12月9日至13日台湾海峡及南海将迎7–9级大风。",
+              "sourceName": "交通运输部",
+              "sourceURL": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261206_4229362.html"
+            },
+            {
+              "title": "上海徐家汇站刷新12月高温纪录后今夜迎强冷空气",
+              "body": "新浪财经援引上海气象台消息，徐家汇站12月5日以25.2℃刷新12月最高温纪录，今日午后暖热达峰后，今夜强冷空气抵沪，明日（12/7）迎阵雨或雷雨且气温骤降至16–19℃，周二跌至10–12℃。",
+              "sourceName": "新浪财经",
+              "sourceURL": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+            },
+            {
+              "title": "寒潮先暖后狠：心脑血管科专家警示骤降24–48小时为高风险窗",
+              "body": "针对华东本周末27℃直降个位数的“过山车”行情，多家三甲医院心血管专家12月6日提醒，室外温度每降10℃收缩压平均升约7mmHg，周一、周二降温后24–48小时老年与慢病群体须防急性发作。",
+              "sourceName": "搜狐新闻",
+              "sourceURL": "https://www.sohu.com/a/1110006594_121973130"
+            },
+            {
+              "title": "天津今日雨夹雪明日小雪转阴，体感温度跌破零下",
+              "body": "天津气象部门通报，受强冷空气与暖湿气流交汇影响，今日津城由小雨转为雨夹雪，明日（12/7）小雪转阴伴东北风3–4级，气温跌至-1到2℃，体感低至-3℃。",
+              "sourceName": "新浪财经",
+              "sourceURL": "https://finance.sina.com.cn/wm/2026-12-02/doc-inkauhky9255154.shtml"
+            },
+            {
+              "title": "CR450动车组完成设计定型，我国率先构建时速400公里高铁技术体系",
+              "body": "新华社最新披露，CR450动车组已正式完成设计定型，我国在全球率先构建起时速400公里高速列车完整技术体系；同时我国牵头制定的核电安全仪控领域又一项国际标准亦正式发布。",
+              "sourceName": "新华社",
+              "sourceURL": "https://xinwen.bjd.com.cn/content/s6b15246ce4b039a8e2f4796e.html"
+            },
+            {
+              "title": "中国海防（600764）定于明日召开2026年第四次临时股东会",
+              "body": "上市公司中国海防公告将于12月7日上午10:00在北京市海淀区中船大厦召开2026年第四次临时股东会，采取现场与网络投票结合方式审议两项议案。",
+              "sourceName": "搜狐财经",
+              "sourceURL": "https://www.sohu.com/a/1104212485_114984"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本要闻与全球政经",
+      "sections": [
+        {
+          "title": "日本要闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "福冈、佐贺、大分发线状降水带警戒，福冈县发布Level 4大雨危险警报",
+              "body": "12月6日活跃锋面引发日本12月罕见破纪录暴雨，福冈县发布Level 4大雨危险警报，九州至北陆出现警报级强降雨并伴雷暴突风风险，鹿儿岛最高温甚至逼近25℃“夏日”水准。",
+              "sourceName": "tenki.jp / FNN",
+              "sourceURL": "https://tenki.jp/forecaster/t_yoshida/2026/12/06/41549.html"
+            },
+            {
+              "title": "受暴雨影响“福冈国际马拉松”紧急中止，九州多条铁道停运",
+              "body": "福冈县12月6日上午正式宣布，原定今日12:10鸣枪、作为北京2027世锦赛及洛杉矶2028奥运选拔赛的“福冈国际马拉松”因暴雨中止；西铁太宰府线、JR日田彦山线/久大线/筑肥线同步停运。",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1165968"
+            },
+            {
+              "title": "长野南部与大阪南部今日发生有感地震，熊本余震持续",
+              "body": "Yahoo!天气灾害通报，12月6日14:40长野县南部发生M3.7地震（最大震度2、深度10km），11:16大阪府南部发生M3.0地震（震度1），熊本地方今日亦录得多次震度1–2小震，均无海啸风险。",
+              "sourceName": "Yahoo!天气灾害",
+              "sourceURL": "https://typhoon.yahoo.co.jp/weather/jp/earthquake/"
+            },
+            {
+              "title": "首场女性限定GT赛车赛“Gran Turismo女子大奖赛”今日在涉谷登场",
+              "body": "索尼互动娱乐旗下《跑车浪漫旅》12月6日13:30在东京涉谷举办首届女性限定GT赛事“Gran Turismo女子大奖赛”，汇集日本KYOJO CUP、北美INIT及TGR共12位顶尖女车手同场竞速。",
+              "sourceName": "Gran Turismo",
+              "sourceURL": "https://www.gran-turismo.com/tw/news/00_5001933.html"
+            },
+            {
+              "title": "富士胶片镜头企划研发团队今日在东京举办Photowalk实拍交流",
+              "body": "12月6日13:40—15:00，富士胶片数码相机镜头商品企划研发人员亲自带队举办周末Photowalk，带领摄影爱好者在城市街头实测最新X卡口镜头光学素质与对焦体验。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://houseofphotography-store-jp.fujifilm.com/content/209/detail"
+            },
+            {
+              "title": "下周东京大数据与科技展会潮启幕：SEMICON Japan 9日接棒登场",
+              "body": "12月6日日本展会月刊发布下周日程：明日起CAIO/CDO Summit 2026 Winter率先在线启幕，9日东京Big Sight迎来SEMICON Japan 2026，10日横滨举办机器人与开放创新双展（注：Big Sight东4–6厅因大修闭馆）。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            },
+            {
+              "title": "柏太阳神vs福冈黄蜂J1第18轮今日打响，福冈大屏观赛会同步举行",
+              "body": "2026/27赛季明治安田J1联赛第18轮“柏太阳神 vs 福冈黄蜂”今日16:00开球并举办“Hitachi Day 2026”，LaLaport福冈1楼媒体园同步举办免费大屏助威活动。",
+              "sourceName": "柏太阳神 / LaLaport",
+              "sourceURL": "https://www.reysol.co.jp/news/event/126hitachi-day-2026.html"
+            }
+          ]
+        },
+        {
+          "title": "全球政治要闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "以色列空袭加沙市，宣布击毙哈马斯军事翼首脑Nafiz Sobaih",
+              "body": "美联社12月6日报道，以色列总理内塔尼亚胡与防长卡茨发表联合声明，宣布以军今日凌晨在加沙市实施空袭并击毙哈马斯军事翼核心头目Nafiz Sobaih，现场救援人员正在废墟中搜救。",
+              "sourceName": "Associated Press",
+              "sourceURL": "https://www.news4jax.com/news/world/2026/12/06/israel-says-it-targeted-top-hamas-militant-in-gaza-strike/"
+            },
+            {
+              "title": "英国MI6局长多哈论坛警告AI“潜在灾难性风险”与广域网络动荡",
+              "body": "12月6日英国秘密情报局（MI6）局长Blaise Metreweli在多哈论坛发表重磅演讲，警告不法分子正试图利用AI研发化生武器、攻击关键基础设施并破坏全球金融加密底座，呼吁各方做好应对复杂网络动荡的准备。",
+              "sourceName": "AP / MCI Group",
+              "sourceURL": "https://mcigroup.my/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+            },
+            {
+              "title": "英国拟借G20主席国任期推动全球“AI for Good”安全治理协议",
+              "body": "MI6局长在多哈论坛进一步透露，继美NSA警示AI破解加密风险后，英国将充分利用其二十国集团（G20）轮值主席国身份，推动各国达成“AI向善（AI for Good）”全球安全约束框架。",
+              "sourceName": "AP / MCI Group",
+              "sourceURL": "https://mcigroup.my/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+            },
+            {
+              "title": "美众议院通过两党能源许可法案，华盛顿“一党主导时代”渐趋消退",
+              "body": "12月6日Reuters NEXT大会报道指出，美国国会众议院刚刚通过一项两党能源许可改革法案，有望长期降低经济成本；分析同时指出华盛顿政治正从一党主导转向更频繁的跨党派博弈。",
+              "sourceName": "IDNFinancials / Reuters",
+              "sourceURL": "https://www.idnfinancials.com/news/72753/reuters-next-explores-ai-challenges-in-business-and-politics"
+            },
+            {
+              "title": "跨国食品巨头卡夫亨氏CEO呼吁对AI实施更严格政府监管",
+              "body": "卡夫亨氏CEO Steve Cahillane在Reuters NEXT大会上直言AI技术演进“相当令人恐惧”，主张不能仅依赖科技公司自律，必须建立更严格的外部法规监管体系。",
+              "sourceName": "IDNFinancials / Reuters",
+              "sourceURL": "https://www.idnfinancials.com/news/72753/reuters-next-explores-ai-challenges-in-business-and-politics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技与医药IVD",
+      "sections": [
+        {
+          "title": "全球经济与科技",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "网络攻击激增引爆网安需求潮，部分网安企业被迫拒接新客户",
+              "body": "12月6日Reuters NEXT大会披露，随着AI驱动的网络攻击愈演愈烈，网络安全公司订单爆棚甚至开始拒绝部分新业务；UPS CEO Carol Tome透露公司每日拦截约250万封恶意邮件，严防70PB核心数据泄露。",
+              "sourceName": "IDNFinancials / Reuters",
+              "sourceURL": "https://www.idnfinancials.com/news/72753/reuters-next-explores-ai-challenges-in-business-and-politics"
+            },
+            {
+              "title": "加密货币遭遇抛售寒潮，比特币跌至两年来最低水平",
+              "body": "受全球金融市场对AI加密底座脆弱性及高利率环境的双重担忧冲击，加密货币市场剧烈动荡，12月6日最新市场动态显示比特币价格已跌至两年来最低点，避险情绪持续升温。",
+              "sourceName": "IDNFinancials / Reuters",
+              "sourceURL": "https://www.idnfinancials.com/news/72753/reuters-next-explores-ai-challenges-in-business-and-politics"
+            },
+            {
+              "title": "下周华尔街迎三大考：美联储FOMC决议、美CPI通胀与AI巨头财报",
+              "body": "Investing.com 12月6日展望下周（12/7—11）全球市场焦点：美联储利率决议与通胀数据将重塑降息路径，博通等AI芯片财报检验算力需求成色，周一盘后托尔兄弟（TOL）率先披露房市需求。",
+              "sourceName": "Investing.com",
+              "sourceURL": "https://cn.investing.com/news/stock-market-news/article-3701266"
+            },
+            {
+              "title": "AI繁荣把美联储主席沃什推入通胀两难，12月议息成关键分水岭",
+              "body": "国际金融杂志分析指出，美联储主席凯文·沃什（Kevin Warsh）近期强调AI投资推动美国生产率“拐点”，但在通胀黏性与信贷收紧并行下，下周12月FOMC会议如何在稳增长与控通胀间抉择备受瞩目。",
+              "sourceName": "International Finance",
+              "sourceURL": "https://internationalfinance.com/macroeconomy/ai-boom-puts-warsh-in-an-inflation-bind-ahead-of-key-fed-meet-in-december/"
+            },
+            {
+              "title": "日本CAIO/CDO Summit 2026 Winter明日线上启幕，聚焦AI治理落地",
+              "body": "面对AI时代企业数据安全与算力治理挑战，日本首席AI官与首席数据官冬季峰会（CAIO/CDO Summit 2026 Winter）将于明日（12/7—8）举办，探讨生成式AI在制造业与金融业的风控实践。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            }
+          ]
+        },
+        {
+          "title": "医药、IVD与生物科技（含NSCLC前沿）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "ESMO Asia 2026今日收官：NeoCOAST-2与ctDNA清除预测NSCLC无事件生存受瞩",
+              "body": "12月6日ESMO Asia与北美肺癌大会（NACLC26）迎来收官日，围手术期免疫联合方案NeoCOAST-2病理缓解数据及“ctDNA清除率精准预测可切除NSCLC无事件生存期（EFS）”成为临床与伴随诊断焦点。",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/clinical/nsclc"
+            },
+            {
+              "title": "FDA已授予奥希替尼+赛沃替尼联合疗法优先审评，剑指MET异常NSCLC",
+              "body": "针对EGFR-TKI耐药后伴MET扩增/过表达的非小细胞肺癌（NSCLC）人群，FDA近日已授予奥希替尼联合赛沃替尼（osimertinib/savolitinib）优先审评资格，凸显MET分子分型精准伴随检测的临床刚需。",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/clinical/nsclc"
+            },
+            {
+              "title": "早中期致癌基因驱动NSCLC管理演进：ctDNA监测与新辅助/辅助靶向",
+              "body": "OncLive 12月6日专题聚焦早期致癌基因驱动NSCLC诊疗范式变革，Elaine Shum博士系统梳理生物标志物全检、新辅助对比辅助奥希替尼决策及利用ctDNA动态追踪术后复发风险的临床路径。",
+              "sourceName": "OncLive",
+              "sourceURL": "https://www.onclive.com/clinical/lung-cancer"
+            },
+            {
+              "title": "新一代ADC正重塑NSCLC后线格局：载荷、治疗窗与生物标志物成胜负手",
+              "body": "针对传统化疗及靶向耐药后的晚期NSCLC，多家药企正加速推进新一代抗体偶联药物（ADC）临床验证，通过优化连接子载荷稳定性与生物标志物筛选（IHC/NGS），进一步拓宽治疗窗口。",
+              "sourceName": "OncLive",
+              "sourceURL": "https://www.onclive.com/clinical/lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊精选（NSCLC 靶向与液体活检综述）",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "临床肿瘤学前沿聚焦：ctDNA分子清除率与可切除NSCLC精准围手术期管理",
+              "body": "结合近期多本顶级肿瘤学期刊与2026年12月ESMO Asia / NACLC会议共识，外周血ctDNA动态清除已成为评估可切除NSCLC新辅助免疫/靶向疗效与预测无事件生存期（EFS）的关键替代终点；同时随着ALKOVE-1试验支持neladalkib获批及MET异常联合疗法进入FDA优先审评，基于高灵敏度NGS与PCR伴随诊断的分层治疗正全面贯穿NSCLC早中晚期全程管理。",
+              "sourceName": "CancerNetwork / OncLive",
+              "sourceURL": "https://www.cancernetwork.com/clinical/nsclc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜影像器材・社交热议与明日大事",
+      "sections": [
+        {
+          "title": "相机与摄影器材速递",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士镜头企划团队今日举办东京街拍活动，实测X卡口便携定焦与变焦",
+              "body": "12月6日13:40—15:00，富士胶片数码相机镜头商品企划研发成员亲自带队开展周末Photowalk，与用户深入交流镜头轻量化光学设计与日常人文扫街参数设定。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://houseofphotography-store-jp.fujifilm.com/content/209/detail"
+            },
+            {
+              "title": "索尼《跑车浪漫旅》首届女子大奖赛今日涉谷开战，虚拟赛车摄影引关注",
+              "body": "12月6日索尼互动娱乐在涉谷举办“Gran Turismo女子大奖赛”，游戏内高动态光影回放与实时抓拍模式（Scapes/Race Photo）再次吸引大批主机与汽车摄影玩家热议。",
+              "sourceName": "Gran Turismo",
+              "sourceURL": "https://www.gran-turismo.com/tw/news/00_5001933.html"
+            }
+          ]
+        },
+        {
+          "title": "日本 / 全球社交与文化热议",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "福冈国际马拉松因12月罕见暴雨中止，日本跑圈“雨战安全”引热议",
+              "body": "12月6日上午福冈县紧急宣布取消福冈国际马拉松后，日本社交平台迅速被“惜别与理解”刷屏；不少跑友表示安全第一，九州北部Level 4大雨警报下确实不宜强行开赛。",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1165968"
+            },
+            {
+              "title": "上海“12月过初夏”冲27℃后明夜骤降10℃，长三角穿衣指南刷屏",
+              "body": "12月5日徐家汇破纪录录得25.2℃、今日午后仍暖如初夏，街头“短袖与羽绒服同框”刷屏朋友圈；随着今夜强冷空气抵沪，明日降温降雨话题热度居高不下。",
+              "sourceName": "新浪财经 / 搜狐",
+              "sourceURL": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+            }
+          ]
+        },
+        {
+          "title": "明日大事预告（2026年12月7日・月曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇺🇸 托尔兄弟（TOL）明日美股盘后发财报，开启FOMC利率决议周",
+              "body": "美国豪华住宅建筑商托尔兄弟将于12月7日周一盘后公布最新财报，在周三美联储FOMC决议与通胀数据公布前，率先为市场提供美国地产需求与利率敏感度的关键风向标。",
+              "sourceName": "Investing.com",
+              "sourceURL": "https://cn.investing.com/news/stock-market-news/article-3701266"
+            },
+            {
+              "title": "🇯🇵 东京大学综合研究博物馆《鸡与人类文化》特展明日（12/7）开幕",
+              "body": "东京大学本乡校区综合研究博物馆将于12月7日至2027年5月25日举办全新特展，从生物学、民俗学与艺术视角探索鸡与人类社会数千年来的情感与文化羁绊。",
+              "sourceName": "东京大学博物馆",
+              "sourceURL": "https://www.um.u-tokyo.ac.jp/exhibition/202612tori_flyer.pdf"
+            },
+            {
+              "title": "🇯🇵 大阪海游馆明日（12/7）起正式公开展示4头阿拉斯加获救海獭",
+              "body": "获美国农业部饲养认证的大阪海游馆将于明日12月7日起正式向公众展出由阿拉斯加海洋生态中心托付的4头保护海獭，预计将掀起关西亲子与萌物打卡热潮。",
+              "sourceName": "科学新闻",
+              "sourceURL": "https://sci-news.co.jp/column/11662/"
+            },
+            {
+              "title": "🇯🇵 日本CAIO/CDO Summit 2026 Winter明日线上开幕",
+              "body": "为期两天的日本首席AI官与首席数据官冬季峰会将于12月7日在线拉开帷幕，拉开了东京本周包括SEMICON Japan与横滨机器人展在内的密集科技展会周序幕。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            },
+            {
+              "title": "🇨🇳 中国海防（600764）明日10:00在北京召开2026年第四次临时股东会",
+              "body": "中国海防明日上午10:00在北京市海淀区中船大厦召开临时股东会，采用现场投票与网络投票结合方式审议两项议案。",
+              "sourceName": "搜狐财经",
+              "sourceURL": "https://www.sohu.com/a/1104212485_114984"
+            },
+            {
+              "title": "🇨🇳 上海明日迎冷空气阵雨降温、天津小雪转阴，早高峰注意防雨雪",
+              "body": "明天周一早高峰上海将由周末27℃暖热切换至16–19℃阵雨或雷雨天气；天津则现小雪转阴、气温跌至-1到2℃，通勤务必提前出门并备好雨具与防寒衣物。",
+              "sourceName": "新浪财经",
+              "sourceURL": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+            },
+            {
+              "title": "🇯🇵 九州北部明日严防大雨次生灾害，关东/关西周一早晚有雨",
+              "body": "Weathernews提醒12月7日日本附近锋面停滞，九州北部在今日暴雨后土质松动，明日仍须严防山体滑坡与河水上涨；东京与大阪早晚有雨，通勤宜携带长柄伞。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/060231/"
+            },
+            {
+              "title": "🇬🇧 英国推动G20“AI向善”安全议程于本周多边外交窗口持续发酵",
+              "body": "继MI6局长Blaise Metreweli今日在多哈论坛发出AI网安警告后，英国政府本周起将在G20框架下与各主要经济体展开“AI for Good”安全准则磋商。",
+              "sourceName": "AP / MCI Group",
+              "sourceURL": "https://mcigroup.my/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "九州今日暴雨致西铁与JR多线停运，明日福冈/关西航班留意锋面降雨",
+              "body": "受12月6日线状降水带影响，西铁太宰府线及JR日田彦山线、久大线、筑肥线今日部分停运、大分道封闭；明日（12/7）福冈、大阪及东京均有70%–80%降水概率，赴日旅客宜预留机场接驳时间。",
+              "sourceName": "FNN / Weathernews",
+              "sourceURL": "https://www.fnn.jp/articles/-/1165968"
+            },
+            {
+              "title": "明日渤海7–8级大风伴黄海东海浓雾，上海/天津早班机留意能见度",
+              "body": "中央气象台12月6日海洋天气公报提醒，今夜至明日渤海及黄海中部风力达6–7级阵风8级，长江口及杭州湾一带大雾能见度不足1公里，浦东/虹桥及天津滨海机场早班机旅客请留意航班动态。",
+              "sourceName": "交通运输部",
+              "sourceURL": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261206_4229362.html"
+            },
+            {
+              "title": "上海明日强冷空气抵沪伴雷阵雨，东航/日航往返准点率或受短时影响",
+              "body": "12月7日上海气温骤降且伴有阵雨或雷雨，午后至傍晚可能出现短时对流天气；飞往东京、大阪的旅客建议提前在线值机并关注航司短信通知。",
+              "sourceName": "新浪财经",
+              "sourceURL": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+            },
+            {
+              "title": "赴日冬季旅游温馨提示：东京Big Sight东4–6厅本月大修闭馆",
+              "body": "下周赴东京参加SEMICON Japan等国际展会的中外商旅人士请注意，东京Big Sight东展示栋4至6号馆因大规模改修工程闭馆至12月31日，务必提前核对具体展馆入口。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本私立名馆】南青山根津美术馆冬季特展 & 名古屋德川美术馆",
+              "body": "东京南青山根津美术馆（1941年开馆，珍藏大量日本与东洋国宝重文）已于12月5日揭幕全新冬季特展（展至1/17）；名古屋德川美术馆近期亦因国宝《源氏物语绘卷》专题公开吸引大批古典艺术爱好者。",
+              "sourceName": "note / 国立新美术馆",
+              "sourceURL": "https://note.com/plastic_girl/n/n13d1a771b605"
+            },
+            {
+              "title": "【日本国立与大学馆】东大博物馆《鸡与人类》明日开幕 & 九州博音乐会",
+              "body": "东京大学综合研究博物馆全新主题展明日（12/7）正式开幕；福冈太宰府九州国立博物馆亦定于12月23日邀请音乐剧名家井上芳雄举办270席限定圣诞迷你音乐会（附特展门票）。",
+              "sourceName": "东京大学 / Japan News Break",
+              "sourceURL": "https://www.um.u-tokyo.ac.jp/exhibition/202612tori_flyer.pdf"
+            },
+            {
+              "title": "【东北与北海道】札幌艺术之森《五大浮世绘师》& 京瓷美术馆吉卜力展",
+              "body": "北海道札幌艺术之森美术馆《五大浮世绘师》特展正热展（至1/11），12月19日还将推出《抽象绘画展》；京都京瓷美术馆由吉卜力工作室企划制作的《白隐禅师之禅》将于12月17日启幕。",
+              "sourceName": "札幌艺术之森 / Tokyo Art Beat",
+              "sourceURL": "https://artpark.or.jp/tenrankai-event/abstract_painting_2026/"
+            },
+            {
+              "title": "【中国交响与舞台】国家大剧院建院19周年音乐会 & 中国交响乐团冬演",
+              "body": "北京国家大剧院12月重磅推出建院十九周年特别交响音乐会与钢琴家陈俊言“邂逅室内乐”；中国交响乐团同步献演谭盾合唱协奏曲《九歌》与贝多芬第九交响曲“合唱”。",
+              "sourceName": "搜狐 / 中国交响乐团",
+              "sourceURL": "https://www.sohu.com/a/1107914187_121119387"
+            },
+            {
+              "title": "【中国文博特展】南京博物院清乾隆转旋盖瓶 & 沪上12月四大必看展",
+              "body": "南京博物院镇院之宝《大成至巧——清乾隆“行围图”转旋盖瓶》特展正热展；上海电影博物馆120周年大展、琉璃艺术博物馆25周年展、世界技能博物馆AI展及金山区博物馆306件宋画特展同步开放。",
+              "sourceName": "Trip.com / Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            },
+            {
+              "title": "【本月书影推荐】坪内稔典《ねんてんさんの名句百選》冬夜读诗",
+              "body": "日本国文学者坪内稔典所著《ねんてんさんの名句百選》收录桥本多佳子等名家冬日佳句，将满溢店头的冬日苹果与璀璨星空相呼应，适合周日雨夜配一杯热茶静读赏味。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/note/hensyu-techo/20261205-GYT8T00001/"
+            },
+            {
+              "title": "【关西冬季光影】大阪中之岛“光之文艺复兴” & 神户光之祭典巡礼",
+              "body": "大阪中之岛公园与御堂筋冬季灯海正璀璨迎客，适合搭配大阪国立国际美术馆冬日特展安排傍晚漫步；神户光之祭典（Luminarie）标志性光雕拱廊亦成为关西十二月最具仪式感的文化夜景。",
+              "sourceName": "WAUG / JNTO",
+              "sourceURL": "https://www.japan.travel/en/spot/1040/"
+            },
+            {
+              "title": "【上海与天津文博】上博东馆《八大山人》水墨大展 & 天博织锦展最后3天",
+              "body": "上海博物馆东馆《大音希声——八大山人的艺术世界》正热展中，下周上海转阴雨降温极宜室内赏画；天津博物馆《指间经纬——南方少数民族织锦展》将于12月9日闭幕，仅余最后3天展期。",
+              "sourceName": "上观新闻",
+              "sourceURL": "https://www.jfdaily.com/sgh/detail?id=4102106"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "寒の戻り（かんのもどり / Kan-no-modori）・寒意回潮",
+              "body": "日语岁时记中用来形容短暂回暖后冷空气杀个“回马枪”、气温陡然跌回严冬寒意的状态。恰如本周末上海冲上27℃、福冈飙至22℃的异常暖湿后，今夜至明晨强冷空气与锋面齐发，提醒大家周一上班务必把厚大衣与雨具重新穿回身上。",
+              "sourceName": "日本岁时记 / 新浪财经",
+              "sourceURL": "http://finance.sina.com.cn/jjxw/2026-12-05/doc-inkcaxqq4695679.shtml"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "这个周日的气候与国际新闻都在演绎同一个词：突如其来的“失衡”。福冈在十二月遭遇罕见的线状降水带与暴雨，迫使国际马拉松紧急叫停；上海刚在25℃的暖风里刷新纪录，转眼今夜就要迎接10℃骤降。而在大洋彼岸，MI6局长在多哈发出AI“灾难性风险”警告，比特币跌至两年新低，下周FOMC会议又将直面通胀与算力泡沫的考验。面对变化莫测的冬天与市场，明天周一早上出门前，记得多添一件厚外套，也带上一把伞。"
+      }
+    }
+  ]
+}
