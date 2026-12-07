@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-07",
+  "editionTitle": "2026年12月7日（月）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 12/10℃ 阴有小雨(AQI 137) ｜ 天津 3/-2℃ 多云重污(AQI 155) ｜ 东京 20/12℃ 早强雨(AQI 45) ｜ 大阪 21/15℃ 阴有雨(AQI 160)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/12)还有 5 天 ｜ 💪 周一开工！本周正常双休无调休，稳步开启新一周 ｜ 💪 月曜日スタート！今週も祝日はなく通常運転です"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 25 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 25 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 160.53 ｜ CNY/JPY 24.06 ｜ USD/CNY 6.67（12/07 18:35 JST 实时参考）"
+    },
+    {
+      "label": "亚太收盘",
+      "value": "日经225 59,623.36 (▼0.54%) ｜ 上证 3,600.62 (▼0.50%) ｜ 深成 10,599.24 (▼0.95%) ｜ 韩国KOSPI 5,223.94 (▼0.34%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 50,760.79 (▼0.77%) ｜ 标普500 7,297.07 (▼1.47%) ｜ 纳斯达克 24,186.78 (▼2.37%)（12/04 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月8日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌧️ 阴有时有小雨 12 / 10℃",
+      "meta": "风力1-3级｜暂无预警｜过敏极不易发｜US AQI 137（敏感不健康・PM2.5）",
+      "advice": "穿衣：加厚外套+毛衣+伞，体感湿冷注意防寒",
+      "url": "https://feng.ifeng.com/c/8ydHyAmTvNi"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☁️ 多云转霾 3 / -2℃",
+      "meta": "东北风3-4级｜暂无预警｜过敏极低｜US AQI 155（预报重度污染・PM2.5）",
+      "advice": "穿衣：厚羽绒服+围巾+防霾口罩，减少户外久留",
+      "url": "https://news.qq.com/rain/a/20261206A04HF700"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌦️ 阴有时有雨 20 / 12℃",
+      "meta": "降水90%→80%｜暂无警报｜非飞散期｜US AQI 45（优・PM2.5）",
+      "advice": "穿衣：防水风衣+长柄伞，明早雨势较强而后升温",
+      "url": "https://weathernews.jp/onebox/tenki/tokyo/13103/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌦️ 阴有时有雨 21 / 15℃",
+      "meta": "降水80%→70%｜暂无警报｜非飞散期｜US AQI 160（不健康・PM2.5）",
+      "advice": "穿衣：薄外套+伞+口罩，晨间反常暖湿多雨",
+      "url": "https://weathernews.jp/onebox/tenki/osaka/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "🌦️ 阴有时有雨 19 / 13℃",
+      "meta": "降水80%→70%｜暂无警报｜非飞散期｜US AQI 104（敏感不健康・PM2.5）",
+      "advice": "穿衣：轻薄防雨外套+伞，湿暖多云备雨具",
+      "url": "https://weathernews.jp/onebox/tenki/osaka/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌦️ 阴有时有雨 23 / 16℃",
+      "meta": "降水80%→40%｜九州北部土砂灾害警戒｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：薄长袖+防风外套+伞，上午多雨午后渐缓",
+      "url": "https://weathernews.jp/onebox/tenki/fukuoka/40130/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】九州创纪录暴雨防灾・东京仙台冬灯与北海道积雪",
+    "body": "受停滞锋面影响，熊本南小国町今日（12/7）录得272毫米12月观测史上最大暴雨，大阪亦创12月最高最低温纪录；Weathernews预报明早关东雨势转强，随后西日本至东京反常升温至20–23℃，北海道则须注意积雪骤增。晚间雨歇时可打卡东京中城Starlight Garden与仙台“光之乐章”冬灯。国内方面，上海明日跌至10–12℃连阴湿冷，天津静稳天气致空气转重度污染，出行注意防护。",
+    "sources": [
+      {
+        "name": "Weathernews",
+        "url": "https://weathernews.jp/onebox/tenki/osaka/"
+      },
+      {
+        "name": "KAB熊本朝日放送",
+        "url": "https://www.kab.co.jp/news/article/17112424"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中共中央政治局召开会议分析研究2027年经济工作：努力稳住房地产",
+              "body": "12月7日中共中央政治局召开会议，习近平总书记主持，分析研究2027年经济工作并部署反腐败工作，提出实施更积极有效的财政政策和适度宽松的货币政策，努力稳住房地产市场，促进投资止跌回稳。",
+              "sourceName": "新华社 / 联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261207-10116712"
+            },
+            {
+              "title": "二十届中央纪委七次全会定于明年1月11日至13日召开",
+              "body": "12月7日中共中央政治局会议听取中央纪委国家监委工作汇报，同意明年1月11日至13日召开二十届中央纪律检查委员会第七次全体会议，强调严肃换届纪律，把好政治关、作风关与廉洁关。",
+              "sourceName": "联合早报 / 国家卫健委转发",
+              "sourceURL": "https://www.nhc.gov.cn/wjw/mtbd/202612/c667b9437f204fc7b60de991b2fedcd9.shtml"
+            },
+            {
+              "title": "A股三大指数集体收跌：沪指跌0.50%险守3600点，市场缩量4550亿元",
+              "body": "12月7日A股震荡回调，上证指数跌0.50%报3,600.62点，深证成指跌0.95%报10,599.24点，创业板指跌2.25%；全市场成交15,851亿元缩量4,550亿元，白酒与贵金属板块逆势走强。",
+              "sourceName": "东方财富网 / 富途",
+              "sourceURL": "https://finance.eastmoney.com/a/202612073948860584.html"
+            },
+            {
+              "title": "2026金砖国家治国理政研讨会暨人文交流论坛明日在厦门开幕",
+              "body": "中国外文局消息，12月8日至9日金砖国家治国理政研讨会暨人文交流论坛将在福建厦门举办，为2027年金砖“中国年”暖场开道，助力金砖合作开启第三个“金色十年”。",
+              "sourceName": "中国外交网",
+              "sourceURL": "https://cn.chinadiplomacy.org.cn/2026-12/07/content_118803578.shtml"
+            },
+            {
+              "title": "康宁杰瑞（09966.HK）在ESMO亚洲年会公布JSKN016治疗NSCLC结果",
+              "body": "财华社12月7日报道，康宁杰瑞制药-B正式披露双抗ADC药物JSKN016治疗非小细胞肺癌（NSCLC）的最新临床研究结果于2026年ESMO亚洲年会公布，进一步拓展国产创新药出海声量。",
+              "sourceName": "财华社",
+              "sourceURL": "https://www.finet.hk/newscenter/news_content/6b1642b51bbb08741aa4862d"
+            },
+            {
+              "title": "上海明起三日阴雨湿冷气温跌至10–12℃，空气伴轻度污染",
+              "body": "上海昨日徐家汇站创下26.2℃的12月单日最高温新纪录后，冷空气自今夜起全面发力；明日（12/8）阴到多云有时有小雨、气温骤降至10–12℃，周三至周四续跌至7–11℃。",
+              "sourceName": "凤凰网 / 腾讯新闻",
+              "sourceURL": "https://feng.ifeng.com/c/8ydHyAmTvNi"
+            },
+            {
+              "title": "天津明日静稳转差迎重度污染，全天徘徊-2至3℃",
+              "body": "气象监测显示，天津今日阴冷转差为轻度污染，明日（12/8）多云伴东北风3–4级、最高温3℃最低-2℃，空气质量预计恶化至重度污染，敏感人群外出宜佩戴防霾口罩。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261206A04HF700"
+            },
+            {
+              "title": "腾讯CodeV发布AI视频导演级控制能力，国产多模态应用再提速",
+              "body": "12月7日行业资讯披露，腾讯CodeV新增“导演级控制（Director-Level Control）”功能，显著提升AI视频生成的运镜与叙事连贯度，加速影视与短视频创作工业化落地。",
+              "sourceName": "Emergent",
+              "sourceURL": "https://emergent.sh/news/anthropic-ceo-backs-global-ai-pause-if-china"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本要闻与全球政经",
+      "sections": [
+        {
+          "title": "日本要闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "高市早苗首相在参院首次提及动用“外为特会”盈余作为食品减税财源",
+              "body": "12月7日参议院消费税与支援金法案特别委员会上，高市早苗首相强调不依赖赤字国债，首次具体提出将外国外汇资金特别会计（外为特会）盈余限期2–3年全额转入一般会计以保障减税财源。",
+              "sourceName": "KAB / 朝日系",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "高市首相在参院重申继续留任关芳弘文科相，称此前游说投票并不违规",
+              "body": "12月7日参院特别委上，立宪民主党小西洋之质询关芳弘文部科学相问责案风波；高市首相再次表态力挺留任，并称自己呼吁参议员投反对票并不违反日本宪法或内阁法。",
+              "sourceName": "每日新闻",
+              "sourceURL": "https://mainichi.jp/articles/20261207/k00/00m/010/096000c"
+            },
+            {
+              "title": "中教审提出学习指导要领修订答申案：扩充信息教育与学校裁量权",
+              "body": "日本中央教育审议会12月7日公布学习指导要领修订答申案，明确大幅扩充编程与AI信息素养教育，同时在各学科课时安排上赋予中小学校更大自主裁量权。",
+              "sourceName": "KAB / 朝日系",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "美媒曝美政府拒绝日本在国内扩大“爱国者”导弹生产的请求",
+              "body": "12月7日日媒援引美媒报道，美国政府已拒绝日本提出的在本土扩大“爱国者”防空导弹生产的请求，日美防卫装备协同产能瓶颈再度浮现。",
+              "sourceName": "KAB / 朝日系",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "熊本南小国町暴雨272毫米刷新12月纪录，球磨川大瀬桥竣工",
+              "body": "受锋面持续滞留影响，熊本县南小国町今日录得272毫米12月观测史上最大暴雨，井芹川昨夜一度发Level 4避难指示、九州道通行止已解除；同日2020年熊本豪雨冲毁的球磨川大瀬桥正式建成。",
+              "sourceName": "KAB 熊本朝日放送",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "大阪录得12月史上最高最低温，明日东日本早强雨后全线反常升温",
+              "body": "Weathernews 12月7日报道，今晨大阪最低温刷新12月历史最高纪录；预计明早（12/8）关东地区雨势短暂增强，随后西日本至东京午后冲上20–23℃，北海道则须防积雪剧增。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/osaka/"
+            },
+            {
+              "title": "日经225今日收跌0.54%报59,623点，日经迷你期货ABN成交居首",
+              "body": "12月7日东京股市延续弱势震荡，日经225指数收报59,623.36点（-0.54%），持续在6万点下方整理；日经225迷你期货12月限日中成交居首为ABN清算证券（24.38万手）。",
+              "sourceName": "株探新闻",
+              "sourceURL": "https://s.kabutan.jp/news/n202612071221/"
+            }
+          ]
+        },
+        {
+          "title": "全球政治要闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "Anthropic CEO表态：若中国同步加入，愿支持全球暂停前沿AI研发",
+              "body": "12月7日美媒披露Anthropic首席执行官最新表态，称若中国同步参与协调放缓，其愿支持全球性AI研发暂停（Global AI Pause）；分析指该表态属地缘政策立场，尚无实际条约或停工计划。",
+              "sourceName": "Emergent / Yahoo",
+              "sourceURL": "https://emergent.sh/news/anthropic-ceo-backs-global-ai-pause-if-china"
+            },
+            {
+              "title": "中俄印等金砖国家明日齐聚厦门，共商治国理政与2027“中国年”",
+              "body": "2026金砖国家治国理政研讨会暨人文交流论坛明日在厦门启幕，各方将围绕全球南方现代化治理经验、多边人文互鉴及2027年金砖轮值主席国筹备展开深入对话。",
+              "sourceName": "中国外交网",
+              "sourceURL": "https://cn.chinadiplomacy.org.cn/2026-12/07/content_118803578.shtml"
+            },
+            {
+              "title": "日美防卫合作遇阻：美方否决日本本土扩产“爱国者”导弹方案",
+              "body": "面对印太地区防空导弹库存紧缺，日本原拟推动在本土扩大爱国者导弹联合产能以回补美日库存，但美方12月7日最新表态予以拒绝，引发东京防卫圈热议。",
+              "sourceName": "KAB / 朝日系",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "日本参院激辩外为特会与减税财源，在野党质疑赤字风险",
+              "body": "12月7日日本参议院特别委员会围绕高市早苗政府食品消费减税法案展开攻防，国民民主党与立宪民主党接连追问外为特会盈余挪用对日圆汇率干预弹药的影响。",
+              "sourceName": "KAB / 每日新闻",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "日本央行12月7日外汇市况：美元兑日圆17:00报160.65-67",
+              "body": "日本银行金融市场局12月7日公布每日外汇市场报告，东京汇市17:00美元兑日圆报160.65–160.67，欧元兑美元报1.0829–1.0830，汇市整体在160关口上方窄幅蓄势待本周FOMC决议。",
+              "sourceName": "日本银行",
+              "sourceURL": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261207.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技与医药IVD",
+      "sections": [
+        {
+          "title": "全球经济与科技",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "标普全球调查：全球企业AI投资率升至28%，但生产力与营收回报不及预期",
+              "body": "标普全球12月7日发布覆盖6,500余家企业的PMI AI专项调查：2026年全球28%私营企业投资AI（2025年为23%，2027年预计达三分之一），但企业对未来营收与效率提升的预期较去年有所降温。",
+              "sourceName": "TNGlobal / S&P Global",
+              "sourceURL": "https://technode.global/2026/12/07/global-ai-investment-rises-but-business-returns-fall-short-of-expectations-sp/"
+            },
+            {
+              "title": "彭博情报大幅下调AI新云基建预期：2027–2030资本开支砍掉40%",
+              "body": "彭博情报12月7日发布最新研报，因融资收紧与电力审批障碍加剧，将2027至2030年AI新云（Neocloud）数据中心资本开支预测由1.27万亿美元大幅下调40%至7,548亿美元。",
+              "sourceName": "Emergent / Bloomberg",
+              "sourceURL": "https://emergent.sh/news/ai-neoclouds-spend-40-less-data-centers"
+            },
+            {
+              "title": "尼康今日宣布与美Deca签署晶圆级封装技术Adaptive Patterning授权意向",
+              "body": "12月7日尼康企业信息公告，正式与美国Deca Technologies签署基本合意书，拟引进其先进半导体封装Adaptive Patterning技术授权，持续加码AI时代先进封装光刻与制造版图。",
+              "sourceName": "Nikon",
+              "sourceURL": "https://www.jp.nikon.com/company/news/"
+            },
+            {
+              "title": "ElevenLabs Flows今日上线视频编辑器与声线设计工作流",
+              "body": "12月7日AI音频龙头ElevenLabs宣布旗下Flows平台新增集成视频剪辑器与定制化声线设计工具，进一步打通从多语种配音到成片输出的一站式AIGC内容生产管线。",
+              "sourceName": "Emergent",
+              "sourceURL": "https://emergent.sh/news/anthropic-ceo-backs-global-ai-pause-if-china"
+            },
+            {
+              "title": "亚洲股市周一延续承压：韩国KOSPI跌0.34%、深成跌0.95%",
+              "body": "12月7日亚太主要股指普遍微幅收低，日经225跌0.54%、上证跌0.50%、深证成指跌0.95%、韩国KOSPI跌0.34%报5,223.94点，全球资金静待本周美联储FOMC决议指引方向。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/KOSPI:KRX"
+            }
+          ]
+        },
+        {
+          "title": "医药、IVD与生物科技（含NSCLC前沿）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士胶片富山化学青霉素原料药新厂今日竣工，筑牢日本抗生素供应链",
+              "body": "12月7日富士胶片宣布旗下富山化学富山第一工厂青霉素类抗生素原料药（API）新产线竣工，作为日本《经济安全保障推进法》重点扶持项目，携手明治制果与大冢化学实现β-内酰胺类药物全链条国产化。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://www.fujifilm.com/jp/en/news/hq/14251"
+            },
+            {
+              "title": "康宁杰瑞JSKN016治疗NSCLC临床研究数据亮相2026 ESMO亚洲年会",
+              "body": "12月7日康宁杰瑞制药-B披露，其HER2/TROP2双特异性ADC药物JSKN016用于治疗非小细胞肺癌（NSCLC）的最新临床研究结果正式在2026年ESMO亚洲年会公布。",
+              "sourceName": "财华社",
+              "sourceURL": "https://www.finet.hk/newscenter/news_content/6b1642b51bbb08741aa4862d"
+            },
+            {
+              "title": "2026美FDA与EU MDR抗菌敷料及医疗器械分类合规对比新规解析",
+              "body": "12月7日Pure Global发布深度合规指南，系统比对FDA 2026年新设SHAII类De Novo抗菌敷料分类（DEN250006）与欧盟MDR规则4下的IIa/IIb类路径，助力IVD及医械企业精准同步申报欧美市场。",
+              "sourceName": "Pure Global",
+              "sourceURL": "https://www.pureglobal.com/ja/blog-posts/2026-12-07-wound-dressing-classification-fda-sha-exemptions-eu-mdr-2026"
+            },
+            {
+              "title": "熊本县因宫崎禽流感疫情紧急上调全县防疫警戒级别",
+              "body": "KAB熊本朝日放送12月7日午间通报，鉴于邻近宫崎县发生高致病性禽流感疫情，熊本县政府今日正式宣布上调全县动物防疫戒备等级，加强养殖场消毒与流调排查。",
+              "sourceName": "KAB 熊本朝日放送",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊精选（AI 产业实证 & 肿瘤转化）",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "从S&P全球6,500家企业实证到NSCLC双抗ADC：2026年末技术转化进入深水区",
+              "body": "12月7日标普全球PMI专项调查揭示：尽管全球企业AI投资占比攀升至28%（中型企业过去12个月生产率净改善达47%），但营收转化仍滞后于预期，资本开支正从盲目扩张转向严苛ROI验证；与此同时在生物医药转化前线，康宁杰瑞双抗ADC JSKN016在NSCLC人群披露临床数据、富士胶片投建抗生素API国产基地，技术落地正全面回归临床刚需与供应链安全。",
+              "sourceName": "S&P Global / 财华社",
+              "sourceURL": "https://technode.global/2026/12/07/global-ai-investment-rises-but-business-returns-fall-short-of-expectations-sp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜影像器材・社交热议与明日大事",
+      "sections": [
+        {
+          "title": "相机与摄影器材速递",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "尼康最新旗舰APS-C微单Z70与NIKKOR Z DX 8-16mm f/2.8 VR本月登场",
+              "body": "尼康官方12月最新产品动态显示，实现APS-C无反全球最高有效像素与最快连拍的“尼康Z70”以及恒定F2.8超广角变焦“NIKKOR Z DX 8-16mm f/2.8 VR”已于12月3日正式发布，同时尼康ZR固件Ver.2.00已开放下载。",
+              "sourceName": "Nikon",
+              "sourceURL": "https://www.jp.nikon.com/company/news/"
+            },
+            {
+              "title": "尼康今日签署美Deca封装技术授权意向，深化传感器与工业光学布局",
+              "body": "12月7日尼康宣布与美国Deca Technologies达成Adaptive Patterning技术授权基本合意，将其高精度光刻与先进封装能力从相机影像延伸至下一代AI芯片与工业检测双视觉相机生态。",
+              "sourceName": "Nikon",
+              "sourceURL": "https://www.jp.nikon.com/company/news/"
+            }
+          ]
+        },
+        {
+          "title": "日本 / 全球社交与文化热议",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "熊本南小国町12月暴雨272毫米破纪录，“像梅雨季的十二月”登热搜",
+              "body": "12月7日日本南部多地强降雨叠加反常高温，“十二月却像梅雨季（まるで梅雨）”成为日本X平台热词；大阪今晨最低温更创12月历史新高，民众直呼今年冬天衣柜彻底凌乱。",
+              "sourceName": "Weathernews / KAB",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/osaka/"
+            },
+            {
+              "title": "上海昨日26.2℃再破纪录今日“断崖降温”，网友晒羽绒服回归照",
+              "body": "继12月5日25.2℃后，上海12月6日再以26.2℃刷新12月单日最高温纪录；今日冷空气携阴雨抵沪后气温急转直下，微博与小红书满屏都是“昨天短袖今天羽绒服”的申城温差实录。",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8ydHyAmTvNi"
+            }
+          ]
+        },
+        {
+          "title": "明日大事预告（2026年12月8日・火曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇨🇳 2026金砖国家治国理政研讨会暨人文交流论坛明日在厦门开幕",
+              "body": "12月8日至9日金砖国家治国理政研讨会暨人文交流论坛将在福建厦门隆重举行，为2027年金砖“中国年”预热并共话全球南方治理与人文互鉴。",
+              "sourceName": "中国外交网",
+              "sourceURL": "https://cn.chinadiplomacy.org.cn/2026-12/07/content_118803578.shtml"
+            },
+            {
+              "title": "🇯🇵 东京Big Sight“2026好工作兴业展”明日开幕，周三接档SEMICON",
+              "body": "12月8日至9日东京Big Sight举办“2026‘よい仕事おこし’フェア”中小企业对接展，紧接着12月9日将迎来全球半导体盛会SEMICON Japan 2026。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            },
+            {
+              "title": "🇯🇵 日本“AX・DX SUMMIT 2026”明日12:00—17:20线上开幕",
+              "body": "12月8日至9日日本数字化与AI转型峰会“AX・DX SUMMIT 2026”在线举行，Miidas CPO/CAIO辻隆太等嘉宾将于13:50分享AI赋能中小企业招聘与业务提效实战。",
+              "sourceName": "Miidas",
+              "sourceURL": "https://miidas.co.jp/newsrelease/20261204/"
+            },
+            {
+              "title": "🇯🇵 明早关东地区雨势转强而后西东日本升温至20–23℃，北海道防暴雪",
+              "body": "Weathernews预报12月8日清晨东京等关东地区降雨一度转强，白天转晴暖冲至20℃；北海道则有积雪显著增加风险，东北至九州南部须备伞防突发强雨。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/osaka/"
+            },
+            {
+              "title": "🇨🇳 天津明日迎重度污染伴-2℃严寒，上海10–12℃连阴小雨",
+              "body": "明日天津多云但受静稳传输影响空气质量预计达重度污染，最低跌至-2℃；上海延续10–12℃阴雨湿冷天气，两地市民早高峰通勤均须做好防寒与防护。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261206A04HF700"
+            },
+            {
+              "title": "🇺🇸 美联储12月FOMC议息会议明日开启（周三公布利率决议）",
+              "body": "市场高度关注的美联储12月FOMC两日议息会议将于美东时间周二（12/8）拉开帷幕，主席凯文·沃什如何在AI生产率红利与顽固通胀之间平衡利率政策成为全球焦点。",
+              "sourceName": "International Finance",
+              "sourceURL": "https://internationalfinance.com/macroeconomy/ai-boom-puts-warsh-in-an-inflation-bind-ahead-of-key-fed-meet-in-december/"
+            },
+            {
+              "title": "🇺🇸 托尔兄弟（TOL）明早（美东周二8:30）举行财报电话会议",
+              "body": "美国豪华住宅建筑商托尔兄弟继今日盘后披露财报后，将于美东时间12月8日8:30（北京时间21:30）举行电话会，解读高利率下美国高端住宅订单与毛利率走势。",
+              "sourceName": "Investing.com",
+              "sourceURL": "https://cn.investing.com/news/stock-market-news/article-3701266"
+            },
+            {
+              "title": "🇨🇳 国家大剧院12月“邂逅室内乐”与建院19周年系列演出本周接力",
+              "body": "北京国家大剧院12月重磅演出季本周持续升温，包括2024利兹国际钢琴赛银奖得主陈俊言室内乐专场及建院十九周年特别交响音乐会。",
+              "sourceName": "搜狐 / 国家大剧院",
+              "sourceURL": "https://www.sohu.com/a/1107914187_121119387"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明早东京羽田/成田早高峰降雨转强，下午迅速转暖",
+              "body": "12月8日清晨东京圈降水概率高达90%且雨势较强，乘坐早班机抵离羽田、成田机场的旅客建议预留充足地面交通时间；午后气温回升至20℃且雨势渐缓。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/tokyo/13103/"
+            },
+            {
+              "title": "北海道明日积雪恐显著增加，新千岁机场严防除冰延误",
+              "body": "Weathernews 12月7日傍晚提醒，明日北海道降雪增强且局部积雪明显增加，计划经新千岁或旭川机场中转赴东京/上海的旅客务必实时查询航司除冰与起降动态。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/osaka/"
+            },
+            {
+              "title": "熊本与九州北部仍处土砂灾害戒备期，铁路出行留意临调",
+              "body": "熊本南小国町今日创272毫米暴雨纪录后，明日（12/8）上午福冈降水概率仍达80%，九州新干线与地方在来线沿线边坡地质松软，出行宜留意JR九州最新运行情报。",
+              "sourceName": "KAB / Weathernews",
+              "sourceURL": "https://www.kab.co.jp/news/article/17112424"
+            },
+            {
+              "title": "津沪双城明日空气与天气转折：天津防重霾、上海湿冷小雨",
+              "body": "12月8日天津预计现重度污染且气温低至-2℃，上海浦东/虹桥延续10–12℃小雨湿冷；往返两地差旅人士记得随身携带折叠伞与N95防护口罩。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261206A04HF700"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本财团馆】泉屋博古馆东京《唐物诞生》进入最后一周（至12/13）",
+              "body": "六本木泉屋博古馆东京特别展《唐物诞生——探寻茶之汤设计的源流》已进入最后一周展期（至12月13日），以中国古代青铜胡铜花入与金工陶瓷串联东亚茶道美学；同在六本木的三得利美术馆亦将于12月12日揭幕《法华经的美术》大展。",
+              "sourceName": "artscape / 三得利美术馆",
+              "sourceURL": "https://artscape.jp/exhibitions/83030/"
+            },
+            {
+              "title": "【东京冬灯与名馆】东京中城Starlight Garden & 根津美术馆冬季展",
+              "body": "看完泉屋博古馆或三得利美术馆，傍晚可步行打卡六本木东京中城梦幻蓝色灯海“Starlight Garden”；南青山根津美术馆12月5日新启幕的冬季特展亦正值展期初段（展至1/17）。",
+              "sourceName": "note / 根津美术馆",
+              "sourceURL": "https://note.com/plastic_girl/n/n13d1a771b605"
+            },
+            {
+              "title": "【东北与九州】仙台“光之乐章”定禅寺通灯海 & 九州国博圣诞音乐会",
+              "body": "东北冬季标志性盛景仙台定禅寺通“SENDAI光之乐章”榉树灯海璀璨迎客；九州方面，太宰府九州国立博物馆将于12月23日邀音乐剧名家井上芳雄举办270席限定圣诞迷你音乐会。",
+              "sourceName": "Discover Sendai / Japan News Break",
+              "sourceURL": "https://discoversendai.travel/places/sendai-pageant-of-starlight/"
+            },
+            {
+              "title": "【中国交响与舞台】国家大剧院建院19周年音乐会 & 中国交响乐团冬演",
+              "body": "北京国家大剧院12月迎来建院十九周年特别策划交响音乐会及钢琴家陈俊言“邂逅室内乐”；中国交响乐团亦同步献演谭盾合唱协奏曲《九歌》与贝多芬第九交响曲。",
+              "sourceName": "搜狐 / 中国交响乐团",
+              "sourceURL": "https://www.sohu.com/a/1107914187_121119387"
+            },
+            {
+              "title": "【沪津苏文博】上博东馆《八大山人》& 天博织锦展（倒计时2天）",
+              "body": "上海博物馆东馆《大音希声——八大山人的艺术世界》正适合本周湿冷阴雨天静心细品；南京博物院清乾隆转旋盖瓶展热展中，天津博物馆南方少数民族织锦展仅剩最后2天（12/9闭幕）。",
+              "sourceName": "上观新闻 / Trip.com",
+              "sourceURL": "https://www.jfdaily.com/sgh/detail?id=4102106"
+            },
+            {
+              "title": "【本月书影推荐】上海电影博物馆120周年大展 & 东大《鸡与人类文化》",
+              "body": "影迷推荐徐汇区上海电影博物馆《到上海去——纪念中国电影诞生120周年特展》，近八成珍贵胶片与史料首次公开展出；东京大学综合研究博物馆今日新开幕的《鸡与人类文化》特展亦极具趣味性。",
+              "sourceName": "Meet in Shanghai / 东大博物馆",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            },
+            {
+              "title": "【关西与国立馆】京都国立博物馆冬展预告 & 大阪中之岛冬日灯海",
+              "body": "京都国立博物馆将于12月22日接连启幕《新春羊生肖展》与《茶之汤道具》双特展，适合年底关西文化巡礼；大阪中之岛“光之文艺复兴”与御堂筋蓝紫灯海本周持续点亮，伴着21℃反常暖夜漫步最惬意。",
+              "sourceName": "京都国立博物馆 / WAUG",
+              "sourceURL": "https://www.kyohaku.go.jp/jp/exhibitions/upcoming.html"
+            },
+            {
+              "title": "【沪上艺术双展】上海琉璃艺术博物馆25周年展 & 浦东美术馆《声音剧场》",
+              "body": "上海琉璃艺术博物馆《璃光共曜廿五载》现代玻璃艺术联展本周正常迎客；浦东美术馆亦已进入布展冲刺，12月18日将正式揭幕瑞士声音艺术家迪米特里·德·佩罗全球最大规模个展《声音剧场》。",
+              "sourceName": "Meet in Shanghai / 腾讯",
+              "sourceURL": "https://www.meet-in-shanghai.net/tc/news/collection-shanghai-museum-mustsee-exhibition-list-in-december-096382/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬暖（ふゆぬくし / Fuyu-nukushi）・冬日暖阳",
+              "body": "日本岁时记中用来形容严冬时节却意外暖和、令人感到一丝惬意又略带违和感的仲冬季语。今日（12/7）大雪节气恰逢日本西半部与明日东京冲上20–23℃的反常暖意，而上海却从26.2℃骤跌至10℃，更凸显今年东亚冬季“暖湿与寒潮剧烈拉锯”的独特气象。",
+              "sourceName": "日本岁时记 / Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/osaka/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "今日12月7日恰逢“大雪”节气，可东亚的天空却一点也不按节气出牌：熊本南小国町创下272毫米十二月暴雨纪录，大阪晨间暖出史上新高；上海刚在26.2℃里过完周末，今夜便瞬间跌回10℃湿冷阴雨。政治与经济舞台同样在重新校准预期——中央政治局会议定调“稳住房地产”与适度宽松货币政策，标普与彭博情报则同步给狂飙的AI基建算起“回报账”，提醒市场在明年FOMC与结构改革前保持一份清醒与定力。"
+      }
+    }
+  ]
+}
