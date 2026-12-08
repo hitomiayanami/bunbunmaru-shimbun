@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-08",
+  "editionTitle": "2026年12月8日（火）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 10/8℃ 密云湿冷(AQI 137) ｜ 天津 0/-5℃ 多云严寒(AQI 87) ｜ 东京 14/10℃ 雨有时止(AQI 45) ｜ 大阪 17/11℃ 多云(AQI 160)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/12)还有 4 天 ｜ 💼 周二过半！本周正常双休无调休，再坚持三天迎周末 ｜ 💼 火曜日クリア！今週末は通常の土日二連休です"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 24 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 24 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 160.60 ｜ CNY/JPY 24.09 ｜ USD/CNY 6.67（12/08 18:45 JST 实时参考）"
+    },
+    {
+      "label": "亚太收盘",
+      "value": "日经225 60,012.33 (▲0.65%) ｜ 上证 3,639.59 (▲1.08%) ｜ 深成 10,768.18 (▲1.59%) ｜ 韩国KOSPI 5,328.41 (▲2.00%)"
+    },
+    {
+      "label": "美股前收",
+      "value": "道琼斯 50,420.61 (▼0.67%) ｜ 标普500 7,222.54 (▼1.02%) ｜ 纳斯达克 23,826.04 (▼1.49%)（12/07 美股收盘）"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月9日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "☁️ 密云阴冷 10 / 8℃",
+      "meta": "风力<3级｜暂无预警｜过敏极不易发｜US AQI 137（敏感不健康・PM2.5）",
+      "advice": "穿衣：厚大衣/羽绒服+围巾，体感阴冷偶有短时小雨",
+      "url": "https://www.info.gov.hk/gia/wr/202612/08/P2026120800327.htm"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☁️ 多云严寒 0 / -5℃",
+      "meta": "微风转北风｜暂无预警｜过敏极低｜US AQI 87（中等・PM2.5）",
+      "advice": "穿衣：加厚羽绒服+帽子手套，寒流过境昼夜冰冻",
+      "url": "https://www.info.gov.hk/gia/wr/202612/08/P2026120800327.htm"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌧️ 雨有时止 14 / 10℃",
+      "meta": "降水80%→90%｜暂无警报｜非飞散期｜US AQI 45（优・PM2.5）",
+      "advice": "穿衣：防水风衣/大衣+长柄伞，早晚赏灯备雨具",
+      "url": "https://weathernews.jp/onebox/tenki/tokyo/13103/week.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "⛅ 阴转多云 17 / 11℃",
+      "meta": "降水40%｜暂无警报｜非飞散期｜US AQI 160（不健康・PM2.5）",
+      "advice": "穿衣：秋冬季外套+口罩，雨水渐止气温小幅回落",
+      "url": "https://weathernews.jp/onebox/tenki/osaka/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "☁️ 阴天 17 / 11℃",
+      "meta": "降水40%→40%｜暂无警报｜非飞散期｜US AQI 104（敏感不健康・PM2.5）",
+      "advice": "穿衣：防风外套，全天多云备折叠伞以防零星小雨",
+      "url": "https://weathernews.jp/onebox/tenki/aichi/23100/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "☁️ 阴天 16 / 13℃",
+      "meta": "降水40%→40%｜暂无警报｜非飞散期｜US AQI 78（中等・PM2.5）",
+      "advice": "穿衣：薄大衣/夹克，较今日23℃明显降温6℃",
+      "url": "https://weathernews.jp/onebox/tenki/fukuoka/40133/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】东京三地标倒计时100天特别点灯・冬夜降温赏灯指南",
+    "body": "明日（12/9）17:30—24:00，为迎接“GREEN×EXPO 2027”（横滨国际园艺博览会）开幕倒计时100天，东京晴空塔、东京都厅舍与东京塔将首次三地同步点亮特别灯光，搭配丸之内仲通香槟金灯海与横滨红砖仓库圣诞市集极具冬日仪式感（明日东京有雨10–14℃，夜游请备伞）。国内方面，上海明日全天湿冷仅8–10℃，天津降至-5至0℃冰点以下，室内观展与热食暖饮最惬意。",
+    "sources": [
+      {
+        "name": "PR TIMES",
+        "url": "https://prtimes.jp/main/html/rd/p/000000203.000097656.html"
+      },
+      {
+        "name": "香港天文台",
+        "url": "https://www.info.gov.hk/gia/wr/202612/08/P2026120800327.htm"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜国内与日本要闻",
+      "sections": [
+        {
+          "title": "国内要闻（中国）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中国文联十二大、中国作协十一大在京隆重开幕，习近平出席并讲话",
+              "body": "新华社12月8日电，中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会今日在京开幕，习近平总书记发表重要讲话，勉励广大文艺工作者讴歌时代、书写人民。",
+              "sourceName": "新华网",
+              "sourceURL": "http://www.news.cn/politics/20261208/a0cdb75a97d947edb0f4a4aacc7d4b3d/c.html"
+            },
+            {
+              "title": "海关总署：前11个月我国货物贸易进出口总值49.8万亿元，同比增20.8%",
+              "body": "财联社12月8日援引海关总署最新统计，今年前11个月我国货物贸易进出口总值达49.8万亿元，同比增长20.8%；其中出口28.87万亿元（+18.1%），进口20.93万亿元（+24.6%），集成电路出口延续倍增。",
+              "sourceName": "东方财富网 / 财联社",
+              "sourceURL": "https://finance.eastmoney.com/a/202612083949902886.html"
+            },
+            {
+              "title": "A股全线反弹：沪指涨1.08%收3,639.59点，超5,200股飘红、110股涨停",
+              "body": "12月8日A股强势回暖，上证指数涨1.08%报3,639.59点，深成指涨1.59%报10,768.18点，科创50涨2.85%；全市场逾5,200只个股上涨、110股涨停，人形机器人、可控核聚变、黄金与大消费掀涨停潮。",
+              "sourceName": "新华财经 / 北京日报",
+              "sourceURL": "https://news.bjd.com.cn/2026/12/08/12059470.shtml"
+            },
+            {
+              "title": "中国商飞在珠海航展斩获210架C919与40架C909新订单",
+              "body": "香港新闻网12月8日报道，在珠海举行的中国国际航空航天博览会上，中国商飞宣布获得国内多家航司及租赁商合计210架C919国产大飞机与40架C909支线客机订单，大飞机板块今日应声大涨。",
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            },
+            {
+              "title": "海光信息本月将发布新一代国产高端GPU“深算四号（DCU-4G）”",
+              "body": "财联社12月8日获悉，海光信息将于本月发布国产高端GPU深算四号，超节点性能有望对标国际旗舰；中信证券同日研报亦披露推理端昇腾950DT已达国际B卡40%水准，国产算力加速协同突破。",
+              "sourceName": "北京日报 / 财联社",
+              "sourceURL": "https://news.bjd.com.cn/2026/12/08/12059470.shtml"
+            },
+            {
+              "title": "阿里巴巴正式发布新一代视频生成大模型HappyWan",
+              "body": "12月8日科技快讯披露，阿里巴巴新一代视频生成大模型HappyWan正式发布，进一步强化物理规律一致性、人物动作连贯性及多镜头叙事能力，国内AIGC视频大模型竞争持续白热化。",
+              "sourceName": "东方财富网 / 财联社",
+              "sourceURL": "https://finance.eastmoney.com/a/202612083949902886.html"
+            },
+            {
+              "title": "乘联分会：11月新能源乘用车国内零售124.6万辆，同比微降5.8%",
+              "body": "乘联分会12月8日公布11月车市数据，当月新能源乘用车国内零售销量达124.6万辆，同比小幅下降5.8%；但头部新势力结构分化显著，小鹏、小米等品牌仍保持月销5万–6万辆高位。",
+              "sourceName": "北京日报 / 财联社",
+              "sourceURL": "https://news.bjd.com.cn/2026/12/08/12059470.shtml"
+            },
+            {
+              "title": "央行连续25个月增持黄金储备，公安部网安局通报大模型合规检查",
+              "body": "东方财富12月8日报道中国央行已连续25个月增持黄金，带动四川黄金、招金黄金等涨停；此外公安部网安局近期通报对已备案大模型开展监督检查，指多数厂商仍缺乏可验证管控能力。",
+              "sourceName": "东方财富 / 香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本要闻与全球政经",
+      "sections": [
+        {
+          "title": "日本要闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "经产省宣布明年4月在产总研创设“半导体设计据点”，云端赋能企业与高校",
+              "body": "12月8日赤泽亮正经济产业大臣在阁议后记者会宣布，将在产业技术综合研究所（AIST）设立半导体设计支援据点并由全资子公司运营，明年4月起通过云端向企业与大学提供尖端设计环境与专家指导。",
+              "sourceName": "日本经济产业省",
+              "sourceURL": "https://www.meti.go.jp/speeches/kaiken/2026/20261208001.html"
+            },
+            {
+              "title": "日本9月价格转嫁率升至57.5%，官公需首次专项调查仅52.7%",
+              "body": "经济产业省12月8日公布2026年9月“价格谈判促进月间”结果：调查30万家民间中小企后价格转嫁率由54.7%升至57.5%；首次针对15万家中小企的政府采购（官公需）专项转嫁率仅52.7%，低于民间水准。",
+              "sourceName": "日本经济产业省",
+              "sourceURL": "https://www.meti.go.jp/speeches/kaiken/2026/20261208001.html"
+            },
+            {
+              "title": "日本央行12月加息概率走高，但7–9月GDP负增长令明年路径存疑",
+              "body": "外媒12月8日报道，因日本国内通胀持续高于2%且日圆贬值推升输入性物价，市场预计日本央行12月议息会议大概率再次加息；但鉴于三季度实际GDP负增长且个人消费偏弱，2027年加息节奏仍具不确定性。",
+              "sourceName": "Gaitame",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/08/144602"
+            },
+            {
+              "title": "自民党标准战略小委员会：高市内阁17大重点战略有16项涉国际标准",
+              "body": "12月8日自民党知识产权战略调查会标准化战略小委员会（佐藤启委员长）听取各省厅汇报，强调2029年IEC国际电工大会将在横滨召开，日本必须抢占国际规则制定主导权。",
+              "sourceName": "自由民主党",
+              "sourceURL": "https://www.jimin.jp/news/information/214800.html"
+            },
+            {
+              "title": "日本与蒙古启动税收协定谈判，第64届全国技能奥林匹克闭幕",
+              "body": "日本政府公报12月8日汇总：外务省与财务省今日宣布与蒙古国启动双边租税条约缔结谈判；高市首相与圣多美和普林西比总统互致建交50周年贺电；厚生劳动省主办的“第64届技能五轮全国大会”今日闭幕。",
+              "sourceName": "日本政府广报",
+              "sourceURL": "https://www.gov-online.go.jp/info/"
+            },
+            {
+              "title": "经产省推进原油采购多元化三法案，JOGMEC修正案仍在国会审议",
+              "body": "赤泽经产相12月8日回应中东局势下的能源供应提问时表示，临时国会提交的确保原油与金属矿产稳定供应三项法案中已有两项获批成立，剩余JOGMEC法案修正案正力争在本会期内通过。",
+              "sourceName": "日本经济产业省",
+              "sourceURL": "https://www.meti.go.jp/speeches/kaiken/2026/20261208001.html"
+            },
+            {
+              "title": "日经225重返6万点大关收涨0.65%，韩国KOSPI强弹2.00%",
+              "body": "12月8日亚太股市摆脱隔夜美股回调阴霾低开高走，日经225盘中一度下探58,608点后尾盘翻红收报60,012.33点（+0.65%），重回6万点上方；韩国KOSPI同步大涨2.00%报5,328.41点。",
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.google.com/finance/quote/NI225:INDEXNIKKEI"
+            }
+          ]
+        },
+        {
+          "title": "全球政治要闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "英国今日向议会提交全球最严社媒禁令，拟禁16岁以下使用成瘾平台",
+              "body": "彭博社援引英国数字、文化、媒体和体育部声明，英国政府于当地时间12月8日向议会正式提交新规，禁止16岁以下儿童使用具有诱导性设计机制的社交媒体平台，引发全球科技监管高度关注。",
+              "sourceName": "香港新闻网 / 彭博社",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            },
+            {
+              "title": "以色列政局生变：艾森科特欲拉拢极端正统派替代内塔尼亚胡陷两难",
+              "body": "12月8日国际报道指出，以色列政坛反对派核心人物加迪·艾森科特此前承诺征召极端正统派男性入伍，如今为凑齐议会多数取代总理内塔尼亚胡却需依赖其政党选票，组阁谈判面临未成先裂风险。",
+              "sourceName": "WORLD",
+              "sourceURL": "https://wng.org/podcasts/the-world-and-everything-in-it-december-8-2026-1796673461"
+            },
+            {
+              "title": "美联储今日开启2026年收官FOMC议息会议，市场押注加息应对3%以上通胀",
+              "body": "美联社12月8日报道，美联储于今日（周二）开启年内最后一次为期两天的FOMC议息会议；鉴于当前美国各项通胀指标仍显著高于3%且远离2%目标，市场普遍预期美联储倾向上调利率以遏制通胀。",
+              "sourceName": "Associated Press",
+              "sourceURL": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            },
+            {
+              "title": "2026金砖国家治国理政研讨会暨人文交流论坛今日在厦门召开",
+              "body": "12月8日至9日，金砖国家治国理政研讨会暨人文交流论坛在福建厦门举行，来自金砖及全球南方国家政要学者共商治理经验与人文互鉴，正式开启2027年金砖“中国年”预热。",
+              "sourceName": "中国外交网",
+              "sourceURL": "https://cn.chinadiplomacy.org.cn/2026-12/07/content_118803578.shtml"
+            },
+            {
+              "title": "第69届日本红十字会献血慈善音乐会今晚在东京歌剧城满座上演",
+              "body": "12月8日晚19:00，第69届日本红十字会献血慈善音乐会在东京歌剧城音乐厅举行，英国顶级无伴奏合唱团The King's Singers联袂日本男声组合REAL TRAUM同台献唱，全场门票售罄。",
+              "sourceName": "Sony Music Foundation",
+              "sourceURL": "https://www.smf.or.jp/concert/nisseki69/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技与医药IVD",
+      "sections": [
+        {
+          "title": "全球经济与科技",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特斯拉与SpaceX终止世纪合并谈判，特斯拉股价暴跌10.4%",
+              "body": "SpaceX（NASDAQ:SPC）在最新提交SEC的文件中披露，经董事会特别委员会评估并与特斯拉（NASDAQ:TSLA）磋商后，双方未能就交易价格及条款达成一致并终止合并谈判；12月7日美股特斯拉重挫10.4%、SpaceX跌2.9%。",
+              "sourceName": "Associated Press / 香港新闻网",
+              "sourceURL": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            },
+            {
+              "title": "美股12月7日延续AI回调：纳指跌1.49%、标普跌1.02%、道指跌0.67%",
+              "body": "因市场担忧AI资本开支能否转化为足够利润，12月7日美股芯片与AI权重普遍承压，美光科技跌6.7%、博通跌2.2%，拖累纳指跌1.49%报23,826.04点，标普500跌1.02%报7,222.54点，道指跌0.67%。",
+              "sourceName": "Google Finance / AP",
+              "sourceURL": "https://www.google.com/finance/quote/.IXIC:INDEXNASDAQ"
+            },
+            {
+              "title": "英伟达财务团队预计明日（周三）提交10-Q季报，风险披露受瞩",
+              "body": "财联社12月8日午间报道，据市场消息，英伟达财务团队预计将于美东时间周三正式提交延迟的季度财报文件（Form 10-Q），市场高度关注其中是否包含治理与出口管制相关风险披露项的调整。",
+              "sourceName": "东方财富网 / 财联社",
+              "sourceURL": "https://finance.eastmoney.com/a/202612083949902886.html"
+            },
+            {
+              "title": "澳洲联储（RBA）维持利率不变，全球央行分化静待明日FOMC点阵图",
+              "body": "Gaitame 12月8日报道，澳洲联储今日宣布维持基准利率不变但仍强调通胀管控；随着日本央行12月加息预期升温与美联储明日（12/9）公布利率决议及经济预测“点阵图”，全球汇市进入关键窗口。",
+              "sourceName": "Gaitame / FedRateCalc",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/08/144602"
+            },
+            {
+              "title": "Omdia：2026年Q3全球电视出货量同比下降5%至4,990万台",
+              "body": "技术咨询机构Omdia最新报告显示，受欧美消费需求疲软及高基数影响，2026年第三季度全球电视总出货量同比下滑5%至4,990万台，面板与彩电厂商加速向Mini LED大屏高端化突围。",
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            }
+          ]
+        },
+        {
+          "title": "医药、IVD与生物科技（含NSCLC前沿）",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "勃林格殷格翰今日举行HER2突变NSCLC线上会议，山本昇主讲HERNEXEOS实临床",
+              "body": "12月8日勃林格殷格翰（日本）主办“Lung Cancer Web Conference”，邀请国立癌症研究中心中央医院山本昇教授主讲《HERNEXEOS开发轨迹：从Beamion LUNG-1到真实世界临床》。",
+              "sourceName": "Boehringer Ingelheim",
+              "sourceURL": "https://pro.boehringer-ingelheim.com/jp/product/hernexeos/webinar-live261208hnx-lung-cancer-web-conference"
+            },
+            {
+              "title": "NIH LungSMART肺癌早筛试验今日公布洞见，本周五全美大查房汇报",
+              "body": "12月8日美国NIH合作临床试验网络发布《LungSMART试验洞见》，测试通过短信、交互式聊天机器人与科普视频组合提升社区医疗中心高危人群肺癌低剂量CT早筛完成率，将于12月11日大查房正式报告。",
+              "sourceName": "Rethinking Clinical Trials",
+              "sourceURL": "https://rethinkingclinicaltrials.org/news/december-8-2026-main-outcomes-from-the-lungsmart-trial-in-this-weeks-rethinking-clinical-trials-grand-rounds/"
+            },
+            {
+              "title": "国产算力赋能生信与物理AI：海光深算四号本月发布助力医疗超算",
+              "body": "随着海光信息本月即将发布国产高端GPU深算四号（DCU-4G）及昇腾950DT推理算力突破，国产高通量基因测序（NGS）生信比对、ctDNA甲基化早筛模型训练与AI病理辅助诊断有望进一步降本提速。",
+              "sourceName": "北京日报 / 财联社",
+              "sourceURL": "https://news.bjd.com.cn/2026/12/08/12059470.shtml"
+            },
+            {
+              "title": "中国商飞C919大单与航天标准并进，高洁净精密制造链反哺高端IVD",
+              "body": "12月8日A股精密制造、光学与特种材料板块全线走强；业内分析指航空航天与半导体设计据点建设正持续带动国产高精度流体微阀、光学传感及POCT微流控芯片加工良率提升。",
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊精选（肺癌早筛与靶向转化）",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "从Beamion LUNG-1真实世界落地到LungSMART社区早筛：全周期肺癌防控闭环",
+              "body": "12月8日肿瘤学界同步聚焦肺癌诊疗“前端筛查”与“后端靶向”双翼突破：一方面，美国NIH LungSMART试验探索利用数字化交互工具破解社区高危人群LDCT筛查依从性难题；另一方面，继zongertinib（HERNEXEOS）在《NEJM》及ESMO Asia 2026刷出16.5个月mPFS后，日本国立癌症研究中心专家今日正式展开真实世界临床转化探讨，推动HER2分子伴随诊断下沉至常规诊疗。",
+              "sourceName": "Boehringer Ingelheim / NIH Collaboratory",
+              "sourceURL": "https://rethinkingclinicaltrials.org/news/december-8-2026-main-outcomes-from-the-lungsmart-trial-in-this-weeks-rethinking-clinical-trials-grand-rounds/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜影像器材・社交热议与明日大事",
+      "sections": [
+        {
+          "title": "相机与摄影器材速递",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士胶片今日发布电影机GFX ETERNA 55固件Ver.1.20，支持机内MXF回放",
+              "body": "12月8日富士胶片正式发布中画幅电影机“FUJIFILM GFX ETERNA 55”固件Ver.1.20并更新路线图：新增MXF格式机内回放、专用遥控App“ETERNA ProRemote”及专用EVF取景器VF-GFXC2支持，Ver.1.30将新增4:3变形宽银幕反挤压。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://www.fujifilm.com/jp/ja/news/list/13924"
+            },
+            {
+              "title": "藤田美术馆明年1月举办《曜变天目》相机实拍特别内览会，今日开启关注",
+              "body": "大阪藤田美术馆宣布于2027年1月6日10:00—12:00举办《宙〜宇宙游泳〜》特别内览会，展出南宋国宝“曜变天目茶碗”并特设“用强光点亮曜变天目”环节，允许媒体与获邀者使用专业相机设备入内拍摄。",
+              "sourceName": "PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000000003.000195443.html"
+            }
+          ]
+        },
+        {
+          "title": "日本 / 全球社交与文化热议",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "“特斯拉SpaceX合并告吹”引爆全球科技圈，马斯克双股分化成热议",
+              "body": "12月8日随着SpaceX正式提交文件确认终止与特斯拉合并谈判，特斯拉股价暴跌10.4%瞬间引爆X与Reddit财经版块，网友热议估值分歧与马斯克旗下两大帝国未来各自独立融资路径。",
+              "sourceName": "Associated Press",
+              "sourceURL": "https://www.wsls.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            },
+            {
+              "title": "东京刷新全年降水量纪录，明日三地标同步点灯倒计时100天受瞩",
+              "body": "Weathernews 12月8日报道东京今年全年降水量已刷新历史同期纪录，雨夜出勤频频成为东京上班族日常吐槽；同时明日17:30晴空塔、都厅与东京塔三地同步点亮GREEN×EXPO 2027倒计时灯饰备受期待。",
+              "sourceName": "Weathernews / PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000000203.000097656.html"
+            }
+          ]
+        },
+        {
+          "title": "明日大事预告（2026年12月9日・水曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇺🇸 美联储FOMC利率决议（美东14:00）与主席记者会、点阵图重磅出炉",
+              "body": "北京时间周四凌晨3:00（美东12月9日14:00），美联储FOMC将公布12月利率决议、政策声明及最新经济预测“点阵图”，14:30主席沃什召开记者会，决定年末全球股汇债走向。",
+              "sourceName": "FedRateCalc",
+              "sourceURL": "https://fedratecalc.com/fomc-meeting-schedule/december-2026/"
+            },
+            {
+              "title": "🇺🇸 英伟达预计明日（周三）正式提交延迟的Form 10-Q季度财报",
+              "body": "市场高度紧盯英伟达财务团队预计于12月9日提交的Form 10-Q季报文件，重点排查AI芯片出口管制、供应链与公司治理风险披露条款。",
+              "sourceName": "东方财富网 / 财联社",
+              "sourceURL": "https://finance.eastmoney.com/a/202612083949902886.html"
+            },
+            {
+              "title": "🇯🇵 东京Big Sight“SEMICON Japan 2026”与有明“Wellness Tokyo”开幕",
+              "body": "全球半导体产业旗舰展“SEMICON Japan 2026”（12/9—11）明日在东京Big Sight开幕，有明GYM-EX“Wellness Tokyo 2026”及东京国际论坛“AI-产业World 2026”同日揭幕。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            },
+            {
+              "title": "🇯🇵 GREEN×EXPO 2027开幕倒计时100天：东京三大地标17:30同步点灯",
+              "body": "明日17:30—24:00，东京晴空塔、东京都厅舍与东京塔三处地标首次联动举行特别灯光秀，共庆2027年3月19日横滨国际园艺博览会开幕进入百日倒计时。",
+              "sourceName": "PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000000203.000097656.html"
+            },
+            {
+              "title": "🇨🇳 天津博物馆《指间经纬——南方少数民族织锦展》明日（12/9）闭幕",
+              "body": "天津博物馆《指间经纬——中国南方少数民族织锦展》将于12月9日迎来展期最后一天，明日津城多云严寒（-5至0℃），适合室内压轴观展。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261201A09EFM00"
+            },
+            {
+              "title": "🇨🇳 2026金砖国家治国理政研讨会暨人文交流论坛厦门收官",
+              "body": "为期两天的2026金砖国家治国理政研讨会暨人文交流论坛将于明日在福建厦门圆满落幕，集中发布多项全球南方人文交流共识。",
+              "sourceName": "中国外交网",
+              "sourceURL": "https://cn.chinadiplomacy.org.cn/2026-12/07/content_118803578.shtml"
+            },
+            {
+              "title": "🇯🇵 日本AX・DX SUMMIT 2026明日收官 & 东京圈早晚雨防通勤延误",
+              "body": "日本企业数字化转型峰会AX・DX SUMMIT 2026明日继续举行至17:20；气象方面东京明日80%–90%概率有雨（10–14℃），出行务必携带雨具。",
+              "sourceName": "Miidas / Weathernews",
+              "sourceURL": "https://miidas.co.jp/newsrelease/20261204/"
+            },
+            {
+              "title": "🇨🇳 12月9日起我国海区迎新一轮6–9级大风，渤海黄海注意防风",
+              "body": "中央气象台海洋天气公报预测12月9日夜间至13日，渤海、黄海、东海及台湾海峡将陆续出现6–8级、阵风9级大风，沿海航运与跨海航班注意避风。",
+              "sourceName": "交通运输部",
+              "sourceURL": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261206_4229362.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明日东京全天雨有时止（80%–90%），大阪/福冈转多云运行趋稳",
+              "body": "12月9日东京羽田、成田机场全天降雨概率80%–90%，起降与机场快线接驳须预留时间；西日本锋面东移后大阪、名古屋、福冈降水概率降至40%，关西与九州航班运行恢复稳健。",
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/onebox/tenki/tokyo/13103/week.html"
+            },
+            {
+              "title": "明夜起东海、台湾海峡及渤海迎6–9级大风，沿海航线留意颠簸",
+              "body": "中央气象台提示12月9日夜间起至13日中国近海及台湾海峡风力明显增强，往返上海—东京/大阪/台北航线高空颠簸与沿海港口摆渡或受大风影响。",
+              "sourceName": "交通运输部",
+              "sourceURL": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261206_4229362.html"
+            },
+            {
+              "title": "中国商飞斩获250架国产客机大单，国内支线与干线运力加速扩容",
+              "body": "12月7日在珠海航展中国商飞再签210架C919与40架C909订单，进一步夯实未来国内与区域航线机队运力；东航加密的“全球最长航线”亦持续辐射日韩中转客流。",
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b17618ce4b0a7a0379f2896.html"
+            },
+            {
+              "title": "赴日商展提醒：东京Big Sight东4–6厅大修闭馆，SEMICON勿走错",
+              "body": "明日（12/9）SEMICON Japan 2026在东京Big Sight盛大开幕，前往观展的中日半导体从业者注意东展示栋4至6号馆因大修闭馆至12月底，请提前确认具体展厅动线。",
+              "sourceName": "月刊Event Marketing",
+              "sourceURL": "https://www.event-marketing.co.jp/weekly-schedule-20261207"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【东京丸之内双馆联动】静嘉堂文库《仮面》展 & 三菱一号馆圣诞联票",
+              "body": "位于丸之内明治生命馆的静嘉堂文库美术馆正展《静嘉堂的仮面》特展（至1/17，汇集133件伎乐面、能面及现代艺术），并与毗邻的三菱一号馆美术馆推出“圣诞丸之内邻馆联票”（两馆3,400日元优惠至12/27），出馆即可赏丸之内仲通灯海。",
+              "sourceName": "静嘉堂文库美术馆",
+              "sourceURL": "https://www.seikado.or.jp/exhibition/current_exhibition/"
+            },
+            {
+              "title": "【关西国宝预告】大阪藤田美术馆明年1月特展《宙》公开南宋曜变天目",
+              "body": "大阪藤田美术馆宣布2027年1月开年特展《宙〜宇宙游泳〜》将重磅展出南宋建窑国宝“曜变天目茶碗”（现存全球仅3件且全在日本），并罕见开放1月6日特别内览会供携带相机实拍璀璨星斑。",
+              "sourceName": "PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000000003.000195443.html"
+            },
+            {
+              "title": "【六本木与国立馆】泉屋博古馆《唐物诞生》倒数 & 三得利《法华经》本周六开幕",
+              "body": "泉屋博古馆东京《唐物诞生》进入最后5天展期（至12/13）；三得利美术馆《法华经的美术》将于本周六（12/12）盛大启幕；京都国立博物馆12月22日起连开《新春羊生肖展》与《茶之汤道具》双展。",
+              "sourceName": "artscape / 三得利美术馆",
+              "sourceURL": "https://www.suntory.co.jp/sma/exhibition/"
+            },
+            {
+              "title": "【北海道与东北】札幌艺术之森《五大浮世绘师》& 仙台“光之乐章”",
+              "body": "北海道札幌艺术之森美术馆《五大浮世绘师》展期过半（至1/11），12月19日还将加开《抽象绘画展》；东北仙台定禅寺通冬季榉树灯海“光之乐章”正点亮严冬夜空。",
+              "sourceName": "札幌艺术之森 / Discover Sendai",
+              "sourceURL": "https://artpark.or.jp/tenrankai-event/abstract_painting_2026/"
+            },
+            {
+              "title": "【中国文艺与交响】文联十二大・作协十一大在京开幕，国家大剧院冬演正酣",
+              "body": "今日中国文联十二大、中国作协十一大在京隆重开幕，为新时代文艺创作定调新航向；北京国家大剧院12月建院19周年交响音乐会与钢琴家陈俊言室内乐专场正吸引大批乐迷。",
+              "sourceName": "新华网 / 国家大剧院",
+              "sourceURL": "http://www.news.cn/politics/20261208/a0cdb75a97d947edb0f4a4aacc7d4b3d/c.html"
+            },
+            {
+              "title": "【长三角与京津文博】上博东馆《八大山人》& 南京博物院清乾隆转旋盖瓶",
+              "body": "上海博物馆东馆《大音希声——八大山人的艺术世界》、上海电影博物馆120周年大展及南京博物院《清乾隆“行围图”转旋盖瓶》特展正热展；天津博物馆南方织锦展明日（12/9）正式闭幕。",
+              "sourceName": "上观新闻 / Meet in Shanghai",
+              "sourceURL": "https://www.jfdaily.com/sgh/detail?id=4102106"
+            },
+            {
+              "title": "【本月书影推荐】静嘉堂《仮面》图录 & 坪内稔典《ねんてんさんの名句百選》",
+              "body": "静嘉堂文库同步出版收录133件藏品与8篇专栏的《仮面》B5精装图录（1,500日元）；文学书架则推荐《ねんてんさんの名句百選》，以短小俳句品味冬夜星辰与岁时风物。",
+              "sourceName": "静嘉堂文库 / 读卖新闻",
+              "sourceURL": "https://www.seikado.or.jp/exhibition/current_exhibition/"
+            },
+            {
+              "title": "【东大科学特展】东京大学综合研究博物馆《鸡与人类文化》本周新开幕",
+              "body": "东京大学本乡校区综合研究博物馆新展《鸡与人类文化》（12/7—5/25）免费向公众开放（周一至周五），以博物学标本与民俗器物讲述家禽与人类文明的千年渊源。",
+              "sourceName": "东京大学博物馆",
+              "sourceURL": "https://www.um.u-tokyo.ac.jp/exhibition/202612tori_flyer.pdf"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬木立（ふゆこだち / Fuyu-kodachi）・冬日树林",
+              "body": "日本俳句经典冬季季语，描绘落叶尽褪后露出疏朗枝干的冬日树林。东京丸之内仲通与仙台定禅寺通正是把万千灯泡挂上「冬木立」的枝桠，在寒夜里把枯枝变成一条条流动的星河，迎接明天GREEN×EXPO百日倒计时。",
+              "sourceName": "日本岁时记 / PR TIMES",
+              "sourceURL": "https://prtimes.jp/main/html/rd/p/000000203.000097656.html"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "周二的资本与科技舞台戏剧性拉满：马斯克旗下特斯拉与SpaceX终止合并谈判令股价单日重挫逾10%，而大洋彼岸中国商飞一口气签下250架C919与C909订单、海光信息与阿里同步推进国产GPU与视频大模型，带动A股逾5,200股普涨、日经重返6万点。明天全球市场就将迎来美联储FOMC决议与英伟达10-Q季报双重考验。寒冬雨夜里，不妨像丸之内仲通挂满灯火的「冬木立」一样，静待风雪过去、微光长明。"
+      }
+    }
+  ]
+}
