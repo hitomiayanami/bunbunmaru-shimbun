@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-09",
+  "editionTitle": "2026年12月9日（水）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 9/6℃ 阴冷54%雨(AQI 74) ｜ 天津 4/-5℃ 阴冷(AQI 66) ｜ 东京 9/7℃ 阴雨88%(AQI 18) ｜ 福冈 17/15℃ 雨转阴(AQI 37)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/12)还有 3 天 ｜ 💼 周三过半！本周正常双休无调休，再撑两天迎周末 ｜ 💼 水曜折返し！今週末は通常の土日二連休です"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 23 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 23 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 161.17 ｜ CNY/JPY 24.15 ｜ USD/CNY 6.67（12/09 19:05 JST 实时参考）"
+    },
+    {
+      "label": "全球股市",
+      "value": "日经 59,313.58(▼1.1%) ｜ 上证 3,635.07(▼0.12%) ｜ 深成 10,667.45(▼0.94%) ｜ KOSPI 5,273.30(▼1.0%) ｜ 标普 7,257.08(▲0.48%) 纳指 24,026.10(▲0.84%) 道指 50,738.80(▲0.63%)"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月10日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "☁️ 阴天湿冷 9 / 6℃",
+      "meta": "降水54%｜西北风3.6m/s｜无预警｜过敏低｜US AQI 74（中等・PM2.5）",
+      "advice": "穿衣：厚大衣/羽绒服+围巾，备折叠伞防局地微雨",
+      "url": "https://weather5days.com/en/w/shanghai,china/3day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☁️ 阴天严寒 4 / -5℃",
+      "meta": "降水<10%｜北风微弱｜无预警｜过敏极低｜US AQI 66（中等・PM2.5）",
+      "advice": "穿衣：加厚羽绒服+帽子手套，早晚跌破冰点防干冷",
+      "url": "https://www.iqair.com/air-quality/china/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌧️ 阴雨湿冷 9 / 7℃",
+      "meta": "降水88%｜体感4℃｜无警报｜非飞散期｜US AQI 18（优・PM2.5）",
+      "advice": "穿衣：防风防水厚外套+长柄伞，雨天通勤留足时间",
+      "url": "https://www.timeanddate.com/weather/japan/tokyo/ext"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "⛅ 多云转阴 14 / 8℃",
+      "meta": "降水40%｜无警报｜非飞散期｜US AQI 33（优・PM2.5）",
+      "advice": "穿衣：秋冬季大衣+薄针织，夜游御堂筋灯海备伞",
+      "url": "https://www.iqair.com/air-quality/japan/osaka/osaka"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "⛅ 多云间晴 15 / 7℃",
+      "meta": "降水20%｜无警报｜非飞散期｜US AQI 39（优・PM2.5）",
+      "advice": "穿衣：风衣/夹克叠穿，昼夜温差达8℃注意保暖",
+      "url": "https://www.iqair.com/air-quality/japan"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌦️ 雨转多云 17 / 15℃",
+      "meta": "降水50%｜无警报｜非飞散期｜US AQI 37（优・PM2.5）",
+      "advice": "穿衣：轻便防雨外套，气温偏暖但早间降雨带伞",
+      "url": "https://www.data.jma.go.jp/multi/yoho/yoho_detail.html?code=400010&lang=en"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬夜赏灯与开板热潮：大阪中之岛光之文艺复兴明后接棒、中日滑雪泡泉季全面升温",
+    "body": "随着12月中旬临近，中日两地冬季点灯与冰雪温泉进入黄金期。日本方面，东京丸之内仲通香槟金灯海（至12/25）与六本木榉树坂持续点亮，大阪御堂筋灯海（至12/31）之后，主会场“OSAKA光之文艺复兴（中之岛）”将于12月11日正式揭幕；札幌白色灯树节大通会场（至12/25）与站前通（至2/11）亦交相辉映。国内方面，天津蓟洲国际滑雪场（11/28—3/10）已全面开板迎客，上海市民前往长三角周边大别山等滑雪泡泉度假客流同比增逾35%，明日东京与上海均偏湿冷，室内观展或温泉小憩正相宜。",
+    "sources": [
+      {
+        "name": "LuggAgent",
+        "url": "https://luggagent.com/ja/travel-guide/japan-winter-illuminations-2026-2027-luggage"
+      },
+      {
+        "name": "人民网",
+        "url": "http://ah.people.com.cn/BIG5/n2/2026/1130/c358345-41764818.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜今日中国新闻",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国家统计局：11月CPI同比涨0.6%、PPI同比涨5.3%，涨幅双双回落",
+              "body": "国家统计局12月9日公布，11月全国CPI环比降0.2%、同比涨0.6%（前值0.7%），核心CPI同比稳于0.8%；PPI环比转降0.3%、同比涨5.3%，为四个月来首度降温，输入性能源因素回落与食品供应充足带动价格温和趋稳。",
+              "sourceName": "证券时报",
+              "sourceURL": "https://www.stcn.com/article/detail/4372780.html"
+            },
+            {
+              "title": "央行12月9日开展2425亿元隔夜逆回购操作，全额满足一级交易商需求",
+              "body": "中国人民银行9日公告，以固定利率、数量招标方式开展2,425亿元隔夜逆回购操作，全额满足一级交易商流动性需求，在年末税期与跨年资金备付窗口期保持银行间市场流动性充裕平稳。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-09/10745284.shtml"
+            },
+            {
+              "title": "A股横盘分化：沪指微跌0.12%报3635点，科创50逆势涨1.09%",
+              "body": "12月9日A股全天缩量震荡，上证指数收跌0.12%报3,635.07点，深证成指跌0.94%报10,667.45点，科创50逆势涨1.09%报1,381.00点；两市成交1.42万亿元，旅游酒店、光刻机与量子科技表现强势。",
+              "sourceName": "MoneyDJ / 上证报",
+              "sourceURL": "https://m.moneydj.com/f1a.aspx?a=0a200005-367c-4839-a98b-40066ba7087a"
+            },
+            {
+              "title": "新华社述评“十五五”开局之年：新动能对经济增长贡献率保持40%以上",
+              "body": "新华社与央广网12月9日刊发综述指出，2026年“十五五”开局之年前三季度集成电路产量达4,428亿块（+23.3%）、新型储能装机同比增63%，高端制造与数智经济对增长贡献率稳居40%以上。",
+              "sourceName": "中国日报 / 央广网",
+              "sourceURL": "https://news.dayoo.com/china/202612/09/139997_55032094.htm"
+            },
+            {
+              "title": "2026年新版医保目录新增107种药品，其中51个为1类创新药创历史新高",
+              "body": "央广网12月9日披露，2026年新版国家医保药品目录新增107种药品（含51个1类创新药），商保创新药目录新增12种，全球首个实体瘤CAR-T与我国首个血友病基因治疗药物成功入选。",
+              "sourceName": "大洋新闻 / 央广网",
+              "sourceURL": "https://news.dayoo.com/china/202612/09/139997_55032094.htm"
+            },
+            {
+              "title": "强流重离子加速器装置通过国家验收，成渝中线高铁引入重庆北站",
+              "body": "人民网12月9日报道，国家重大科技基础设施强流重离子加速器装置正式通过国家验收；同日成渝中线高铁成功引入重庆北站，长三角与成渝双城经济圈重大科研与轨交基建提速落地。",
+              "sourceName": "人民网",
+              "sourceURL": "https://www.people.com.cn/BIG5/"
+            },
+            {
+              "title": "2026国民消费大会在京举行：商务部强调深化以旧换新与首发经济",
+              "body": "人民网12月9日报道，商务部流通产业促进中心消费促进处负责人张婷婷在2026国民消费大会上表示，今年国内市场呈现商品稳、服务旺特征，下一步将围绕以旧换新、首发经济与县域商业完善扩大消费长效机制。",
+              "sourceName": "人民网财经",
+              "sourceURL": "http://finance.people.com.cn/n1/2026/1209/c1004-40848353.html"
+            },
+            {
+              "title": "2026年前11个月医保基金预付927亿元，外贸连续9个月超4万亿元",
+              "body": "人民网12月9日汇总显示，今年前11个月全国医保基金预付达927亿元，有效缓解医疗机构垫资压力；同期我国外贸进出口总值连续9个月突破4万亿元，前10个月城镇新增就业达1,140万人。",
+              "sourceName": "人民网",
+              "sourceURL": "https://www.people.com.cn/BIG5/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜今日日本新闻与全球政治新闻",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本多机场系统突发故障：JAL取消逾80班国内航班，羽田改手工值机",
+              "body": "12月9日午间12:30起，日本羽田等多座机场安检、登机口与行李托运系统突发故障，日本航空（JAL）被迫取消逾80班航班、数千名旅客行程受阻，全日空（ANA）亦出现延误，工作人员紧急启用人工值机排查原因。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "广岛市安佐南区牙科诊所发生枪击案，致两名男性死亡",
+              "body": "12月9日上午9时15分许，日本广岛市安佐南区一家牙科诊所传出枪响，警方接警到场后发现两名男性中弹身亡。枪支管制极严的日本罕见发生日间诊所枪击事件，广岛县警正全力追查案情与枪支来源。",
+              "sourceName": "The Japan Times / AFP",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "JR东日本宣布2035年前在山手线与上越新干线引入自动驾驶列车",
+              "body": "《日本时报》12月9日报道，面对日本劳动人口持续萎缩与乘务员短缺挑战，JR东日本公布中长期无人驾驶路线图，计划于2035年前率先在东京核心环线山手线及上越新干线投入自动驾驶列车运营。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "Rapidus携手AI打造千岁晶圆厂“数字孪生”，加速2纳米产线调试",
+              "body": "12月9日消息，日本半导体国家队Rapidus正为其北海道千岁晶圆厂构建基于AI的数字孪生虚拟产线，通过在虚拟环境中模拟工艺改进与良率优化方案，力争缩短尖端逻辑芯片量产爬坡周期。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "KKR与黑石领跑东电资产竞购，日本政府拟保留“黄金股”否决权",
+              "body": "消息人士12月9日透露，美国私募巨头KKR与黑石正领跑东京电力（TEPCO）部分资产竞标，有望成为日本电力领域标志性外资交易；方案拟授予日本政府“黄金股”，确保国家对重大能源决策拥有一票否决权。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "袭击自民党总部及首相官邸男子一审获刑15年，庭审拒不认罪",
+              "body": "东京地方法院12月9日对袭击自民党总部并驾车冲撞首相官邸护栏的被告臼田笃伸作出一审判决，判处有期徒刑15年；此前首次庭审中被告曾当庭撕毁绘有日本国旗的纸张且未作认罪表态。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "雅子皇后迎63岁生日发表感言：祈愿受灾地区民众早日恢复安宁生活",
+              "body": "12月9日日本雅子皇后迎来63岁生日并通过宫内厅发表书面感言，衷心祈愿今年经历地震与豪雨等自然灾害的受灾地区早日完成重建，让所有受灾民众尽快重返安全平静的日常生活。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "日经225受美芯片担忧拖累跌1.1%失守6万点，东电电子重挫8.3%",
+              "body": "12月9日东京股市全天承压，日经225指数收跌1.1%报59,313.58点、失守6万大关；半导体板块领跌，东京电子（Tokyo Electron）暴跌8.3%，铠侠（Kioxia）跌6.3%，任天堂与NEC逆势走高。",
+              "sourceName": "AP / Yahoo Finance JP",
+              "sourceURL": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+            },
+            {
+              "title": "日本NIMS与NGK实现世界最高电子迁移率α型氧化镓厚膜突破",
+              "body": "共同社12月9日报道，日本物质・材料研究机构（NIMS）与NGK宣布研制出具备世界最高电子迁移率的α型氧化镓厚膜，有望显著提升下一代高耐压功率半导体在电网及电动汽车中的电能转换效率。",
+              "sourceName": "Kyodo News PRWire",
+              "sourceURL": "https://kyodonewsprwire.jp/release/202612081863"
+            },
+            {
+              "title": "立宪民主党力争年底前与DRP重新合并，俄法院驳回日媒记者上诉",
+              "body": "12月9日日本政界与外交动态：立宪民主党（CDP）正寻求年底前与今年初出走的原党籍议员组建的DRP重新整合；同日俄罗斯法院驳回因间谍指控被拘的《北海道新闻》记者今井由纪的上诉。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "德国极右翼政党AfD二战后首次执掌州政府，总理默茨称“深刻转折点”",
+              "body": "《卫报》12月9日报道，德国选择党（AfD）正式取得州级政权，成为二战结束以来首个领导德国联邦州的极右翼政党；德国总理弗里德里希·默茨称此举是国家政治的“深刻转折点”，AfD则宣称瞄准联邦大选。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/09/wednesday-briefing-why-funding-the-bbc-has-become-more-important-than-its-purpose"
+            },
+            {
+              "title": "欧盟拟于今日亮出对华贸易“熔断开关”，可加速启动进口禁令",
+              "body": "半岛电视台12月9日报道，在法德两国强力推动下，欧盟委员会准备于周三公布新的产业保护方案，拟设立“熔断开关（kill switch）”机制，一旦中欧贸易摩擦升级，欧盟可绕开冗长程序快速实施进口禁令。",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china"
+            },
+            {
+              "title": "泽连斯基暗示白宫无意让乌克兰赢战，呼吁美方勿从欧洲撤军",
+              "body": "《卫报》12月9日欧洲连线报道，乌克兰总统泽连斯基对美措辞显著转硬，暗示白宫并不希望乌克兰赢得俄乌战争；此前特朗普威胁若国会未能在周五前避免政府停摆，将撤回驻欧及驻亚美军并削减援乌资金。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+            },
+            {
+              "title": "以色列国会明日信任投票：艾森科特冲刺组阁挑战内塔尼亚胡",
+              "body": "12月9日报道，以色列反对派领袖加迪·艾森科特正为周四（12月10日）的议会信任投票做最后拉票；目前其紧急联合政府仅锁定47席基本盘，能否在120席议会过半终结内塔尼亚胡近20年执政仍悬念重重。",
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/09/netanyahu-faces-possible-removal-as-eisenkot-struggles-to-secure-israeli-coalition/"
+            },
+            {
+              "title": "朝鲜发射至少两枚疑似弹道导弹，系约一个月来首次武器试射",
+              "body": "《日本时报》12月9日消息，朝鲜当日向半岛周边海域发射至少两枚疑似弹道导弹，打破过去约一个月的试射沉寂；正值地区外交密集互动之际，日韩美三方正紧急分析导弹型号与射程参数。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "韩国执政党推动弹劾最高法院首席法官，戒严风波司法博弈升级",
+              "body": "12月9日报道，韩国执政党正式启动对最高法院高层法官的弹劾程序，围绕前总统尹锡悦2024年戒严令相关案件的司法审理分歧进一步激化，韩国政坛与司法体系的长期对峙再度升级。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "瑞士联邦议会今日投票选举新联邦委员，接替年底卸任总统帕姆兰",
+              "body": "12月9日，瑞士联邦议会两院联席会议举行投票，选举新任联邦委员会成员，以接替将于今年底退休卸任的现任瑞士联邦主席居伊·帕姆兰（Guy Parmelin），确保瑞士七人执政格局平稳交接。",
+              "sourceName": "Swissinfo / Wikipedia",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "美国民主党新星AOC宣布2028年角逐参议院，印度议会通过下院扩容案",
+              "body": "《卫报》12月9日报道，美国进步派众议员亚历山德里娅·奥卡西奥-科尔特斯（AOC）宣布将在2028年竞选美国联邦参议员；另据AP消息，印度议会上院通过宪法修正案，拟将下院席位由550席大幅扩至850席。",
+              "sourceName": "The Guardian / AP",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/09/wednesday-briefing-why-funding-the-bbc-has-become-more-important-than-its-purpose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜今日全球经济与科技新闻",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美联储今夜决战：市场95%押注加息25基点至4.00%–4.25%",
+              "body": "路透社与《数位时代》12月9日报道，美联储将于北京时间10日凌晨3时公布利率决议，CME数据显示市场对主席沃什领衔加息25个基点的定价高达95%，投资者严密紧盯点阵图对2027年终端利率的指引。",
+              "sourceName": "The Edge / 數位時代",
+              "sourceURL": "https://www.bnext.com.tw/article/93419/fed-december-rate-decision-taiwan-usd-deposit-gold"
+            },
+            {
+              "title": "芝加哥大学调查逾四成经济学家吁加息50基点，高盛大摩分歧加剧",
+              "body": "《国际金融报》12月9日报道，芝加哥大学最新调查显示超四成经济学家主张美联储本周直接加息50基点以压制通胀；高盛预计2027年3月再加一次、11月降息，摩根士丹利则认为降息或推迟至2028年二季度。",
+              "sourceName": "国际金融报",
+              "sourceURL": "https://m.sohu.com/a/1112191112_632979?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "新西兰央行加息25基点至3.0%，加拿大央行今夜料跟进收紧",
+              "body": "路透社12月9日报道，新西兰联储（RBNZ）宣布加息25个基点至3.0%，以引导通胀回归目标区间；加拿大央行亦预计于当日晚些时候宣布加息，全球主要央行因能源通胀重启同步紧缩周期。",
+              "sourceName": "The Edge Malaysia",
+              "sourceURL": "https://theedgemalaysia.com/node/828995"
+            },
+            {
+              "title": "强美元逼近21个月高位：美元兑日元守161.17，紧贴日本干预警戒区",
+              "body": "受美联储加息预期提振，美元指数维持21个月高位附近，12月9日欧元兑美元徘徊1.0862（近19个月低点），美元兑日元报161.17，紧贴上周触及的四个月高点161.47与日本财务省口头干预红线。",
+              "sourceName": "The Edge Malaysia",
+              "sourceURL": "https://theedgemalaysia.com/node/828995"
+            },
+            {
+              "title": "中东冲突扰动供应推升油价：布油站上91美元，美油报82.71美元",
+              "body": "12月9日大宗商品市场方面，因中东局势及霍尔木兹海峡附近供应中断担忧持续，布伦特原油期货续涨0.3%至91.04美元/桶，美国WTI原油期货涨0.5%报82.71美元/桶，持续给全球通胀添压。",
+              "sourceName": "FMT / Reuters",
+              "sourceURL": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+            },
+            {
+              "title": "现货黄金围绕3772美元震荡：央行购金与中国25连增对冲加息压力",
+              "body": "Trading Economics 12月9日报道，尽管高利率令金价面临2013年以来最差年度表现压力，现货黄金当日仍微涨0.4%至3,772.71美元/盎司；中国央行11月连续第25个月增持黄金，据报储备已超法意。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/commodity/gold"
+            },
+            {
+              "title": "欧洲央行候任行长德科斯支持渐进紧缩，下周或迎半年内第三次加息",
+              "body": "12月9日消息，欧洲央行候任行长巴勃罗·埃尔南德斯·德科斯公开表态支持欧央行采取审慎渐进的货币紧缩路径，为下周政策会议可能实施六个月内的第三次加息做好市场预期铺垫。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/commodity/gold"
+            },
+            {
+              "title": "美股前夜科技股带头反弹：微软大涨4%助推纳指涨0.84%、标普涨0.48%",
+              "body": "12月8日美股摆脱两连跌，微软大涨4%、苹果涨1.3%带动科技板块回暖，标普500收涨0.48%报7,257.08点，纳斯达克涨0.84%报24,026.10点，道琼斯涨0.63%报50,738.80点；9日盘前期指转跌。",
+              "sourceName": "AP / Morningstar",
+              "sourceURL": "https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-1282026/616-dc6c811d-c406-4084-90e3-24a03d252b5a"
+            },
+            {
+              "title": "韩国KOSPI受芯片抛售拖累跌1.0%，SK海力士与三星电子齐跌",
+              "body": "12月9日亚太科技股普遍承压，韩国综合股价指数（KOSPI）收跌1.0%报5,273.30点；存储芯片巨头SK海力士下挫3.0%，三星电子下跌2.6%，反映投资者在美联储决议前缩减AI硬件敞口。",
+              "sourceName": "Associated Press",
+              "sourceURL": "https://www.clickondetroit.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+            },
+            {
+              "title": "2026年德国企业破产数量或创新高，高利率与能源成本双重挤压",
+              "body": "人民网国际12月9日援引欧洲经济观察指出，受持续能源成本高企、外需疲软及欧洲利率重回上行通道影响，2026年德国企业破产数量预计将刷新阶段性纪录，制造业复苏前景承压。",
+              "sourceName": "人民网国际",
+              "sourceURL": "https://www.people.com.cn/BIG5/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "SEMI于SEMICON Japan 2026发布预测：全球半导体设备销售额将连创五年新高",
+              "body": "12月9日东京SEMICON Japan 2026开幕当日，国际半导体产业协会（SEMI）发布年终预测：2026年全球半导体制造设备销售额将大增35.1%至1,820亿美元新高，2027年达2,400亿、2028年冲向2,790亿美元。",
+              "sourceName": "PR Newswire / SEMI",
+              "sourceURL": "https://www.prnewswire.com/in/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959924.html"
+            },
+            {
+              "title": "Anthropic更新使用政策：12月9日起全面禁止用Claude研究破解加密算法",
+              "body": "12月9日起，Anthropic正式禁止包括安全研究人员在内的所有用户利用旗舰模型Claude开发破解主流网络加密（如椭圆曲线加密）的方法；此举紧随美国NSA后量子加密警告与AI发现数学弱点报告而出台。",
+              "sourceName": "The Guardian / Meteora",
+              "sourceURL": "https://meteoraweb.com/ja/news/anthropic-claude-angou-kaidoku-no-kinshi"
+            },
+            {
+              "title": "美国司法部起诉三人涉嫌倒卖英伟达GPU至Megaspeed，黄仁勋明日赴国会作证",
+              "body": "TechCrunch 12月9日报道，美国司法部起诉三名男子涉嫌违规转运英伟达AI芯片至新加坡客户Megaspeed；投资人紧盯英伟达今日补交的10-Q季报及CEO黄仁勋明日（12/10）出席美国国会听证会表态。",
+              "sourceName": "TechCrunch / FMT",
+              "sourceURL": "https://techcrunch.com/2026/12/"
+            },
+            {
+              "title": "富士胶片亮相SEMICON Japan 2026：大分厂清洗液产能翻三倍并扩产美台",
+              "body": "12月9日至11日东京Big Sight举办的SEMICON Japan 2026上，富士胶片全面展示先进光刻胶、CMP研磨液与AI材料研发体系，并披露2026财年大分基地清洗剂新厂投产使产能增至三倍。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://www.fujifilm.com/tw/en/news/hq/14250"
+            },
+            {
+              "title": "Canva裁员后推出全新AI助手Cora，Nothing发布199美元AI笔记耳机",
+              "body": "TechCrunch 12月9日快讯：设计平台Canva在经历裁员与增速放缓后推出新AI助手Cora以重振增长；消费硬件品牌Nothing则发布售价199美元的AI笔记耳机，押注随身语音转写生产力赛道。",
+              "sourceName": "TechCrunch",
+              "sourceURL": "https://techcrunch.com/2026/12/"
+            },
+            {
+              "title": "印度信实Jio携手埃森哲成立4.8亿美元合资公司，进军美国企业AI市场",
+              "body": "TechCrunch报道，印度首富安巴尼旗下Jio与埃森哲（Accenture）宣布注资4.8亿美元成立合资企业，瞄准美国企业级AI部署与云转型需求；同日Uber领投巴西摩托车独角兽Mottu 1.25亿美元融资。",
+              "sourceName": "TechCrunch",
+              "sourceURL": "https://techcrunch.com/2026/12/"
+            },
+            {
+              "title": "Vibe-coding明星创企Anything估值破亿仅一年宣告关停AI建站业务",
+              "body": "TechCrunch 12月9日报道，曾凭借“氛围编程（vibe-coding）”热潮跻身1亿美元估值俱乐部的新创公司Anything，在达成里程碑仅一年后宣布关停其AI应用构建器，折射AI应用层商业化洗牌加速。",
+              "sourceName": "TechCrunch",
+              "sourceURL": "https://techcrunch.com/2026/12/"
+            },
+            {
+              "title": "SEMI：AI芯片复杂化推动2026年半导体测试设备暴涨50.8%至177亿美元",
+              "body": "据SEMI 12月9日详报，AI加速芯片与先进封装复杂度剧增大幅拉动后道设备投资，2026年全球半导体测试设备销售额料飙升50.8%至177亿美元，组装与封装设备亦将增长25.8%至77亿美元。",
+              "sourceName": "PR Newswire / SEMI",
+              "sourceURL": "https://www.prnewswire.com/in/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959924.html"
+            },
+            {
+              "title": "澳大利亚称16岁以下社媒禁令初见成效，强硬监管正倒逼平台整改",
+              "body": "《日本时报》12月9日报道，尽管部分研究显示不少青少年仍通过技术手段绕过限制，澳大利亚政府表示其极具争议的16岁以下社交媒体禁令已开始迫使大型科技平台强化年龄核验与内容风控。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "DPReview年度最佳首次花落镜头：适马50-120mm F2.8击败所有相机夺魁",
+              "body": "权威影像媒体DPReview于12月7日揭晓2026年度产品大奖，史上首次将总冠军授予一枚镜头——售价799美元的适马50-120mm F2.8 DC OS（覆盖佳能RF/索尼E/富士X三卡口），索尼a7 V与OM System PEN获荣誉提名。",
+              "sourceName": "PhotoWorkout / DPReview",
+              "sourceURL": "https://www.photoworkout.com/dpreview-product-of-year-2026-lens/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜精准医疗IVD・顶刊・光影手账与社会风向",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "DeciBio发布2026液体活检年终盘点：全年11项CDx获批，MRD与治疗选择融合",
+              "body": "DeciBio 12月7日发布2026年液体活检年度报告：全年共诞生11项伴随诊断（9项FDA、1项EU、1项PMDA），Guardant独占6项；Signatera在肌层浸润性膀胱癌获FDA首个MRD伴随诊断，SERENA-6开启分子进展动态干预时代。",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            },
+            {
+              "title": "NMPA新规倒计时：明年1月1日起全面开展三类器械及IVD临床方案前置咨询",
+              "body": "China Med Device 12月7日汇总NMPA 12月监管月报：自2027年1月1日起，国家药监局将全面受理三类医疗器械及IVD试剂临床试验方案前置咨询；同期AI医疗器械检查要点定稿及单组目标值试验草案均已落地。",
+              "sourceName": "China Med Device",
+              "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
+            },
+            {
+              "title": "Lungõ 2026公布600例NSCLC真实世界研究：液体活检加测ctRNA使融合检出率升近40%",
+              "body": "12月7日发布的Lungõ 2026专题报告中，Gilberto Lopes展示Lucence LiquidHALLMARK（ctDNA+ctRNA双检）600例NSCLC真实世界数据：联合ctRNA使ALK/ROS1/RET融合及MET ex14跳跃突变检出率较单检ctDNA提升近40%。",
+              "sourceName": "Lungõ 2026",
+              "sourceURL": "https://www.youtube.com/watch?v=z-YFUwXaozo"
+            },
+            {
+              "title": "MCED多癌早筛2026迎来监管突破：FDA顾问团力挺Galleri，医保法案开闸",
+              "body": "据DeciBio年度盘点，2026年成为多癌早筛（MCED）里程碑之年：FDA专家顾问委员会投票支持GRAIL的Galleri检测，美国MCED法案为联邦医保覆盖铺路，Freenome结直肠癌血检SimpleScreen亦获FDA批准。",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            },
+            {
+              "title": "日本PMDA细化肿瘤CDx桥接证据指南：明确NGS与临床试验检测替代路径",
+              "body": "Pure Global梳理日本PMDA最新伴随诊断技术通知，明确具备已获批对照试剂的DNA测序CDx及关键临床使用中心自建检测（site-selected）时，研发方可提议非直接一致性研究的替代证据路径以加速审评。",
+              "sourceName": "Pure Global",
+              "sourceURL": "https://www.pureglobal.com/news/japan-pmda-companion-diagnostics-early-consideration-ngs-llt-2026"
+            },
+            {
+              "title": "2026年MRD赛道并购整合提速：Tempus收购Personalis、罗氏整合SAGA",
+              "body": "随着美国Medicare不断扩大MRD检测医保覆盖，2026年行业头部并购频发，Tempus并购Personalis与罗氏（Roche）整合SAGA Diagnostics显著扩充肿瘤个体化MRD与超高灵敏度甲基化检测管线。",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "JCO Precision Oncology 2026：社区肿瘤网络转移性NSCLC生物标志物检测前瞻性实况",
+              "body": "《JCO Precision Oncology》2026年刊发美国社区肿瘤联盟（MYLUNG Consortium Protocol 2）前瞻性观察研究，系统评估转移性非小细胞肺癌患者在真实世界社区诊疗中NGS与关键驱动基因检测率及周转瓶颈，呼吁建立标准化反射检测流程以提升靶向药可及性。",
+              "sourceName": "JCO Precision Oncology",
+              "sourceURL": "https://rrid.site/resources/literature/pmid:42018966?rpKey=on"
+            },
+            {
+              "title": "Nature Reviews Clinical Oncology 2026：全基因组DNA甲基化与VANGUARD前瞻性肺癌早筛综述",
+              "body": "《Nature Reviews Clinical Oncology》（2026）深度综述指出，尽管单靠片段组学早筛特异性仍有局限，全基因组cfDNA甲基化与羟甲基化（如NIH VANGUARD研究纳入的Shield与Avantac平台）及全血miRNA分类器（I/II期灵敏度76.3%、特异性97.5%）正引领肺癌无创早筛突破。",
+              "sourceName": "Nat Rev Clin Oncol",
+              "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618895/"
+            },
+            {
+              "title": "Translational Lung Cancer Research 2026：围手术期ctDNA动态监测与ADC/双抗序贯新格局",
+              "body": "《TLCR》（2026）肺癌全景综述系统梳理了近一年改变临床实践的关键证据，强调追踪多达1,800个患者个体化变异的纵向ctDNA动力学可精准预警术后复发，并与TROP2/HER3 ADC及二代KRAS G12C抑制剂（如adagrasib HR=0.58）共同重塑NSCLC全病程管理。",
+              "sourceName": "PMC / TLCR",
+              "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13071762/"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "PetaPixel 2026年度器材提名出炉：索尼a7R VI、富士X-T6与适马FP2入围",
+              "body": "PetaPixel公布2026年度影像器材大奖提名名单，年度相机入围涵盖索尼a7R VI、富士X-T6、OM System PEN、佳能R8 Mark II、适马FP2及徕卡SL3-P；适马85mm f/1.2 DG Art与蔡司Otus ML 35mm入围最佳定焦，终奖下周揭晓。",
+              "sourceName": "PetaPixel",
+              "sourceURL": "https://petapixel.com/2026/12/03/the-petapixel-awards-nominees-the-top-photo-gear-of-2026/"
+            },
+            {
+              "title": "2026相机品牌年度总评榜：索尼蝉联冠军，适马跃居第二、尼康第三",
+              "body": "PetaPixel联合Camera Labs近日发布2026年相机品牌年度评分总评，索尼凭借机身与镜头群均衡实力稳居第一，适马凭多款高性价比爆款镜头及FP2跃升第二，尼康位列第三，折射副厂光学生态强势崛起。",
+              "sourceName": "PetaPixel / 鑫部落",
+              "sourceURL": "https://newguest88.pixnet.net/blog/posts/970238123257696068"
+            },
+            {
+              "title": "东京六本木FUJIFILM SQUARE 12月双展：VR摄影大赛与幕末明治古照片",
+              "body": "位于东京六本木的富士胶片广场（FUJIFILM SQUARE）当前正免费展出“VR PHOTO COMPETITION 2026”（至12/17）与“幕末明治记录写真展”（至12/24），来年1月4日起还将重磅推出“土门拳 人を撮る”回顾展。",
+              "sourceName": "FUJIFILM SQUARE",
+              "sourceURL": "https://fujifilmsquare.jp/event.html"
+            },
+            {
+              "title": "上海Fotografiska 12月重磅连映：何藩沙龙原作、康迪达·赫弗与百达奖",
+              "body": "上海光复路127号Fotografiska影像艺术中心正热展《再构香港：何藩与沙龙一代》（72件原作）及德国建筑摄影大师康迪达·赫弗个展《集会排演》；全球环保摄影“百达摄影奖《风暴》展”也将于12月11日开幕。",
+              "sourceName": "腾讯新闻 / 上海静安",
+              "sourceURL": "https://news.qq.com/rain/a/20261206A05EDH00"
+            },
+            {
+              "title": "年末欧美相机厂商即时返现延长至12月31日，旗舰机身降幅达千美元",
+              "body": "Daily Camera News 12月汇总显示，网一结束后佳能、索尼、尼康、富士、OM System、松下与适马腾龙均将年末假日即时返现延至12月底，其中尼康Z8直降1,100美元、佳能EOS R5降900美元。",
+              "sourceName": "Daily Camera News",
+              "sourceURL": "https://www.dailycameranews.com/2026/12/december-camera-lens-rebates/"
+            },
+            {
+              "title": "全球10月相机出货量下滑23%，机身迭代放缓但副厂镜头逆势吸睛",
+              "body": "行业分析指出，在2026年10月全球数码相机出货同比下滑23%的背景下，机身微调已难激发换机欲，反倒是覆盖多卡口的轻量化副厂恒定大光圈变焦与定焦镜头成为拉动摄影爱好者消费的核心引擎。",
+              "sourceName": "PhotoWorkout",
+              "sourceURL": "https://www.photoworkout.com/dpreview-product-of-year-2026-lens/"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "《2027中国消费趋势报告》发布：“真感力”成年度词，58.7%呈精算消费",
+              "body": "中新网12月9日报道，知萌咨询在京发布《2027中国消费趋势报告》，提出年度关键词“真感力”；调研显示58.7%的中国消费者呈现精算型消费特征，更看重产品真实工艺与长期价值，情绪消费转向持续心力续航。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-09/10745636.shtml"
+            },
+            {
+              "title": "电通发布2027日本欲望趋势“人间2.0”：AI时代人们更渴望真实线下体验",
+              "body": "日本电通最新《欲望未来指数》升至252.0（较上次大涨18点），提出2027年消费关键词“人间2.0”——在生成AI普及背景下，日本消费者愈发重视满足身心、个性与不可替代的真实在场体验。",
+              "sourceName": "Dentsu",
+              "sourceURL": "https://www.dentsu.co.jp/news/release/2026/1204-011142.html"
+            },
+            {
+              "title": "老龄化日本热议“重新定义老年人”：健康寿命延长与高龄就业率齐升",
+              "body": "《日本时报》12月9日报道，随着日本国民健康预期寿命持续延长且65岁以上就业率屡创新高，日本社会与政策界正重新审视传统的“65岁即老年人”划界标准，探讨构建更灵活的银发就业与养老体系。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/latest-news/"
+            },
+            {
+              "title": "博报堂12月日本消费意愿指数大涨7.3点至54.0，年底聚餐礼品需求回暖",
+              "body": "博报堂生活综合研究所最新《消费预报》显示，2026年12月日本消费意愿指数环比跃升7.3点至54.0点（同比+1.0点），年终奖金发放叠加圣诞新年礼赠、外食聚会带动岁末消费气氛回温。",
+              "sourceName": "博报堂生活总研",
+              "sourceURL": "https://www.hakuhodo.co.jp/news/newsrelease/267472/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件（2026年12月10日・木曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇺🇸 美联储FOMC利率决议与沃什记者会（北京时间03:00/03:30，东京04:00）",
+              "body": "美联储将于东亚时间12月10日凌晨揭晓年内最后一次利率决议、最新点阵图并由主席沃什召开记者会，市场高度关注是否如期加息25基点至4.00%–4.25%及明年终端利率路径。",
+              "sourceName": "數位時代 / 豐雲學堂",
+              "sourceURL": "https://www.bnext.com.tw/article/93419/fed-december-rate-decision-taiwan-usd-deposit-gold"
+            },
+            {
+              "title": "🇺🇸 美国11月CPI与核心CPI重磅出炉（北京时间21:30 / 东京22:30）",
+              "body": "紧接FOMC决议，美国劳工统计局将于10日晚间公布11月CPI数据；市场中位预期整体CPI同比约3.7%（克里夫兰联储模型估3.94%），核心CPI料约2.87%，将直接检验美联储紧缩立场。",
+              "sourceName": "FXNX / 豐雲學堂",
+              "sourceURL": "https://fxnx.com/en/blog/economic-calendar-thursday-10-december-2026-chf-snb-monetary"
+            },
+            {
+              "title": "🇨🇭 瑞士央行（SNB）公布季度货币政策评估与利率决议（UTC 08:30）",
+              "body": "瑞士央行将于12月10日北京时间16:30（东京17:30）公布利率决议并在半小时后举行新闻发布会，市场普遍预期其维持0.00%政策利率不变，关注瑞郎汇率表态。",
+              "sourceName": "FXNX",
+              "sourceURL": "https://fxnx.com/en/blog/economic-calendar-thursday-10-december-2026-chf-snb-monetary"
+            },
+            {
+              "title": "🇺🇸 英伟达CEO黄仁勋出席美国国会听证会，回应芯片流向与监管质询",
+              "body": "路透社12月9日报道，英伟达首席执行官黄仁勋将于美东时间周四（12月10日）出席美国国会听证会，正值美司法部起诉GPU转运案之际，其证词将牵动全球AI与半导体板块神经。",
+              "sourceName": "FMT / Reuters",
+              "sourceURL": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+            },
+            {
+              "title": "🇮🇱 以色列议会（Knesset）就艾森科特新内阁举行关键信任投票",
+              "body": "以色列议会定于12月10日就反对派领袖艾森科特组建的新政府进行信任表决，只需简单多数即可宣誓就职；若闯关成功，将终结内塔尼亚胡长达数十年的政坛主导地位。",
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/09/netanyahu-faces-possible-removal-as-eisenkot-struggles-to-secure-israeli-coalition/"
+            },
+            {
+              "title": "🇺🇸 好市多（Costco）与捷普科技（Jabil）盘后发布最新季报",
+              "body": "12月10日美股盘后，零售巨头好市多（市场预估营收744.2亿美元）与AI液冷机柜大厂捷普科技（预估营收110.2亿美元）将发布财报，检验美国消费韧性与AI数据中心资本开支节奏。",
+              "sourceName": "豐雲學堂",
+              "sourceURL": "https://www.sinotrade.com.tw/richclub/calendar/2026%E5%B9%B412%E6%9C%88%E5%8F%B0%E7%BE%8E%E8%82%A1%E8%A1%8C%E4%BA%8B%E6%9B%86-%E5%B9%B4%E5%BA%95%E9%97%9C%E9%8D%B5-%E8%81%9A%E7%84%A6FOMC%E5%88%A9%E7%8E%87%E6%B1%BA%E8%AD%B0%E6%98%AF%E5%90%A6%E5%8D%87%E6%81%AF-%E5%8D%9A%E9%80%9A%E8%88%87%E7%BE%8E%E5%85%89%E8%B2%A1%E5%A0%B1-6%E6%AA%94%E5%8F%B0%E8%82%A1%E6%B3%95%E8%AA%AA%E6%9C%83%E8%BC%AA%E7%95%AA%E7%99%BB%E5%A0%B4-6b0397cf88578b3ac97fc31b"
+            },
+            {
+              "title": "🇯🇵 东京Big Sight“SEMICON Japan 2026”进入第二日核心议程",
+              "body": "12月10日SEMICON Japan进入次日，聚焦2纳米先进制程、先进封装与AI材料供应链对接；明日东京全天阴雨湿冷（7–9℃，88%降水），赴展观众注意防雨防寒。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://www.fujifilm.com/tw/en/news/hq/14250"
+            },
+            {
+              "title": "🇺🇸 美国国会冲刺联邦拨款协议，防范圣诞前夕政府停摆危机",
+              "body": "距离周五拨款大限仅剩一天，美国国会两党将于12月10日加紧博弈临时支出法案，市场警惕若谈判破裂引发政府停摆及防务、援外资金冻结风险。",
+              "sourceName": "L'Orient Today / Reuters",
+              "sourceURL": "https://today.lorientlejour.com/article/1556996/ukraines-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts.html"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "羽田等日本机场系统故障引发大面积延误；前11月中日航班量腰斩、对日免签倒计时",
+              "body": "今日（12/9）午间日本羽田等机场突发系统故障致JAL取消逾80班航班，明日（12/10）东京降雨概率88%，搭乘日本国内转机或羽田/成田往返航班请预留充裕值机时间；另据行业统计今年前11个月中日航班量较往年腰斩，且中方对日本普通护照单方面30天免签现行有效期将于2026年12月31日24时届满，跨年出行请密切关注最新领事通知。",
+              "sourceName": "Travelling for Business / 鉅亨網",
+              "sourceURL": "https://travellingforbusiness.co.uk/news/japan-airlines-outage-haneda/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本国立与私立名馆】东博《歌川广重》倒数、根津《彫る漆》与三得利《法华经》",
+              "body": "东京国立博物馆《歌川广重 江戸のベストアングル》（至12/20）与九州国立博物馆《卑弥呼の鏡》（至1/11）正热展；南青山根津美术馆新展《彫る漆》（12/5—1/17）汇聚明永乐堆朱等漆艺珍品，六本木三得利美术馆《法华经的美术》与奈良国立博物馆《春日若宫おん祭》双双于12月12日揭幕。",
+              "sourceName": "国立文化财机构 / 根津美术馆",
+              "sourceURL": "https://www.nich.go.jp/exhibition/"
+            },
+            {
+              "title": "【上海交响乐团12月乐季】周五室内乐、周六《乐无中西》与黄家正贝多芬全集",
+              "body": "上海交响乐团2026–27“光芒永恒”音乐季12月佳演连台：12月11日演艺厅上演室内乐《风与键的编年史》（¥120在售），12日《乐无中西》导赏音乐会，17日钢琴家黄家正开启“华人贝多芬钢琴独奏全集”首场（¥80–380在售）。",
+              "sourceName": "上海乐历",
+              "sourceURL": "https://shanghaiconcerts.com/series/sso-2026-27-season"
+            },
+            {
+              "title": "【沪上美术馆与影像大展】浦东美术馆《鲸鱼的致敬》& 百达摄影奖12/11登沪",
+              "body": "上海浦东美术馆中央展厅X正展出卡罗莱娜·凯塞多大型装置展《鲸鱼的致敬》（至2027/2/21）；苏州河畔Fotografiska影像艺术中心除何藩与赫弗双展外，备受瞩目的“百达摄影奖《风暴》展”将于本周五（12/11）正式开展。",
+              "sourceName": "浦东美术馆 / 腾讯新闻",
+              "sourceURL": "https://www.museumofartpd.org.cn/exhibition"
+            },
+            {
+              "title": "【今晚日剧精选】《相棒 season25》第7集《仰げば尊し》今晚21:00播出",
+              "body": "国民悬疑长寿剧《相棒 season25》今晚21:00在朝日电视台及TVer同步放送第7集《仰げば尊し》，龟山薰的萨尔温昔日学生陷入外交间谍胁迫危机，杉下右京携手特命系直面国家阴谋，冬雨夜追剧正合适。",
+              "sourceName": "TVer / テレビ朝日",
+              "sourceURL": "https://tver.jp/live"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "師走の雨（しわすのあめ / Shiwasu no Ame）・腊月冷雨",
+              "body": "日本岁时记冬季季语，特指阴历十二月（师走）时节落下的湿冷冬雨。此时连平日从容的僧侣都要奔波忙碌，一场连绵冷雨更添岁末的匆忙与清冽；今明两日东京正逢湿冷冬雨，正适合在雨声里泡杯热茶、听一首冬日交响。",
+              "sourceName": "日本岁时记",
+              "sourceURL": "https://www.timeanddate.com/weather/japan/tokyo/ext"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "腊月冷雨落满东京街头，全球市场也在屏息等待凌晨三点的美联储落槌。一边是SEMI在东京喊出半导体设备连续五年破纪录的豪言，一边是羽田机场突发的系统故障让数千旅客回归纸笔手工值机——越是高速运转的精密时代，脆弱与韧性越是并肩而行。消费报告说2027年人们将回归“真感力”与“人间2.0”，或许正因算法越聪明，我们才越珍视一场真实的冬夜灯火与一盏握在手里的热茶。"
+      }
+    }
+  ]
+}
