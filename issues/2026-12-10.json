@@ -1,0 +1,643 @@
+{
+  "date": "2026-12-10",
+  "editionTitle": "2026年12月10日（木）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 11/6℃ 阴转微雨43%(AQI 98) ｜ 天津 1/-8℃ 晴冷(AQI 74) ｜ 东京 13/8℃ 阴49%(AQI 25) ｜ 福冈 15/12℃ 阴雨32%(AQI 37)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距本周六(12/12)还有 2 天 ｜ 💼 周四冲刺！本周正常双休无调休，明天过完即迎周末 ｜ 💼 木曜日！今週末は通常の土日二連休です"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 22 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 22 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 161.15 ｜ CNY/JPY 24.12 ｜ USD/CNY 6.68（12/10 17:35 JST 实时参考）"
+    },
+    {
+      "label": "全球股市",
+      "value": "日经 59,874.40(▲0.90%) ｜ 上证 3,652.71(▲0.49%) ｜ 深成 10,795.10(▲1.20%) ｜ KOSPI 5,365.20(▲2.00%) ｜ 标普 7,258.07(▲0.01%) 纳指 24,063.38(▲0.16%) 道指 50,735.17(▼0.01%)"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月11日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌦️ 阴转零星小雨 11 / 6℃",
+      "meta": "降水43%｜风速≤3m/s｜无预警｜过敏低｜US AQI 98（中等・PM2.5 34.5µg/m³）",
+      "advice": "穿衣：厚呢大衣或羽绒服+围巾，午后转阴偶有微雨备折叠伞，敏感人群室外建议佩戴口罩",
+      "url": "https://weather5days.com/en/table/shanghai,china/3day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "⛅ 多云间晴严寒 1 / -8℃",
+      "meta": "降水0%｜干冷北风｜无预警｜过敏极低｜US AQI 74（中等・PM2.5 21.5µg/m³）",
+      "advice": "穿衣：长款加厚羽绒服+保暖内衣+帽子手套，早晚跌破-8℃谨防路面结冰与风寒",
+      "url": "https://www.timeanddate.com/weather/china/tianjin/ext"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "☁️ 阴天多云 13 / 8℃",
+      "meta": "降水49%｜风速4.8m/s｜无警报｜非飞散期｜US AQI 25（优・PM2.5 7.0µg/m³）",
+      "advice": "穿衣：防风夹克/大衣叠穿针织衫，雨势较今日明显收敛，早晚通勤仍需注意偏北阵风",
+      "url": "https://weather5days.com/en/w/tokyo,japan/3day"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌦️ 阴有零星小雨 17 / 12℃",
+      "meta": "降水50%｜无警报｜非飞散期｜US AQI 33（优・PM2.5）",
+      "advice": "穿衣：中厚风衣/秋冬季大衣即可，傍晚赴中之岛光之文艺复兴开幕建议随身携带折伞",
+      "url": "https://www.data.jma.go.jp/multi/yoho/yoho_detail.html?code=270000&lang=en"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "🌦️ 早间微雨转阴 18 / 9℃",
+      "meta": "降水60%｜无警报｜非飞散期｜US AQI 39（优・PM2.5）",
+      "advice": "穿衣：薄羽绒背心叠穿防风外套，白天气温偏暖但昼夜温差达9℃，早出晚归加衣",
+      "url": "https://www.timeanddate.com/weather/japan/nagoya/ext"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌦️ 阴偶有阵雨 15 / 12℃",
+      "meta": "降水32%｜JMA沿海强风波浪注意报｜非飞散期｜US AQI 37（优・PM2.5）",
+      "advice": "穿衣：防水风衣+轻便长袖，海边风浪偏大，乘渡轮或海滨漫步留意JMA风浪提示",
+      "url": "https://weather5days.com/en/table/fukuoka,japan/3day"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】中之岛光之文艺复兴明日盛大开幕、日本604处冬夜灯海齐耀与沪津雪季双城记",
+    "body": "气象监测显示目前日本周边无震度5弱以上强震及台风威胁，今日特辑继续聚焦中日冬季点灯与冰雪季。大阪核心冬夜盛典“OSAKA光之文艺复兴（中之岛）”将于明日（12月11日）至12月25日正式点亮，中央公会堂光雕投影与水都河畔灯廊同步登场；WalkerPlus统计12月10日全日本已有604处灯光秀同步亮灯，三重名花之里超长花灯展亦持续至明年5月底。国内方面，上海外滩源德国圣诞市集与各大商圈冬夜灯景人气攀升，天津蓟洲国际滑雪场持续稳定造雪迎客，明天东京与上海体感偏凉但雨势温和，正宜规划周末错峰赏灯或室内观展。",
+    "sources": [
+      {
+        "name": "LuggAgent",
+        "url": "https://luggagent.com/ja/travel-guide/japan-winter-illuminations-2026-2027-luggage"
+      },
+      {
+        "name": "WalkerPlus",
+        "url": "https://illumi.walkerplus.com/calendar/1210/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜今日中国新闻",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国新办介绍中国入世25周年：关税总水平降至7.3%，服务业开放涵盖约120个分部门",
+              "body": "国务院新闻办公室12月10日举行新闻发布会指出，中国加入世贸组织25年来全面履行承诺，货物关税总水平已由15.3%降至7.3%，大幅低于9.8%的入世承诺水平，服务业开放涵盖近120个分部门，持续以高水平制度型开放稳定全球产供链。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml"
+            },
+            {
+              "title": "A股12月10日全面反弹：沪指涨0.49%报3652.71点，深成指涨1.20%、创业板指涨1.52%",
+              "body": "今日A股震荡走强，上证指数收报3,652.71点（▲0.49%），深证成指涨1.20%报10,795.10点，创业板指涨1.52%报2,339.31点；全市场62只个股换手率超20%，半导体设备、算力出海与低空经济板块领涨。",
+              "sourceName": "搜狐财经 / 数据宝",
+              "sourceURL": "https://m.sohu.com/a/1112963662_115433?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "市场监管总局印发《消费品国家标准升级行动方案（2026—2028年）》：制修订400余项标准",
+              "body": "国家市场监管总局12月10日发布三年标准升级方案，明确到2028年围绕智能家居、智能穿戴、冰雪运动装备及AI适老化产品制定修订400余项重点国家标准，其中新制定及修订占比超30%，以高标准引领优质消费供给。",
+              "sourceName": "中国经济网",
+              "sourceURL": "http://www.ce.cn/cysc/zljd/gd/202612/t20261210_3325574.shtml"
+            },
+            {
+              "title": "国家发改委：12月10日国内成品油价格因调价金额不足每吨50元按机制不作调整",
+              "body": "国家发展改革委12月10日消息，根据近期国际市场油价变化情况，按照现行成品油价格形成机制，本次国内汽、柴油调价金额每吨不足50元，不作调整，未调金额纳入下次调价时累加或冲抵。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-10/10746144.shtml"
+            },
+            {
+              "title": "临港人工智能出海大会发布“临港算力出海实践指南”，打造“中国算力+海外交付”新范式",
+              "body": "上海临港新片区12月10日举办AI出海生态大会，中国信通院联合生态伙伴发布《临港算力出海实践指南》，围绕跨境合规、算力调度与行业大模型海外本地化落地提供系统指引，助力中国AI服务走向亚太与中东市场。",
+              "sourceName": "香港中通社",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b1a0b45e4b0a7a0379f3af2.html"
+            },
+            {
+              "title": "2026年全国电影贺岁档票房突破5亿元大关，观影人次逾千万",
+              "body": "据院线实时统计，截至12月10日，2026年全国贺岁档总票房正式突破5亿元人民币，累计观影人次超1,000万、放映场次逾630万场，中外悬疑、动画及现实题材新片接力助推年末文旅消费。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml"
+            },
+            {
+              "title": "中无人机签下37亿元翼龙-X无人机系统大单，合同金额占上年营收108.57%",
+              "body": "中无人机公告签订翼龙-X无人机系统采购合同，总金额高达37亿元人民币，相当于公司上一年度经审计营业收入的108.57%；业内指出低空经济与高端无人装备正从示范验证加速迈向规模化商业交付。",
+              "sourceName": "富途牛牛 / 公司公告",
+              "sourceURL": "https://news.futunn.com/hk/post/1006963814/xiao-k-morning-brief-us-senators-plan-to-push-for"
+            },
+            {
+              "title": "外交部坚决反对美国会涉华消极条款；中国将加快构建全国统一数字人身份认证体系",
+              "body": "外交部发言人12月10日严正回应美方涉华消极议案动向，敦促美方停止以国内立法干涉中国内政；此外有关部门披露我国将统筹建立统一规范的数字人身份标识与版权存证体系，为数字内容产业筑牢安全底座。",
+              "sourceName": "富途早报 / 中国经济网",
+              "sourceURL": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261210_3326395.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜今日日本新闻・全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225指数12月10日反弹0.9%收报59,874.40点，软银大涨5.9%领跑科技股",
+              "body": "受美联储加息落地后不确定性消退及AI硬件买盘回流带动，东京股市12月10日稳步走高，日经225指数收涨0.90%报59,874.40点，逼近六万点整数关口；软银集团大涨5.9%，铠侠控股涨1.9%，东证Growth 250指数跃升16.82点。",
+              "sourceName": "WSLS / Kabutan",
+              "sourceURL": "https://www.wsls.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+            },
+            {
+              "title": "东京证券交易所正式启动盘前及盘后延长交易机制调研，拟配合2030年Arrowhead系统更新",
+              "body": "东京证券交易所（TSE）12月10日宣布启动股市盘后及盘前时段交易可行性调研，拟结合2030年新一代交易系统“Arrowhead”升级，顺应全球24小时资本流动趋势、提升境外机构投资者交易便利度。",
+              "sourceName": "OANDA / 共同社",
+              "sourceURL": "https://www.oanda.jp/lab-education/market_news/kn_2026121001002132/"
+            },
+            {
+              "title": "日本国会会期僵局：消费税下调法案恐难在12/11前通过，执政党拟推动延长会期约一周",
+              "body": "距离临时国会原定12月11日闭幕仅剩一天，朝野围绕消费税减税与众院席位削减法案仍存分歧，法案难以如期完成表决；执政党阵营已着手协调将本届国会会期延长约一周，争取年底前达成妥协。",
+              "sourceName": "KSB / ANN",
+              "sourceURL": "https://news.ksb.co.jp/ann/article/17122678"
+            },
+            {
+              "title": "强冷空气袭日致北海道测得-22.6℃入冬最低温，日航一架客机因客舱焦味紧急迫降",
+              "body": "受今冬最强寒潮影响，北海道今晨测得零下22.6摄氏度极端低温，气象部门提醒严防管道冻裂与雪道结冰；另据日媒10日报道，日本航空一架执飞国内航线的客机因客舱突发焦糊味及烟雾（乘务员动用灭火器处置）紧急迫降，机上人员均安全。",
+              "sourceName": "KSB / ANN",
+              "sourceURL": "https://news.ksb.co.jp/ann/article/17122678"
+            },
+            {
+              "title": "香川县最新调查：2026年赞岐乌冬面均价涨至597日元，同比上升6%逼近600日元关口",
+              "body": "百十四经济研究所12月10日发布年度饮食调查显示，受小麦原料、电费及人工成本上涨推动，日本“乌冬县”香川一碗常规乌冬面均价达597日元，较去年的563日元上涨6%，创有统计以来新高。",
+              "sourceName": "FNN Prime Online",
+              "sourceURL": "https://www.fnn.jp/articles/-/1168894"
+            },
+            {
+              "title": "朝鲜连续两日向日本海方向发射多枚短程弹道导弹，日韩防卫部门加强警戒追踪",
+              "body": "据韩国军方及日本防卫省通报，朝鲜12月10日再次向东部海域发射数枚短程导弹，为连续第二天进行试射；朝中社暂未发布相关报道，日方正持续分析飞行轨迹并评估地区安全动向。",
+              "sourceName": "KSB / 共同社",
+              "sourceURL": "https://news.ksb.co.jp/ann/article/17122678"
+            },
+            {
+              "title": "日本棒球协会联合外务省启动“日尼建交70周年”棒球交流援助计划",
+              "body": "日本野球协议会12月10日公布，为纪念日本与尼泊尔建交70周年，将向尼泊尔青少年棒球联盟捐赠专业球具并派遣教练团队赴加德满都开展巡回指导，深化体育民间外交。",
+              "sourceName": "日本棒球协会",
+              "sourceURL": "https://www.japan-baseball.jp/jp/news/press/20261210_1.html"
+            },
+            {
+              "title": "日本东证Growth 250指数强势回升2.49%报692.59点，中小盘AI应用股获资金回补",
+              "body": "随着美债收益率消化美联储加息预期，东京中小成长股市场今日情绪明显修复，东证Growth 250指数收涨16.82点至692.59点，医疗AI、软件SaaS及生物医药板块交投活跃。",
+              "sourceName": "Kabutan",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202612101061"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "也门胡塞武装导弹袭击沙特利雅得王国中心摩天大楼，造成至少13人受伤",
+              "body": "也门胡塞武装12月9日至10日对沙特首都利雅得地标建筑王国中心（Kingdom Centre）发动导弹袭击，建筑物外立面受损并导致13名平民受伤，中东能源与海湾防空紧张局势再度升级。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "印度尼西亚巴布亚省骚乱致62人死亡，总统普拉博沃下令强力平乱并撤离逾5,100名平民",
+              "body": "印尼巴布亚省肯达里及瓦梅纳等地近日爆发严重骚乱并引发冲突，目前已造成至少62人死亡；印尼总统普拉博沃下令军警全面介入恢复秩序，空军已紧急协助逾5,100名居民撤离冲突区域。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "哥伦比亚总统埃斯普列拉专机在帕斯托遭无人机袭击企图暗杀，1人遇难总统安然无恙",
+              "body": "哥伦比亚总统阿韦拉多·德拉埃斯普列拉乘坐的直升机在西南城市帕斯托遇袭，一架载有爆炸物的无人机发动拦截攻击造成地面1名随行人员丧生，总统本人未受伤，安保部门已展开全国戒备。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "特朗普称美军正“赢得对伊战争”并拒绝撤军呼吁，警告若12/11拨款案流产将撤出驻欧及援乌部队",
+              "body": "美国总统特朗普最新表态称美国正在赢得对伊朗军事行动，坚决回绝民主党撤军提议；同时白宫向国会施压，若12月11日午夜前联邦拨款法案未能过关，五角大楼已起草缩减驻欧及涉乌军事部署的预案备忘录。",
+              "sourceName": "文汇报",
+              "sourceURL": "https://www.wenweipo.com/a/202612/10/AP6b1a0e82e4b028ec01977fc0.html"
+            },
+            {
+              "title": "伊朗原子能组织主席强调核计划绝不停止，最高领袖尚未批准任何重启谈判",
+              "body": "伊朗原子能组织主席伊斯拉米强硬表态称伊朗核技术研发与浓缩铀活动不会因外部施压而暂停，并重申新任最高领袖穆杰塔巴至今未授权与美方开展任何直接或间接谈判。",
+              "sourceName": "文汇报",
+              "sourceURL": "https://www.wenweipo.com/a/202612/10/AP6b1a0e82e4b028ec01977fc0.html"
+            },
+            {
+              "title": "联合国安理会审议伊朗核协议执行机制，同步关注黎巴嫩南部90万流离失所民众返乡安置",
+              "body": "联合国安理会就第2231号决议及伊朗核监督现状召开磋商会议，多国代表呼吁通过外交途径防止中东冲突全面失控；同时联合国人道机构正协调约90万黎巴嫩南部民众安全返乡与战后重建。",
+              "sourceName": "西雅图华语时报",
+              "sourceURL": "https://seattlechinesetimes.com/2026/12/09/%E5%80%AB%E6%95%A6%E6%9C%83%E8%AB%87%E5%91%BC%E7%B1%B2%E5%92%8C%E5%B9%B3%E8%AB%87%E5%88%A4-%E8%81%AF%E5%90%88%E5%9C%8B%E9%97%9C%E6%B3%A8%E4%B8%AD%E6%9D%B1%E8%BF%94%E9%84%89%E8%88%87%E4%BC%8A%E6%9C%97/"
+            },
+            {
+              "title": "欧盟能源运输部长理事会与欧元集团12月10日齐聚布鲁塞尔，为下周G20迈阿密峰会协调立场",
+              "body": "欧盟交通、电信与能源理事会及欧元集团12月10日在布鲁塞尔召开部长级会议，重点讨论能源供应安全、电网韧性与通胀对策，并为12月14—15日美国迈阿密G20领导人峰会统一欧盟经贸议程。",
+              "sourceName": "欧盟理事会",
+              "sourceURL": "https://www.consilium.europa.eu/en/meetings/calendar/"
+            },
+            {
+              "title": "美国联邦政府拨款进入倒计时24小时，两党就国防与边境条款仍在激烈博弈",
+              "body": "距12月11日联邦政府拨款最后期限仅余一天，参众两院就临时支出法案及《国防授权法》涉外附加条款陷入僵持，市场警惕华盛顿政治僵局引发年底联邦机构部分停摆。",
+              "sourceName": "文汇报",
+              "sourceURL": "https://www.wenweipo.com/a/202612/10/AP6b1a0e82e4b028ec01977fc0.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济与科技影像",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美联储FOMC全票加息25基点至4.00%—4.25%，点阵图意外暗示2027年至少再加息两次",
+              "body": "美联储12月9日以12比0全票通过年内第二次加息，将联邦基金利率目标区间上调25个基点至4.00%—4.25%；最新经济预测将2026年美国GDP增速预期上修至2.9%（前值2.3%），点阵图鹰派暗示2027年仍有至少两次加息空间。",
+              "sourceName": "美联储官网",
+              "sourceURL": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "title": "加拿大央行同步加息25基点至2.75%，警示伊朗战争引发能源冲击推升通胀粘性",
+              "body": "加拿大央行公布2026年最后一次利率决议，宣布将基准隔夜利率上调25个基点至2.75%，行长指出中东局势导致的能源价格震荡正持续向核心物价传导，货币政策需维持足够限制性。",
+              "sourceName": "Benefits & Pensions Monitor",
+              "sourceURL": "https://www.benefitsandpensionsmonitor.com/investments/fixed-income/bank-of-canada-unveils-final-rate-decision-of-2026/394546"
+            },
+            {
+              "title": "瑞士央行（SNB）12月10日维持0.00%政策利率不变，瑞银料2027年春季后方启动温和紧缩",
+              "body": "瑞士央行12月10日货币政策评估如期将政策利率按兵不动维持在0.00%水平，平衡低通胀压力与瑞郎避险升值动能；瑞银（UBS）报告预计SNB最快要到2027年3月或6月才会探讨首次加息。",
+              "sourceName": "UBS / FXNX",
+              "sourceURL": "https://www.ubs.com/ch/en/services/mortgages-and-financing/mortgages/interest-rates.html"
+            },
+            {
+              "title": "三星电子砸145亿美元收购美国液冷巨头Modexus Solutions，创韩国史上最大海外并购",
+              "body": "三星电子宣布以145亿美元（约19.1万亿韩元）全资收购美国数据中心热管理与液冷方案商Modexus Solutions，创下韩国企业史上最大规模海外并购纪录，强势切入高功耗AI集群散热基础设施赛道。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "美股隔夜消化鹰派加息：标普微涨0.01%、纳指涨0.16%，亚太股市12/10普遍上扬",
+              "body": "隔夜美股经受住美联储鹰派点阵图考验，标普500收报7,258.07点（▲0.01%），纳指涨0.16%报24,063.38点，道指微跌0.01%报50,735.17点；今日亚太市场全线回暖，韩国KOSPI大涨2.0%领跑。",
+              "sourceName": "WSLS / AP",
+              "sourceURL": "https://www.wsls.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+            },
+            {
+              "title": "博通（Broadcom）预测FY27 Q1营收达387亿美元超预期，美光飙涨逾11%引爆存储芯片行情",
+              "body": "芯片巨头博通给出2027财年第一季度约387亿美元的强劲营收指引，远超华尔街一致预期，印证定制AI芯片与高速网络需求依然火热；美光科技受高带宽内存（HBM）需求拉动大涨逾11%，三星与SK海力士今日跟涨。",
+              "sourceName": "富途早报",
+              "sourceURL": "https://news.futunn.com/hk/post/1006963814/xiao-k-morning-brief-us-senators-plan-to-push-for"
+            },
+            {
+              "title": "世界气象组织（WMO）确认2026—27年厄尔尼诺为1950年以来最强，极端风暴冲击全球供应链",
+              "body": "世界气象组织最新通报认定本轮2026—2027年厄尔尼诺现象强度创1950年有记录以来之最，近期席卷多地的强风暴已引发区域性电网中断、港口滞留与农产品期货波动加剧。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            },
+            {
+              "title": "美元维持强势：USD/JPY持稳161.15高位，人民币兑日元报24.12",
+              "body": "受美联储与加拿大央行连续加息支撑美加利差影响，12月10日外汇市场美元保持坚挺，美元兑日元交投于161.15附近，在岸及离岸人民币兑日元维持24.12一线，市场静待日本央行后续汇率表态。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/united-states/interest-rate"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "英伟达最新10-Q财报文件披露遭美SEC、司法部及商务部联合调查，黄仁勋底薪降至1美元",
+              "body": "英伟达提交的10-Q季报披露正接受美国证监会、司法部及商务部就客户关联关系及AI芯片出口合规性的多线调查；同时公司宣布CEO黄仁勋至2028财年的基本年薪调整为1美元，市场反应平稳股价收涨2.28%。",
+              "sourceName": "香港中通社 / 富途",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b1a0b45e4b0a7a0379f3af2.html"
+            },
+            {
+              "title": "谷歌发表量子计算最新论文：破解比特币私钥需13台互联量子计算机，短期尚无现实威胁",
+              "body": "谷歌量子AI团队发布最新算力评估研究指出，若要在合理时间窗口内攻破比特币当前椭圆曲线加密私钥，需至少13台大规模容错量子计算机协同互联运算，现阶段硬件规模远未触及加密体系安全红线。",
+              "sourceName": "富途早报",
+              "sourceURL": "https://news.futunn.com/hk/post/1006963814/xiao-k-morning-brief-us-senators-plan-to-push-for"
+            },
+            {
+              "title": "Counterpoint：2026年Q3全球人形机器人出货超1.6万台，前三季度累计破3.8万台",
+              "body": "Counterpoint Research最新报告显示，今年第三季度全球人形机器人出货量突破16,000台，前三季度累计已达38,000余台；除工厂装配外，主题乐园、商超导览等公共服务场景正成为商业落地主力。",
+              "sourceName": "香港中通社",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b1a0b45e4b0a7a0379f3af2.html"
+            },
+            {
+              "title": "IBM与AWS组建联合转型团队，加速企业级AI智能体（Agent）与后量子安全架构部署",
+              "body": "IBM与亚马逊云科技（AWS）宣布成立专项联合工程团队，整合红帽OpenShift混合云与AWS算力底座，帮助金融、医疗与制造业客户规模化部署具备合规审计能力的AI Agent及抗量子加密方案。",
+              "sourceName": "富途早报",
+              "sourceURL": "https://news.futunn.com/hk/post/1006963814/xiao-k-morning-brief-us-senators-plan-to-push-for"
+            },
+            {
+              "title": "OpenAI为ChatGPT上线实时危险对话主动干预机制，触发高风险阈值即预警或终止",
+              "body": "OpenAI宣布全面部署ChatGPT实时安全干预系统，可在用户对话出现自伤、生化武器研发或网络攻击等高风险意图时触发毫秒级分级预警，并自动中断危险指令生成，强化前沿模型安全护栏。",
+              "sourceName": "香港中通社",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b1a0b45e4b0a7a0379f3af2.html"
+            },
+            {
+              "title": "美国参议员霍利提案暂停新建AI数据中心一年，缓解地方电网负荷与水电涨价争议",
+              "body": "美国国会参议员乔什·霍利正式提交法案，提议对美国境内新建大型AI数据中心实施为期一年的审批冻结，要求优先评估高能耗算力园区对居民电价及地方供水系统造成的长期挤出效应。",
+              "sourceName": "富途早报",
+              "sourceURL": "https://news.futunn.com/hk/post/1006963814/xiao-k-morning-brief-us-senators-plan-to-push-for"
+            },
+            {
+              "title": "富士GFX Eterna 55中画幅电影机Ver.1.20固件详解：新增机内MXF回放与iOS无线遥控",
+              "body": "PetaPixel详测富士中画幅电影机GFX Eterna 55最新1.20版固件，重点开放机内原生MXF格式素材回放与时间码校验，并新增对iPhone/iPad端Eterna ProRemote无线监看控制支持，大幅精简片场工作流。",
+              "sourceName": "PetaPixel",
+              "sourceURL": "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products/"
+            },
+            {
+              "title": "三星145亿美元并购Modexus重塑AI算力基础设施版图，液冷成高密度GPU机柜标配",
+              "body": "随着新一代AI训练芯片单卡功耗迈向千瓦级，三星电子重金收购Modexus Solutions凸显行业共识：直接芯片液冷与浸没式热管理正从可选配件升级为超大规模算力集群的核心竞争壁垒。",
+              "sourceName": "Wikipedia Current Events",
+              "sourceURL": "https://en.wikipedia.org/wiki/Portal:Current_events"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD分子诊断・顶刊・摄影器材・社会趋势",
+      "sections": [
+        {
+          "title": "医疗器械IVD与肿瘤伴随诊断（CDx）动态",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "WCLC 2026 / LIQUIK前瞻研究：ctDNA联合ctRNA液态活检使NSCLC融合基因检出率跃升28.6%—38.7%",
+              "body": "针对602例非小细胞肺癌（NSCLC）患者的前瞻性LIQUIK研究证实，在传统ctDNA检测基础上引入血浆游离RNA（ctRNA），可将ALK、ROS1及RET等组织确诊重排融合基因的检出灵敏度显著提升28.6%至38.7%，弥补单DNA捕获易漏检的痛点。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            },
+            {
+              "title": "VolitionRx发布CTCF-DNA染色质免疫沉淀新技术，实现＞99%高纯度肿瘤ctDNA富集",
+              "body": "表观遗传诊断公司VolitionRx公布基于CTCF结合游离DNA（cfDNA ChIP-seq）的新型液态活检富集方案，可将肿瘤来源ctDNA纯度提升至99%以上，有望大幅降低低丰度MRD监测与早筛测序的背景噪音与测序成本。",
+              "sourceName": "VolitionRx",
+              "sourceURL": "https://volition.com/volition-liquid-biopsy-breakthrough-99-percent-cancer-dna-purity/"
+            },
+            {
+              "title": "世和基因PanTRKare试剂盒获中国NMPA批准，成为泛实体瘤NTRK1/2/3融合伴随诊断（CDx）",
+              "body": "国家药监局（NMPA）批准世和基因PanTRKare检测试剂盒上市，用于精准识别携带NTRK1/2/3基因融合的晚期实体瘤及肺癌患者，进一步丰富国内NGS大Panel在罕见靶点精准用药中的合规CDx工具箱。",
+              "sourceName": "Geneseeq",
+              "sourceURL": "https://na.geneseeq.com/our-news/"
+            },
+            {
+              "title": "罗马Regina Elena癌症研究所启动NCT07649629临床项目，将早期液态活检嵌入肺腺癌一线路径",
+              "body": "意大利Regina Elena国家癌症研究所正式推进NCT07649629转化医学试验，评估在晚期肺腺癌患者初诊组织活检同步开展血浆液态活检的临床周转时间缩短效果与靶向治疗启动获益。",
+              "sourceName": "ConductScience / CT.gov",
+              "sourceURL": "https://conductscience.org/library/trials/NCT07649629"
+            },
+            {
+              "title": "美国NIH LungSMART大型临床项目将于12月11日发布肺癌精准筛查主结果",
+              "body": "美国国立卫生研究院（NIH）合作研究组预告，聚焦高危人群智能化肺癌筛查依从性与早期分子分流管理的LungSMART试验核心成果将于本周五（12月11日）在Grand Rounds正式公开。",
+              "sourceName": "Rethinking Clinical Trials",
+              "sourceURL": "https://rethinkingclinicaltrials.org/news/december-8-2026-main-outcomes-from-the-lungsmart-trial-in-this-weeks-rethinking-clinical-trials-grand-rounds/"
+            },
+            {
+              "title": "行业观察：血浆ctRNA双模态测序与表观遗传甲基化富集成为2027年NSCLC伴随诊断新焦点",
+              "body": "随着临床对融合变异漏检和极低频MRD检出限（LoD）要求日益严苛，兼具DNA突变/甲基化与RNA融合/表达谱的多组学液态活检试剂盒正加速取代单一PCR或纯DNA NGS方案，成为头部IVD厂商差异化竞争高地。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "顶级学术期刊临床与分子进展（NEJM / Lancet / JAMA / Nature / Science / Cell）",
+          "theme": "crimson",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "《The Lancet》SWOG/NRG S1914 III期试验：立体定向放疗（SBRT）单用使不可手术早期NSCLC生存率翻倍",
+              "body": "发表于《柳叶刀》的里程碑III期随机对照试验（S1914）显示，对于无法耐受手术的早期I/II期非小细胞肺癌患者，单纯精准SBRT放疗已可将历史总生存率翻倍，联合系统免疫治疗并未带来额外生存获益反而增加毒性，改写早期不可手术NSCLC标准实践。",
+              "sourceName": "The Lancet / PR Newswire",
+              "sourceURL": "https://www.prnewswire.com/news-releases/precision-radiation-therapy-alone-doubles-historical-survival-rates-for-inoperable-lung-cancer-landmark-lancet-trial-finds-302888559.html"
+            },
+            {
+              "title": "《Lancet Oncology》WJOG11819L“Evolution”试验：PD-L1≥50%局晚期NSCLC去放疗免疫联合化疗2年PFS达67%",
+              "body": "日本西日本肿瘤研究组（WJOG11819L）发表于《柳叶刀·肿瘤学》的II期研究证实，针对PD-L1 TPS≥50%的不可切除III期NSCLC患者，采用帕博利珠单抗联合含铂化疗诱导及巩固治疗的“去放疗”方案，2年无进展生存率达到亮眼的67%，避免放疗相关肺炎风险。",
+              "sourceName": "PubMed / Lancet Oncology",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/41082893/"
+            },
+            {
+              "title": "多中心液态活检验证：血浆ctDNA动态清除率联合表观特征可提前3—6个月预警靶向耐药克隆演化",
+              "body": "最新肿瘤转化医学综述指出，在奥希替尼等三代EGFR-TKI及免疫治疗周期中连续追踪ctDNA等位基因频率（VAF）清除动力学并叠加甲基化信号，可比影像学RECIST评估提前3至6个月捕获MET扩增或组织学转化等耐药苗头。",
+              "sourceName": "VolitionRx / Lung Cancer Europe",
+              "sourceURL": "https://volition.com/volition-liquid-biopsy-breakthrough-99-percent-cancer-dna-purity/"
+            }
+          ]
+        },
+        {
+          "title": "摄影与器材手账（新机 / 固件 / 评测与实战）",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士X-T6与尼康Z70年末话题热度飙升：X-T6配4020万像素X-Trans 6与8档防抖月底出货",
+              "body": "据日本影像专栏最新汇总，富士新晋APS-C主力X-T6搭载4,020万像素X-Trans CMOS 6 HR传感器、8档机身防抖、8K/30p视频与全新“FORTE CHROME”胶片模拟，定价约31.9万日元并将于12月下旬正式出货，与尼康Z70共同领跑年底换机讨论。",
+              "sourceName": "Note影像专栏",
+              "sourceURL": "https://note.com/ayuki1222/n/n4f9fb81e2118"
+            },
+            {
+              "title": "佳能推送EOS R6 III / R6 V / R50 V固件更新，理光发声警告勿刷入GR IV黑白版非官方破解固件",
+              "body": "佳能近期集中为EOS R6系列及视频机R50 V发布系统稳定性与对焦追踪优化固件；与此同时，理光映像发布官方安全提示，警告GR IV Monochrome用户切勿尝试网络流传的非官方越狱固件，以免导致主板锁死并丧失官方保修。",
+              "sourceName": "Digital Camera World",
+              "sourceURL": "https://www.digitalcameraworld.com/tech/software/firmware"
+            },
+            {
+              "title": "徕卡Q3与SL3全系迎免费重大固件升级：新增景深合成包围曝光与AI人眼追焦提速",
+              "body": "徕卡为Q3便携全画幅及SL3无反系列推送重磅免费固件更新，首次在机内菜单引入微距风光利器“景深包围合成（Focus Bracketing）”，并显著改善弱光与逆光场景下的人物及动物眼部识别追焦锁定速度。",
+              "sourceName": "Digital Camera World",
+              "sourceURL": "https://www.digitalcameraworld.com/tech/software/firmware"
+            },
+            {
+              "title": "尼康ZR固件2.00深度集成RED电影级色彩科学，冬夜高反差人像直出宽容度显著提升",
+              "body": "受益于收购RED后的技术协同，尼康ZR 2.00版固件正式下放RED Cine Bias色彩科学配置档，在冬夜圣诞灯海等大光比霓虹环境下可保留更柔顺的高光滚降与肤色还原，为紧凑型微单视频创作打开新空间。",
+              "sourceName": "Digital Camera World",
+              "sourceURL": "https://www.digitalcameraworld.com/tech/software/firmware"
+            }
+          ]
+        },
+        {
+          "title": "中日社会趋势洞察",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本日常餐饮通胀体感升温：香川赞岐乌冬均价破597日元，“性价比（Menpa）”成Z世代刚需",
+              "body": "随着香川县一碗平价乌冬面均价年内上涨6%逼近600日元，日本年轻群体对“时间与金钱综合性价比（Menpa）”的计较愈发明显，兼顾高效率与确定体验的短途微度假与平价名店预订持续走俏。",
+              "sourceName": "FNN / 日经BP",
+              "sourceURL": "https://www.fnn.jp/articles/-/1168894"
+            },
+            {
+              "title": "日经BP 2026—27趋势观察：“两季化日本”与“一人独处包厢（Private Booth）”消费崛起",
+              "body": "日经BP趋势报告指出，气候变暖令日本四季正逐渐压缩为漫长的“夏冬两季”，推动冬装与防暑商品销售窗口剧烈重构；同时都市单身与职场人群对咖啡馆、卡拉OK及办公隔间等高私密性“一人包厢”付费意愿创下新高。",
+              "sourceName": "WomansLabo / 日经BP",
+              "sourceURL": "https://womanslabo.com/trend-251201-3"
+            },
+            {
+              "title": "中国400余项消费品国标未来三年全面升级，智能穿戴、冰雪装备与适老化AI成重点",
+              "body": "市场监管总局三年行动方案直击中高端消费痛点：一方面为快速增长的冰雪运动装备及智能穿戴建立安全耐久标尺，另一方面针对银发经济明确适老化AI交互与健康监测标准，加速品质消费替代单纯低价内卷。",
+              "sourceName": "中国经济网",
+              "sourceURL": "http://www.ce.cn/cysc/zljd/gd/202612/t20261210_3325574.shtml"
+            },
+            {
+              "title": "岁末文娱线下回暖：中国贺岁档票房破5亿，日本年末艺术特展与灯会预约同步走高",
+              "body": "临近双十二与圣诞季，中日两地居民均展现出对优质线下文化体验的强烈偏好——国内贺岁档影院观影人次破千万，上海与北京圣诞市集及双年展预约火热；东京、大阪、京都年末灯海与博物馆夜间场次亦迎来错峰观展潮。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・周末生活・季语与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件（2026年12月11日・金曜日）",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇺🇸 美国联邦政府拨款最后期限（美东12/11午夜 / 北京12/12 13:00）",
+              "body": "美国国会若未能在周五午夜前通过临时拨款法案，联邦政府部分部门将面临停摆危机，且白宫已威胁若法案流产将启动驻欧及援乌部队缩编预案，明日华盛顿两党谈判牵动全球汇市避险情绪。",
+              "sourceName": "文汇报",
+              "sourceURL": "https://www.wenweipo.com/a/202612/10/AP6b1a0e82e4b028ec01977fc0.html"
+            },
+            {
+              "title": "🇯🇵 日本临时国会原定会期届满日，执政党拟表决延长会期约一周",
+              "body": "本届日本临时国会原定于12月11日闭幕，但围绕消费税下调与众议院席位调整等关键法案仍未妥协，执政阵营明日预计正式提出延长会期约一周的动议，日本政局走向明朗度备受关注。",
+              "sourceName": "KSB / ANN",
+              "sourceURL": "https://news.ksb.co.jp/ann/article/17122678"
+            },
+            {
+              "title": "🇪🇺 欧盟经济与财政部长理事会（ECOFIN）及环境理事会在布鲁塞尔召开",
+              "body": "继今日能源理事会后，欧盟27国财长与环境部长将于12月11日接力会晤，重点审议成员国财政赤字整顿路径、碳边境调节机制与极端天气气候韧性预算，为下周G20迈阿密峰会铺路。",
+              "sourceName": "欧盟理事会",
+              "sourceURL": "https://www.consilium.europa.eu/en/meetings/calendar/"
+            },
+            {
+              "title": "🇯🇵 大阪“OSAKA光之文艺复兴2026（中之岛）”明日正式亮灯开幕（12/11—12/25）",
+              "body": "关西冬夜最具代表性的水都光影盛事明日在大阪市役所至中之岛公园拉开帷幕，中央公会堂外墙投影与台南灯区等特色灯光装置同步点亮，明日大阪偶有小雨，观展记得随身备伞。",
+              "sourceName": "LuggAgent",
+              "sourceURL": "https://luggagent.com/ja/travel-guide/japan-winter-illuminations-2026-2027-luggage"
+            },
+            {
+              "title": "🇨🇳 上海Fotografiska影像艺术中心“第十一届百达摄影奖《风暴》展”明日开展",
+              "body": "全球极具声望的可持续发展主题摄影奖项——百达摄影奖（Prix Pictet）《风暴》（Storm）主题巡展将于12月11日登陆上海苏州河畔Fotografiska，展期持续至明年2月21日，摄影爱好者不可错过。",
+              "sourceName": "腾讯新闻",
+              "sourceURL": "https://news.qq.com/rain/a/20261206A05EDH00"
+            },
+            {
+              "title": "🇺🇸 美国NIH“LungSMART”肺癌智能筛查大型研究将在Grand Rounds公布核心成果",
+              "body": "由美国国立卫生研究院支持的LungSMART临床试验团队定于12月11日发布主研究结果，系统披露数字化患者宣教与多学科精准分流如何提升肺癌高危人群低剂量CT早筛完成率。",
+              "sourceName": "Rethinking Clinical Trials",
+              "sourceURL": "https://rethinkingclinicaltrials.org/news/december-8-2026-main-outcomes-from-the-lungsmart-trial-in-this-weeks-rethinking-clinical-trials-grand-rounds/"
+            },
+            {
+              "title": "🇯🇵 东京Big Sight“SEMICON Japan 2026”明日收官，聚焦2纳米与封装供应链",
+              "body": "亚洲年度半导体制造盛会SEMICON Japan 2026将于12月11日在东京国际展示场迎来最后一天，富士胶片、东京电子等材料与设备大厂集中展示先进光刻胶与3D封装方案。",
+              "sourceName": "FUJIFILM",
+              "sourceURL": "https://www.fujifilm.com/tw/en/news/hq/14250"
+            },
+            {
+              "title": "🇺🇸 美国10月消费者信贷数据发布（美东15:00 / 北京12/12 04:00）",
+              "body": "在美联储周三刚完成加息后，美国周五下午将公布消费者信贷数据，直接反映4.00%—4.25%高利率环境下美国家庭信用卡透支与耐用品分期消费的边际承压状况。",
+              "sourceName": "Econoday",
+              "sourceURL": "https://us.econoday.com/"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "中国对日本单方面30天免签确认延长至2028年底！跨年与新春中日往返更安心",
+              "body": "利好消息落地：中国外交部已正式确认将对包括日本在内的49国普通护照持有人单方面30天免签入境政策大幅延长至2028年12月31日24时（覆盖商务、旅游、探亲与过境），彻底消除原定今年底到期的政策不确定性；另提醒日航今日（12/10）一架国内航班因客舱焦味紧急迫降，明日东京阴天大风、大阪微雨，往返羽田/关西/浦东机场请提前在线填报中国入境卡并预留充足值机时间。",
+              "sourceName": "Trip.com / JAL",
+              "sourceURL": "https://hk.trip.com/guide/info/%E5%85%A5%E5%A2%83%E4%B8%AD%E5%9C%8B%E5%85%8D%E7%B0%BD%E8%AD%89%E5%9C%8B%E5%AE%B62027.html"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【上海周末市集与影像】外滩源德国圣诞市集 & Fotografiska百达奖《风暴》展",
+              "body": "圆明园路外滩源“德国传统圣诞市集”本周末12:00—22:00热闹开市（预售票¥38），热红酒、德式烤肠与旋转木马点亮外滩夜景；白日可先步行至苏州河畔Fotografiska观看明日新开的百达摄影奖《风暴》展，再顺道去外滩源喝杯热红酒暖身。",
+              "sourceName": "Trip.com / 腾讯新闻",
+              "sourceURL": "https://hk.trip.com/moments/detail/shanghai-2-157998010/"
+            },
+            {
+              "title": "【苏州・北京艺术周末】苏州当代美术馆《邵志飞》骑行VR回顾展 & 北京UCCA特展",
+              "body": "长三角周末自驾或高铁推荐赴苏州当代美术馆打卡新媒体艺术先驱回顾展《邵志飞：不断抵达的信号》（至明年3月7日），在经典互动装置《可阅读的城市》中“骑行”穿越虚拟街区；华北朋友亦可前往北京798 UCCA尤伦斯欣赏卡斯滕·霍勒大型交互装置展。",
+              "sourceName": "D-Arts",
+              "sourceURL": "https://www.d-arts.cn/article/article_info/key/MTIxNjQ2MzUzMTKEuX2tsKy0cw.html"
+            },
+            {
+              "title": "【大阪周末美食与灯海】天王寺Tenshiba圣诞市集2026 & 中之岛光之文艺复兴",
+              "body": "大阪天王寺公园Tenshiba“圣诞市集2026”（至12月25日）免费入场，24座木屋摊位汇聚正宗德式炖肉、香料热红酒与阿倍野Harukas摩天楼背景；入夜后再乘御堂筋线北上淀屋桥，抢先打卡明日刚开幕的中之岛光之文艺复兴水都灯海。",
+              "sourceName": "Trip.com / LuggAgent",
+              "sourceURL": "https://hk.trip.com/moments/detail/osaka-293-156452312/"
+            },
+            {
+              "title": "【东京・九州国宝周末】三得利《法华经的美术》12/12开幕、东博广重倒数与九博古镜",
+              "body": "六本木东京中城三得利美术馆重磅特展《法华经的美术》将于本周六（12月12日）盛大启幕，搭配上野东京国立博物馆进入最后十天倒计时的《歌川广重 江戸のベストアングル》（至12/20），以及太宰府九州国立博物馆《卑弥呼の鏡》，构成完美周末文博动线。",
+              "sourceName": "Tokyo Art Beat / 国立文化财机构",
+              "sourceURL": "https://www.tokyoartbeat.com/articles/-/best-exhibitions-starting-in-december-2026-202611"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬木立（ふゆこだち / Fuyukodachi）・冬日落叶林木",
+              "body": "日本岁时记仲冬季语，描绘入冬后褪尽繁叶、只余劲瘦枝桠直指清冽天空的成片落叶乔木。剥去绿荫与秋红的喧嚣，枝干在冬日斜阳下投出利落的剪影，正适合本周六日背上相机在中日美术馆外或公园林荫道捕捉极简几何线条。",
+              "sourceName": "日本岁时记",
+              "sourceURL": "https://www.tokyoartbeat.com/articles/-/best-exhibitions-starting-in-december-2026-202611"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "美联储在年底前依然坚定落下25个基点的加息重槌，而远在布鲁塞尔和东京的政策制定者却不得不在能源震荡与财政拉锯之间寻找平衡。宏观世界越是波澜起伏，微观生活里确定性的小确幸越显珍贵——今天最让人舒一口气的莫过于中方将30天免签延长至2028年底，给往返沪日两地的工作与生活吃下了一颗定心丸。再坚持一天就是周末，祝你明晚顺利下班，去听一场光影、喝一杯热红酒。"
+      }
+    }
+  ]
+}
