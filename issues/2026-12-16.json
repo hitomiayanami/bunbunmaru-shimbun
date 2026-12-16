@@ -84,7 +84,9 @@
         "name": "北海道旅游局",
         "url": "https://www.visit-hokkaido.jp/en/event/detail_11003.html"
       }
-    ]
+    ],
+    "imageURL": "https://www.gotokyo.org/en/spot/ev002/images/ev002_main_450_gd10143.webp",
+    "imageCaption": "东京丸之内仲通冬季点灯夜景（Tokyo Convention & Visitors Bureau）"
   },
   "pages": [
     {
@@ -542,13 +544,17 @@
               "title": "【北海道特色馆】白老国立阿伊努民族博物馆（Upopoy）《桦太阿伊努近现代》＆ 8.3万盏冬季点灯",
               "body": "北海道白老町国立阿伊努民族博物馆（Upopoy）12月12日起推出冬季企划展《从多兰泊到稚咲内——桦太阿伊努的近现代》，同步每晚15:30—17:00点亮约83,000盏冰湖动物造型灯饰至明年3月。",
               "sourceName": "Upopoy 官方 / 北海道川旅",
-              "sourceURL": "https://ainu-upopoy.go.jp/2026/12/"
+              "sourceURL": "https://ainu-upopoy.go.jp/2026/12/",
+              "imageURL": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1003/11003_2_l.jpg",
+              "imageCaption": "北海道札幌冬季雪夜灯饰（HOKKAIDO LOVE!）"
             },
             {
               "title": "【上海舞台重磅】东方艺术中心12/19中西经典交响《梁祝》开票 ＆ 12/25坂本龙一久石让作品夜",
               "body": "上海东方艺术中心音乐厅本周末（12月19日19:30）上演《2026中西经典交响音乐会：梁祝》（票价80—480元热售中），下周五（25日）接棒上演《坂本龙一与久石让电影配乐交响音乐会》。",
               "sourceName": "Shanghai Concerts / SmartShanghai",
-              "sourceURL": "https://shanghaiconcerts.com/en/concerts/chinese-western-classics-symphonic-concert-butterfly-lovers-2026-12"
+              "sourceURL": "https://shanghaiconcerts.com/en/concerts/chinese-western-classics-symphonic-concert-butterfly-lovers-2026-12",
+              "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2011_Shanghai_Oriental_Art_Center1.JPG",
+              "imageCaption": "上海东方艺术中心夜景外观（Wikimedia Commons）"
             },
             {
               "title": "【上海岁末市集】外滩北外滩冬日市集与迪士尼冰雪季热力绽放，迎圣诞跨年文化季",
