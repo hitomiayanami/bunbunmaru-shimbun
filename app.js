@@ -138,7 +138,7 @@ function renderMediaFigure(imageURL, imageCaption, wrapperClass) {
   const safeCaption = imageCaption || '';
   return `
     <figure class="${wrapperClass}">
-      <img src="${imageURL}" alt="${safeCaption}" loading="lazy" onerror="this.closest('figure').remove()" />
+      <img src="${imageURL}" alt="${safeCaption}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()" />
       ${safeCaption ? `<figcaption class="media-caption">${safeCaption}</figcaption>` : ''}
     </figure>
   `;
