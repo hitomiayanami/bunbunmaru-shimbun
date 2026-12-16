@@ -34,7 +34,15 @@
         <span class="brand-title">文々。新聞</span>
       </div>
       <div class="nav-controls">
-        <select id="issue-select" aria-label="选择期数"></select>
+        <div class="issue-switcher" role="group" aria-label="期数切换">
+          <button id="prev-issue-btn" class="issue-nav-btn" title="前一期（更早）" aria-label="前一期">‹</button>
+          <button id="calendar-open-btn" class="issue-date-btn" title="打开日历选期">
+            <span id="current-issue-label">加载中…</span>
+            <span class="cal-icon" aria-hidden="true">📅</span>
+          </button>
+          <button id="next-issue-btn" class="issue-nav-btn" title="后一期（更新）" aria-label="后一期">›</button>
+        </div>
+        <button id="archive-open-btn" class="archive-btn" title="往期归档与搜索">📚 往期</button>
         <button id="notify-btn" class="notify-btn" title="推送通知状态">🔔 通知</button>
       </div>
     </div>
@@ -48,6 +56,44 @@
   </main>
 
   <nav class="mobile-bottom-tabs" id="mobile-tabs" aria-label="移动端版面切换"></nav>
+
+  <!-- 日历选期弹窗 -->
+  <div id="calendar-modal" class="modal-backdrop" hidden>
+    <div class="modal-card calendar-modal-card" role="dialog" aria-modal="true" aria-labelledby="calendar-modal-title">
+      <div class="modal-header">
+        <h2 id="calendar-modal-title" class="modal-title">按日历选期</h2>
+        <button class="modal-close-btn" data-close-modal="calendar-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="cal-month-bar">
+        <button id="cal-prev-month" class="cal-arrow-btn" aria-label="上个月">‹</button>
+        <span id="cal-month-label" class="cal-month-label">2026年12月</span>
+        <button id="cal-next-month" class="cal-arrow-btn" aria-label="下个月">›</button>
+      </div>
+      <div class="cal-weekdays">
+        <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+      </div>
+      <div id="cal-grid" class="cal-grid"></div>
+      <div class="cal-legend">
+        <span class="legend-item"><i class="dot dot-active"></i>当前期</span>
+        <span class="legend-item"><i class="dot dot-available"></i>已出报</span>
+        <span class="legend-item"><i class="dot dot-empty"></i>无数据</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 往期归档与检索弹窗 -->
+  <div id="archive-modal" class="modal-backdrop" hidden>
+    <div class="modal-card archive-modal-card" role="dialog" aria-modal="true" aria-labelledby="archive-modal-title">
+      <div class="modal-header">
+        <h2 id="archive-modal-title" class="modal-title">往期归档与检索</h2>
+        <button class="modal-close-btn" data-close-modal="archive-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="archive-search-wrap">
+        <input id="archive-search-input" type="search" placeholder="输入日期（如 2026-12）或星期筛选期数…" autocomplete="off" />
+      </div>
+      <div id="archive-list" class="archive-list"></div>
+    </div>
+  </div>
 
   <script src="./issues/fallback-data.js"></script>
   <script src="./app.js"></script>

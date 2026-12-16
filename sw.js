@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bunbun-news-v1';
+const CACHE_NAME = 'bunbun-news-v2';
 const APP_SHELL = [
   './',
   './index.html',
