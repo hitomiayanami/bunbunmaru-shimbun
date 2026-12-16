@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-16",
+  "editionTitle": "2026年12月16日（水）",
+  "summaryRows": [
+    {
+      "label": "明日天气",
+      "value": "上海 7/2℃ 轻霾(AQI 90) ｜ 天津 3/-5℃ 晴冷(AQI 46) ｜ 东京 9/6℃ 阴有小雨(AQI 58) ｜ 大阪 13/7℃ 阵雨(AQI 30)"
+    },
+    {
+      "label": "周末倒计时",
+      "value": "距下个周六(12/19)还有 3 天 ｜ 💼 周三过半！本周正常双休无调休 ｜ 💼 水曜日！土曜まであと3日（通常平日運転）"
+    },
+    {
+      "label": "公共假期",
+      "value": "🇨🇳 下个法定节假日：2027年元旦（1月1日，距今 16 天） ｜ 🇯🇵 下个国民祝日：2027年元日（1月1日，距今 16 天）"
+    },
+    {
+      "label": "今日汇率",
+      "value": "USD/JPY 162.08 ｜ CNY/JPY 24.19 ｜ USD/CNY 6.70（12/16 18:10 JST 实时参考）"
+    },
+    {
+      "label": "全球股市",
+      "value": "亚太收盘 日经 58,033(▼0.30%) 上证 3,625(▼0.10%) 深成 10,806(▲0.32%) KOSPI 5,040(▲0.60%) ｜ 美股前收 纳指 23,106(▼0.87%) 标普 6,893(▼1.30%) 道指 47,714(▼1.62%)"
+    }
+  ],
+  "weatherSectionTitle": "明日天气与空气质量预报（2026年12月17日・US EPA AQI 标准）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌫️ 轻霾微阴 7 / 2℃",
+      "meta": "降水22%｜东南风3m/s｜无预警｜过敏极低｜US AQI 90（中等・PM2.5）",
+      "advice": "穿衣：厚大衣+保暖内搭，早晚低至2℃且轻度雾霾建议敏弱人群佩戴口罩",
+      "url": "https://weather5days.com/en/w/shanghai,china/3day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☀️ 晴冷干燥 3 / -5℃",
+      "meta": "降水<5%｜西风干冷｜无预警｜US AQI 46（优至中等・PM2.5）",
+      "advice": "穿衣：长款羽绒服+围巾，白天微升至3℃但早晚冰冻路面易滑注意防寒",
+      "url": "https://aqicn.org/city/tianjin/"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌧️ 阴有小雨 9 / 6℃",
+      "meta": "降水55%｜北风湿冷｜无警报｜非飞散期｜US AQI 58（中等・PM2.5）",
+      "advice": "穿衣：防风大衣+长伞或折叠伞，午后起有零星降雨、夜间湿冷感明显",
+      "url": "https://www.timeanddate.com/weather/japan/tokyo/ext"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "🌦️ 阴有阵雨 13 / 7℃",
+      "meta": "降水60%｜西风微凉｜无警报｜非飞散期｜US AQI 30（优・PM2.5）",
+      "advice": "穿衣：风衣叠穿针织衫+备雨伞，白天阵雨穿插但体感尚可、铁路正常",
+      "url": "https://www.timeanddate.com/weather/japan/osaka/ext"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "🌧️ 阴有阵雨 12 / 9℃",
+      "meta": "降水60%｜微风｜无警报｜非飞散期｜US AQI 35（优・PM2.5）",
+      "advice": "穿衣：防水外套+折叠伞，全天多阵雨、东海道新干线运行平稳",
+      "url": "https://www.wunderground.com/hourly/jp/nagaya/date/2026-12-17"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "☁️ 阴偶微雨 16 / 11℃",
+      "meta": "降水40%｜温暖偏湿｜无警报｜US AQI 28（优・O3/PM2.5）",
+      "advice": "穿衣：薄大衣或防风夹克+备折叠伞，白天16℃较温和、空气清冽",
+      "url": "https://www.timeanddate.com/weather/japan/fukuoka/ext"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】雨带东移贯穿列岛：周四东京大阪名古屋迎冬雨，丸之内点灯与札幌雪季实况",
+    "body": "明日（12月17日・周四）低压槽东移，日本太平洋沿岸自西向东转为湿冷阴雨天气：东京最高9℃伴午后小雨，大阪与名古屋降水概率达60%（12–13℃），前往东京丸之内或六本木观赏冬季点灯建议携伞并做好鞋袜防潮。中国方面，上海明日降水退去转为7℃轻度雾霾，天津维持3/-5℃晴冷。北海道札幌大通公园白色灯树节与白老町乌波波伊（Upopoy）8.3万盏冬季点灯正值最佳观赏期，雪场粉雪稳定；今日日本无震度5弱以上地震与新干线停运预警。",
+    "sources": [
+      {
+        "name": "Timeanddate 东京",
+        "url": "https://www.timeanddate.com/weather/japan/tokyo/ext"
+      },
+      {
+        "name": "Weather5Days 上海",
+        "url": "https://weather5days.com/en/w/shanghai,china/3day"
+      },
+      {
+        "name": "北海道旅游局",
+        "url": "https://www.visit-hokkaido.jp/en/event/detail_11003.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜今日中国新闻",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "习特迈阿密长谈2.5小时闭门晚宴落幕：美方称愿对华出口更多芯片",
+              "body": "中国外交部12月16日通报，当地时间15日晚习近平主席在迈阿密出席特朗普总统所设晚宴，美方表示愿向中国出口更多芯片，双方同意在芯片领域开展互利合作并就日本及朝鲜半岛局势交换意见。",
+              "sourceName": "中国外交部 / SCMP",
+              "sourceURL": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+            },
+            {
+              "title": "中美迈阿密晚宴未正式官宣贸易休战延期，美代表称将延至明年1月10日后",
+              "body": "《南华早报》12月16日报道，中美元首晚宴后中方通报未提贸易休战及两军沟通机制，但美国贸易代表格里尔同日表示，2025年釜山达成的关税休战安排将在明年1月10日到期后延续。",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+            },
+            {
+              "title": "习近平在G20峰会第二阶段会议呼吁强化全球能源与AI普惠合作",
+              "body": "新华社12月16日消息，习近平在迈阿密 G20 次日会议发言强调，人工智能不能成为“富国和富人的游戏”，呼吁各方依托中国倡导的世界人工智能合作组织推动智能技术普惠安全发展。",
+              "sourceName": "中国政府网 / 新华社",
+              "sourceURL": "https://english.www.gov.cn/news/202612/16/content_WS6b2222e7c6d00ca5f9a0efd8.html"
+            },
+            {
+              "title": "中德迈阿密会晤释放善意：中方移出德企出口禁令清单",
+              "body": "《南华早报》G20专题追踪显示，习近平主席在迈阿密与德国总理默茨会晤后，中方随即宣布将相关德国企业移出出口管制禁令清单，为中欧经贸与供应链稳定注入暖意。",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/g20-miami-2026"
+            },
+            {
+              "title": "英伟达暂停对华交付L20等四款合规AI芯片，12月RTX Pro 5500小批订单取消",
+              "body": "路透社与SCMP 12月15—16日报道，因256卡机柜总算力恐触及美国出口上限且美方审查趋严，英伟达已通知中国客户暂停 L20、RTX Pro 5000、6000D 交付，并取消12月 RTX Pro 5500 小批出货。",
+              "sourceName": "SCMP / TMCnet",
+              "sourceURL": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+            },
+            {
+              "title": "海南自贸港开通首班海口—莫斯科中欧班列，前11月签发原产地证货值超133亿元",
+              "body": "中新网12月15—16日报道，海南省正式开行首列海口至莫斯科中欧班列，打通自贸港连接欧亚大陆铁路物流新动脉；同期海口海关前11月签发原产地证26,763份，惠及357家企业。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.ecns.cn/scroll/"
+            },
+            {
+              "title": "全球首艘32.5万吨甲醇双燃料风力助推矿砂船在华交付，中国低空经济加速洗牌",
+              "body": "中国船舶集团15日交付全球首艘32.5万吨风力助推甲醇双燃料矿砂船；同日《中国日报》16日报道，中国低空经济正从概念炒作转向核心技术竞逐，缺乏技术护城河的轻资产配套商加速出清。",
+              "sourceName": "China Daily / Ecns",
+              "sourceURL": "https://www.chinadaily.com.cn/a/202612/16/WS6b21e822e4b03ebf851a281d.html"
+            },
+            {
+              "title": "中央财办预期2026年中国经济增长约4.6%，冰雪经济与校内雪假带动冬季文旅升温",
+              "body": "中新网12月15—16日报道，中央财办有关负责人表示2026年全年中国经济预计增长约4.6%；与此同时，东北多地推行中小学冰雪假期与消费补贴，带动全国冬季滑雪与冰雪旅游市场显著升温。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.ecns.cn/scroll/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜今日日本新闻与全球政治新闻",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本政府拟对纯电动车征收年最高9,400日元附加税，2028年5月起随车检征收",
+              "body": "时事通信社12月16日报道，日本政府与执政党敲定按车重对 EV 征收年最高9,400日元附加税，2028年5月起车检时征收（首检免征），以填补燃油税减收。",
+              "sourceName": "Nippon.com / 时事社",
+              "sourceURL": "https://www.nippon.com/en/articles/-/59016"
+            },
+            {
+              "title": "日本新版《国家安全保障战略》草案曝光：要求就防卫费加码等安保议题“迅速决断”",
+              "body": "读卖新闻12月16日17:21快讯，正在修订的日本国家安保战略草案明确要求政府就防卫力强化与经费分担迅速作出决断，防卫省与财务省预算拉锯进入最后冲刺。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/defense-security/20261216-364398/"
+            },
+            {
+              "title": "高市早苗在迈阿密回应陆自队员私训身亡案，誓言彻查并严厉处分",
+              "body": "针对陆上自卫队队员在非官方“私下训练”中死亡事件，首相高市早苗15—16日表态将严肃追责；读卖新闻16日调查更揭露部分自卫队员长期常态化参与此类私下格斗训练。",
+              "sourceName": "读卖新闻 / 时事社",
+              "sourceURL": "https://japannews.yomiuri.co.jp/society/general-news/20261216-364372/"
+            },
+            {
+              "title": "日本朝野激辩食品消费税两年减税后遗症：担忧2028年复征8%重挫经济",
+              "body": "读卖新闻12月16日分析指出，高市内阁食品消费税两年降至1%法案虽已在参院过关，但经济界与专家警示两年后若恢复8%税率恐触发消费断崖与中期财政恶化。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261216-364165/"
+            },
+            {
+              "title": "小泽一郎系5名参议员拟脱离立宪民主党另立新党，可望获政党交付金资格",
+              "body": "时事通信社12月16日报道，羽田次郎、森裕子等5名小泽一郎派系“一清会”参议员计划脱离立宪民主党并组建新党，满足国会议员5人门槛以获取国家政党补助金。",
+              "sourceName": "Nippon.com / 时事社",
+              "sourceURL": "https://www.nippon.com/en/articles/-/59014"
+            },
+            {
+              "title": "日本10月核心机械订单同比增6.6%低于预期，12月制造业PMI升至54.8创四个月新高",
+              "body": "12月16日数据喜忧参半：日本10月核心机械订单同比增6.6%（低于预期10.2%），但12月制造业PMI初值跳升至54.8、服务业升至52.7，强化周五日本央行加息至1.5%预期。",
+              "sourceName": "FinancialJuice / NDFX",
+              "sourceURL": "https://www.financialjuice.com/News/9895841/Japanese-Core-Machinery-Orders-YoY-Actual-66-Forecast-102-Previous-134.aspx"
+            },
+            {
+              "title": "日经225午后跌幅收窄收跌0.30%报58,033点，日元跌至162.08逼近干预警戒线",
+              "body": "美联社12月16日报道，东京股市午后随韩台科技股反弹收复失地，日经225小跌0.3%收报58,033.11点；汇市美元兑日元升至162.08高位，市场高度警戒财务省口头或实盘干预。",
+              "sourceName": "AP / KSAT",
+              "sourceURL": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+            },
+            {
+              "title": "日航（JAL）12月16日国际航线平稳运行，明日午后东京大阪迎降雨请预留值机时间",
+              "body": "JAL 12月16日最新气象通告显示羽田、成田与关西国际航线整体正点，但17日东京（55%）及大阪名古屋（60%）迎冬季阵雨，提醒跨境旅客关注航班实时动态。",
+              "sourceName": "JAL Official",
+              "sourceURL": "https://www.jal.co.jp/jp/en/other/weather_info_int/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "G20迈阿密峰会签署《多拉尔宣言》落幕，AI监管分歧与南非缺席争议余波未平",
+              "body": "SCMP 12月16日报道，迈阿密 G20 峰会正式闭幕并签署《多拉尔宣言》，但美方“反对全球过度监管AI”立场与中欧诉求迥异，东道主未邀南非及乌克兰亦引发多方质疑。",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+            },
+            {
+              "title": "基辅再遭俄导弹袭击致7死，俄乌启动四年来最大规模换俘、美特使拟赴白俄督办",
+              "body": "Modern Diplomacy 12月16日报道，俄军导弹袭击基辅致7人遇难，泽连斯基斥俄蓄意破坏和谈；同日俄乌启动战争四年多来最大规模换俘，美特使威特科夫与库什纳拟赴白俄罗斯督导。",
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/16/russian-missile-strikes-kill-seven-in-kyiv-as-zelenskiy-accuses-moscow-of-undermining-peace-efforts/"
+            },
+            {
+              "title": "马克龙在巴黎会晤泽连斯基协调G20后续立场，推动圣诞停火倡议落地",
+              "body": "《卫报》12月16日直播报道，法国总统马克龙今日在巴黎爱丽舍宫接待泽连斯基，通报迈阿密 G20 峰会欧美闭门磋商细节，并争取推动俄乌圣诞期间人道停火方案。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+            },
+            {
+              "title": "德国极右翼选择党（AfD）在萨克森-安哈尔特州掌权后拟设“再移民局”推大规模遣返",
+              "body": "《卫报》与美联社12月16日追踪，德国二战后首位极右翼选择党州长西格蒙德正式启动组建州内“再移民”机构推进大规模驱逐计划，总理默茨紧急否认党内倒戈并称此为德国深刻转折点。",
+              "sourceName": "The Guardian / AP",
+              "sourceURL": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+            },
+            {
+              "title": "欧盟就俄罗斯公民赴欧旅游禁令陷入分裂，东欧强硬派与南欧旅游国意见相左",
+              "body": "《卫报》12月16日披露，继通过第22轮对俄制裁后，欧盟成员国今日就全面禁止俄罗斯公民赴欧旅游展开激辩，波罗的海等国力主全面封堵，南欧多国则担忧冲击旅游与民间通道。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+            },
+            {
+              "title": "特朗普与习近平闭门讨论朝鲜半岛与日本议题，金正恩访华后东北亚外交升温",
+              "body": "SCMP 12月16日指出，中美元首在迈阿密晚宴专门就朝鲜半岛及日本局势交换意见；外界高度关注金正恩本月稍早访华及特朗普有意重启美朝首脑接触后的东亚地缘动向。",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜今日全球经济与科技新闻",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "隔夜美股连续下挫：道指暴跌786点抹平2026年全部涨幅，标普退守6,893点",
+              "body": "CNN与纳斯达克12月16日报道，受高利率忧虑及高盛单月累跌逾15%拖累，道指隔夜重挫1.62%（-786点）收报47,714点抹平全年涨幅；标普跌1.30%报6,893点、纳指跌0.87%报23,106点。",
+              "sourceName": "CNN / Nasdaq",
+              "sourceURL": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow"
+            },
+            {
+              "title": "英伟达股价跌至2025年5月以来新低，拖累纳指但甲骨文逆势跳涨",
+              "body": "Gotrade与CNN 12月16日披露，因《金融时报》曝光英伟达延长亚马逊与Meta芯片付款账期且暂停对华四款AI芯片出货，英伟达隔夜下挫至去年5月来新低，甲骨文则因云营收强劲逆势领涨。",
+              "sourceName": "Gotrade / CNN",
+              "sourceURL": "https://www.heygotrade.com/en/news/stock-market-today-dec-15-2026-close/"
+            },
+            {
+              "title": "周三亚太股市分化：韩国KOSPI与台湾加权逆势反弹，澳洲ASX 200跌1.3%",
+              "body": "Newsday/AP 12月16日收盘汇总，韩国KOSPI借SK海力士涨1.8%反弹0.60%报5,039.69点，台湾加权劲升2.1%，深成指涨0.32%报10,806点；港股恒生跌0.7%，澳洲ASX 200挫1.3%。",
+              "sourceName": "Newsday / AP",
+              "sourceURL": "https://www.newsday.com/business/stock-markets-ai-earnings-oil-v16185"
+            },
+            {
+              "title": "英国11月CPI环比意外下降0.3%、零售物价降0.2%，周四英央行加息悬念再起",
+              "body": "Newsquawk与Minkabu 12月16日下午公布，英国11月CPI环比降0.3%（预期-0.1%）、RPI环比降0.2%，通胀意外降温令市场对明晚英国央行是否如期加息至4.25%再生变数。",
+              "sourceName": "Newsquawk / Minkabu",
+              "sourceURL": "https://www.newsquawk.com/headlines/us-uk-cpi-mom--03-vs-exp--01-prev-05"
+            },
+            {
+              "title": "美国11月核心PPI环比跳升0.4%超预期两倍，今晚11月零售销售成软着陆试金石",
+              "body": "NDFX与Admiral Markets 12月16日指出，美国11月核心PPI环比意外加速至0.4%（预期0.2%），强化美联储维持高利率立场；市场屏息等待今晚21:30（美东08:30）美国11月零售销售数据。",
+              "sourceName": "NDFX / Admiral Markets",
+              "sourceURL": "https://www.ndfxbonus.com/uk-cpi-us-retail-sales-daily-market-update-dec-16-2026/"
+            },
+            {
+              "title": "澳洲12月PMI初值骤降至42.4创2020年5月以来最快萎缩，黄金微弹至3,693美元",
+              "body": "NDFX与纳斯达克12月16日数据显示，澳洲12月综合PMI跌至42.4（制造业45.7），拖累澳元与澳股；隔夜现货黄金企稳反弹0.77%至每盎司3,693美元，10年期美债收益率微升至4.84%。",
+              "sourceName": "Nasdaq / NDFX",
+              "sourceURL": "https://www.nasdaq.com/articles/stock-market-today-dec-15-oracles-gains-arent-enough-overcome-sticky-inflation-data"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "Anthropic 披露内部运营数据：4.3万个 Claude 智能体并行服务5,300名员工",
+              "body": "AIToolsRecap 12月16日报道，Anthropic 公布内部智能体规模数据：其主力平台同时运行约43,000个 Claude 智能体（8倍于员工人数），目前公司超90%的合并代码更改已由智能体撰写完成。",
+              "sourceName": "AIToolsRecap / AI Weekly",
+              "sourceURL": "https://aitoolsrecap.com/ai-news-today"
+            },
+            {
+              "title": "Google 发布超低延迟决策模型 Gemini Decision 2：输出零收费、120毫秒响应",
+              "body": "AIToolsRecap 12月16日报道，Google 正式推出支持256K上下文的 Gemini Decision 2，单步输出选项概率且端到端延迟仅120—170毫秒，输入定价每百万token仅0.10美元、输出完全免费。",
+              "sourceName": "AIToolsRecap",
+              "sourceURL": "https://aitoolsrecap.com/ai-news-today"
+            },
+            {
+              "title": "Google 同步上线音频大模型 Lyria 4，支持分轨重构与六语歌词互译",
+              "body": "Google 同期发布 Lyria 4 音乐生成模型，可先构建带时间戳的乐曲大纲再渲染5分钟48kHz高保真音频，支持分轨提取替换、保留旋律跨曲风重制及六语歌词无缝转换，全程嵌入 SynthID 水印。",
+              "sourceName": "AIToolsRecap",
+              "sourceURL": "https://aitoolsrecap.com/ai-news-today"
+            },
+            {
+              "title": "Google Gemini Agent 与 OpenAI Skydive 同日落地，桌面与移动端后台代办全面开战",
+              "body": "note.com 12月16日产业观察指出，Google 面向 Gemini 应用正式上线后台自主执行任务的 Gemini Agent，与 OpenAI 桌面控机工具 Skydive 形成正面交锋，AI 正式迈入“动手替人办事”时代。",
+              "sourceName": "note.com",
+              "sourceURL": "https://note.com/hirokimiyano/n/nf05daf58388c"
+            },
+            {
+              "title": "英伟达暂停对华四款AI推理芯片出货，字节阿里腾讯逾300万张订单前景生变",
+              "body": "TMCnet与路透12月15—16日披露，英伟达暂停 L20、RTX Pro 5000/6000D 并取消 RTX Pro 5500 12月出货后，中国头部云厂此前预订的逾300万张芯片交付时间表蒙上阴影，国产替代加速。",
+              "sourceName": "TMCnet / Reuters",
+              "sourceURL": "https://insight.tmcnet.com/insight/nvidia-reportedly-pauses-china-shipments-of-four-ai-chips-05e964"
+            },
+            {
+              "title": "【影像器材】富士发布官方警告抵制AI辅助魔改固件，佳能EOS C400新固件明日上线",
+              "body": "DPReview与PhotoRumors 12月15—16日报道，富士就第三方AI辅助破解修改相机固件发布正式警告称将丧失保修与维修资格；此外佳能将于明日（17日）正式推送 EOS C400 功能强化固件。",
+              "sourceName": "DPReview / Canon",
+              "sourceURL": "https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜精准医疗IVD・顶刊・光影手账与社会风向",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "前瞻性 LIQUIK 研究：ctDNA 联合 ctRNA 液体活检使肺癌基因重排检出率大增28.6%",
+              "body": "Lung Cancer Europe 专题梳理前瞻性 LIQUIK 临床数据：针对转移性非鳞状 NSCLC，在血浆 ctDNA 基础上增加 ctRNA 检测可使组织确认的融合与重排检出率提高28.6%，且周转快于组织 NGS。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            },
+            {
+              "title": "Lucence WCLC 研究证实双组学 LiquidHALLMARK：38.5% NSCLC 检出可靶向变异",
+              "body": "Lucence 公布的肺癌液体活检临床队列显示，通过同步分析 ctDNA 与 ctRNA，38.5% 的晚期 NSCLC 患者检出至少一项可指导靶向用药变异，其中7.1%为致病性融合或 MET ex14 跳跃突变。",
+              "sourceName": "Lucence",
+              "sourceURL": "https://www.lucence.com/news-updates/lucence-demonstrates-combined-ctdna-and-ctrna-liquid-biopsy-increases-actionable-rearrangement-detection-in-nsclc-at-wclc-2026"
+            },
+            {
+              "title": "HARMONi-3 III期捷报：依沃西单抗联合化疗一线治疗鳞状 NSCLC 显著延长 PFS",
+              "body": "LungSummit 12月临床速递显示，双特异性抗体依沃西单抗（Ivonescimab）联合化疗在 HARMONi-3 III期研究中击败帕博利珠单抗联合化疗，为肺鳞癌一线免疫联合方案伴随评估树立新标杆。",
+              "sourceName": "LungSummit",
+              "sourceURL": "https://lungsummit.org/articles/ctdna-on-immunotherapy-is-prognostic-across-nsclc-stages-but-ctdna-guided-treatment-remains-investigational/"
+            },
+            {
+              "title": "赛沃替尼联合奥希替尼获 FDA 优先审评，锁定 EGFR 突变 NSCLC 的 MET 驱动耐药",
+              "body": "LungSummit 追踪监管进展：FDA 已授予赛沃替尼（Savolitinib）联合奥希替尼优先审评资格，用于治疗 EGFR-TKI 耐药且伴随 MET 扩增/过表达的局部晚期或转移性 NSCLC 患者。",
+              "sourceName": "LungSummit",
+              "sourceURL": "https://lungsummit.org/articles/ctdna-on-immunotherapy-is-prognostic-across-nsclc-stages-but-ctdna-guided-treatment-remains-investigational/"
+            },
+            {
+              "title": "专家共识界定免疫治疗 ctDNA 边界：预后价值明确但降阶梯停药仍属探索阶段",
+              "body": "基于《Cancers》2026年最新综述，多期 NSCLC 患者接受免疫检查点抑制剂期间，ctDNA 动态清零与更长生存期高度相关，但利用 ctDNA 指导免疫治疗加减量仍需前瞻性随机对照试验证实。",
+              "sourceName": "LungSummit / Cancers",
+              "sourceURL": "https://lungsummit.org/articles/ctdna-on-immunotherapy-is-prognostic-across-nsclc-stages-but-ctdna-guided-treatment-remains-investigational/"
+            },
+            {
+              "title": "IMpower150 回顾性分析：血浆 ctDNA 升高较影像学进展提前预警68%的复发患者",
+              "body": "对 IMpower150 序列样本的回顾性分析显示，在出现影像学疾病进展的晚期 NSCLC 患者中，68%可提前观测到分子层面 ctDNA 负荷上升，凸显动态液体活检在耐药预警中的临床潜力。",
+              "sourceName": "LungSummit",
+              "sourceURL": "https://lungsummit.org/articles/ctdna-on-immunotherapy-is-prognostic-across-nsclc-stages-but-ctdna-guided-treatment-remains-investigational/"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "BMJ Oncology（2026）：NSCLC 循环肿瘤 DNA（ctDNA）机制、临床循证与 MRD 检测未来路线图",
+              "body": "发表于《BMJ Oncology》的综述系统评估了微创 ctDNA 在非小细胞肺癌全病程中的转化路径，重点解析低脱落肿瘤的假阴性局限、超敏测序降噪算法以及术后微小残留病灶（MRD）驱动辅助治疗的前景。",
+              "sourceName": "PubMed / BMJ Oncology",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/41836517/"
+            },
+            {
+              "title": "Lung Cancer Europe & JAMA 综述解读：ctDNA + ctRNA 互补组织活检破解融合漏检难题",
+              "body": "文章结合近期《JAMA》液体活检综述指出，DNA 测序受限于内含子过长常漏检部分肺癌融合基因，而血浆 ctRNA 可直接捕获融合转录本，二者联检是当前优化靶向入组率的关键技术突破口。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "富士等相机大厂联手警告 AI 破解固件风险，强调非官方修改将直接丧失官方保修",
+              "body": "富士X/GFX全球官网14—16日发布重要声明，警示使用近期流行的人工智能辅助破解软件修改机身固件可能导致主板损坏与安全隐患，一经发现将拒绝保修与官方维修服务。",
+              "sourceName": "DPReview / PhotoRumors",
+              "sourceURL": "https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/"
+            },
+            {
+              "title": "佳能 EOS C400 功能强化固件明日（12月17日）正式推送，完善专业电影机操控",
+              "body": "佳能日本官网确认，CINEMA EOS SYSTEM 旗下全画幅电影机 EOS C400 重大功能升级固件将于12月17日面向全球免费发布，进一步优化监看辅助与无线工作流。",
+              "sourceName": "Canon Japan",
+              "sourceURL": "https://canon.jp/biz/product/camera/pro-imaging/cinema-eos/info/cinema-20261104"
+            },
+            {
+              "title": "理光 GR 生态与年末新镜动向：12月多款新机新镜密集登陆日本市场",
+              "body": "据 note.com 年末器材汇总，包括搭载距离映射（Distance Map）与新胶片模拟 FORTE CHROME 的新机身将于12月23日发售（单机约31.9万日元），腾龙 25-200mm G2（A075）亦已推送 Ver.3 固件。",
+              "sourceName": "note.com / Tamron",
+              "sourceURL": "https://note.com/ayuki1222/n/n8f406029a7be?hl=en"
+            },
+            {
+              "title": "明日东京大阪冬雨外拍提示：夜间雨滴倒影配合丸之内暖金灯饰最出片",
+              "body": "明日（17日）午后东京与关西将转阴雨，湿润石板路与丸之内仲通香槟金灯饰交相辉映，建议携带35mm或50mm大光圈定焦、机身开启防抖并配遮光罩防雨丝挂水。",
+              "sourceName": "Timeanddate",
+              "sourceURL": "https://www.timeanddate.com/weather/japan/tokyo/ext"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本拟征 EV 车重附加税引发车主热议，“燃油税减收如何由电车分摊”成焦点",
+              "body": "日本政府16日拟对纯电车加征最高9,400日元/年附加税的消息引发日本舆论激辩，支持者认为公路维护需公平分担，反对者担忧在充电基建尚待完善之际打击电动车普及意愿。",
+              "sourceName": "Nippon.com",
+              "sourceURL": "https://www.nippon.com/en/articles/-/59016"
+            },
+            {
+              "title": "中国冰雪假期带动东北与京津冀滑雪热，岁末“冬日经济”接棒黄金周",
+              "body": "随着吉林等地推行中小学雪假与冰雪消费券，12月中旬中国北方雪场客流大增，南方市民“北上赏雪”与本土室内滑雪馆同步走红，成为2026岁末消费亮色。",
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.ecns.cn/scroll/"
+            },
+            {
+              "title": "Anthropic 九成代码由 AI 智能体撰写，“人机协作比例逆转”震撼中美科技圈",
+              "body": "12月16日 Anthropic 披露4.3万个智能体服务5,300名员工且撰写90%以上合并代码，叠加 Google Gemini Agent 与 OpenAI Skydive 上线，中日程序员社区掀起职业技能重构大讨论。",
+              "sourceName": "AIToolsRecap",
+              "sourceURL": "https://aitoolsrecap.com/ai-news-today"
+            },
+            {
+              "title": "相机厂商围堵“AI 破解固件”风潮，器材玩家热议开源自定义边界与保修红线",
+              "body": "伴随富士等品牌正式发函封堵 AI 辅助修改相机固件，摄影社群对老旧机身功能解锁与原厂硬件安全边界展开激烈交锋，如何在不触碰保修红线下优化工作流备受关注。",
+              "sourceName": "DPReview",
+              "sourceURL": "https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・文化速递・季语与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "🇪🇺 欧洲央行（ECB）公布最新利率决议，市场普遍预期加息25基点至2.75%",
+              "body": "北京时间12月17日21:15（13:15 UTC）欧央行将公布利率决议，受中东局势推升能源通胀影响，路透调查几乎一致预期存款利率将上调25基点至2.75%，拉加德2027年指引成焦点。",
+              "sourceName": "OSolto / Forex.com",
+              "sourceURL": "https://osolto.com/en/articles/bce-boe-boj-decisions-17-18-decembre-2026"
+            },
+            {
+              "title": "🇬🇧 英国央行（BoE）迎来“最悬念”议息夜，今日CPI意外降温令加息博弈白热化",
+              "body": "伦敦时间12月17日12:00英国央行公布利率决定；此前市场普遍押注加息25基点至4.25%，但今日11月CPI环比意外转负-0.3%，英镑汇价与行长贝利表态备受瞩目。",
+              "sourceName": "Forex.com / Newsquawk",
+              "sourceURL": "https://www.forex.com/en/news-and-analysis/fx-outlook-what-boe-ecb-and-boj-hikes-mean-for-the-us-dollar-forecast/"
+            },
+            {
+              "title": "🇯🇵 日本央行（BoJ）明日召开12月金融政策决定会议首日议程，日元逼近162关口",
+              "body": "日本央行将于12月17—18日举行议息会议（周五揭晓结果），随着今日美元兑日元触及162.08高位，市场高度关注央行会否如期加息至1.50%及对2027年连续加息的措辞。",
+              "sourceName": "OSolto / Forex.com",
+              "sourceURL": "https://www.forex.com/en/news-and-analysis/fx-outlook-what-boe-ecb-and-boj-hikes-mean-for-the-us-dollar-forecast/"
+            },
+            {
+              "title": "📷 佳能 EOS C400 功能强化固件正式开放下载，美中芯片合作后续落地受瞩目",
+              "body": "12月17日佳能正式推送 EOS C400 专业电影机固件更新；同日全球半导体与科技界将密切追踪迈阿密习特晚宴“扩大对华芯片出口”表态与英伟达对华暂停出货之间的政策协调动向。",
+              "sourceName": "Canon / FMPRC",
+              "sourceURL": "https://canon.jp/biz/product/camera/pro-imaging/cinema-eos/info/cinema-20261104"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "JAL 12月16日国际线正点运行，明日东京大阪名古屋迎冬雨请留意空港交通微调",
+              "body": "日本航空（JAL）12月16日运行通报显示中日往返羽田、成田、关西及中部机场航线整体正常；明日（17日）东京（55%）、大阪与名古屋（60%）均有降雨，上海早间微霾，建议预留通勤与值机时间。",
+              "sourceName": "JAL / Timeanddate",
+              "sourceURL": "https://www.jal.co.jp/jp/en/other/weather_info_int/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【日本国立名馆】东京国立博物馆《古坟时代的信州与马》倒计时 ＆ 京都国立博物馆12/22新春换展",
+              "body": "东京国立博物馆平成馆主题展《古坟时代与马：从朝鲜半岛渡来人视角看长野》将于12月20日闭幕进入最后四天；京都国立博物馆目前全馆布展休整至20日，12月22日起全面开启羊年新春与茶道具名品特展。",
+              "sourceName": "东京国立博物馆 / 京博",
+              "sourceURL": "https://www.kyohaku.go.jp/eng/calendar/"
+            },
+            {
+              "title": "【北海道特色馆】白老国立阿伊努民族博物馆（Upopoy）《桦太阿伊努近现代》＆ 8.3万盏冬季点灯",
+              "body": "北海道白老町国立阿伊努民族博物馆（Upopoy）12月12日起推出冬季企划展《从多兰泊到稚咲内——桦太阿伊努的近现代》，同步每晚15:30—17:00点亮约83,000盏冰湖动物造型灯饰至明年3月。",
+              "sourceName": "Upopoy 官方 / 北海道川旅",
+              "sourceURL": "https://ainu-upopoy.go.jp/2026/12/"
+            },
+            {
+              "title": "【上海舞台重磅】东方艺术中心12/19中西经典交响《梁祝》开票 ＆ 12/25坂本龙一久石让作品夜",
+              "body": "上海东方艺术中心音乐厅本周末（12月19日19:30）上演《2026中西经典交响音乐会：梁祝》（票价80—480元热售中），下周五（25日）接棒上演《坂本龙一与久石让电影配乐交响音乐会》。",
+              "sourceName": "Shanghai Concerts / SmartShanghai",
+              "sourceURL": "https://shanghaiconcerts.com/en/concerts/chinese-western-classics-symphonic-concert-butterfly-lovers-2026-12"
+            },
+            {
+              "title": "【上海岁末市集】外滩北外滩冬日市集与迪士尼冰雪季热力绽放，迎圣诞跨年文化季",
+              "body": "北外滩宝莱纳圣诞冬日市集每逢周五至周日开放至12月27日（含12/24—25）；上海迪士尼冬季冰雪季亦正盛大举行至明年2月20日，为岁末沪上城市漫步增添浓郁节日氛围。",
+              "sourceName": "Shanghai Tourism",
+              "sourceURL": "https://www.shanghaitourism.org/shanghai-festivals-events-calendar/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "冬灯（ふゆともし / Fuyu tomoshi）・冬夜灯火",
+              "body": "日本岁时记冬季生活季语，指严冬早暮时分早早点亮的温暖灯光。无论是丸之内树梢的香槟金灯海，还是归途便利店与书斋窗棂的一盏暖光，皆最能熨帖岁末寒夜人心。",
+              "sourceName": "",
+              "sourceURL": ""
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "迈阿密的晚宴桌边，刚抛出“愿出口更多芯片”的橄榄枝，大洋彼岸的算力禁令与暂停出货却仍在同步上演；技术博弈从来不止一张牌面。明天东京与关西将飘起冬雨，夜晚不妨绕道丸之内看看“冬灯”，在流光里让紧绷的神经喘一口气。"
+      }
+    }
+  ]
+}
