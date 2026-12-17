@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-17",
+  "editionTitle": "2026年12月17日（木）",
+  "summaryRows": [
+    {
+      "label": "周末与收官",
+      "value": "距下个周末（12/19 周六）还剩 2 天 ｜ 🇨🇳 中国：明日周五正常收官，无调休补班，撑完迎双休！ ｜ 🇯🇵 日本：明日金曜同样正常收官，无祝日，稳步迎周末！"
+    },
+    {
+      "label": "假期倒计时",
+      "value": "🇨🇳 中国下个法定假期：元旦（2027年1月1日—3日，连休3天无调休），距今 15 天 ｜ 🇯🇵 日本下个国民祝日：元日（2027年1月1日），距今 15 天"
+    },
+    {
+      "label": "参考汇率",
+      "value": "CNY/JPY 24.15 ｜ USD/JPY 162.10 ｜ USD/CNY 中间价 6.7087（截至 12/17 东京傍晚参考）"
+    },
+    {
+      "label": "亚洲收盘",
+      "value": "日经 225 59,765.96（▲ 2.99%）｜ 上证 3,616.04（▼ 0.17%）｜ 深成指 10,813.23（▲ 0.07%）｜ 韩国 KOSPI 5,153.09（▲ 2.25%）"
+    },
+    {
+      "label": "美股隔夜",
+      "value": "标普 500 6,974.08（▲ 1.17%）｜ 纳斯达克 23,448.50（▲ 1.48%）｜ 道琼斯 47,916.42（▲ 0.43%）｜ 芯片股反弹领涨"
+    }
+  ],
+  "weatherSectionTitle": "六城明日天气・空气质量（US EPA AQI）与生活指数（12月18日 周五）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌧️ 6–9°C",
+      "meta": "降水 80% ｜ 阴转小雨 ｜ US AQI ~55 中等（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：厚呢大衣+防水鞋+保暖内搭；必带雨伞，湿冷明显防受凉；申昆轨交与机场高架留意雨天路滑。",
+      "url": "https://www.wunderground.com/hourly/cn/shanghai/date/2026-12-18"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☁️ -7–0°C",
+      "meta": "降水 10% ｜ 多云转阴 ｜ US AQI ~40 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风羽绒服+围巾手套；北风强劲干燥，注意保湿润唇；京津城际与地铁早高峰暂无天气停运预警。",
+      "url": "https://aqicn.org/city/tianjin/cn/"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "⛅ 8–13°C",
+      "meta": "降水 20% ｜ 晴时多云 ｜ US AQI ~52 中等（PM2.5）｜ 杉花粉极低",
+      "advice": "穿衣：羊毛大衣+针织衫，午间气温回升体感舒适；空气偏干注意补水；JR 东日本首都圈各线暂无强风停运预告。",
+      "url": "https://www.jma.go.jp/bosai/forecast/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "☀️ 8–15°C",
+      "meta": "降水 0% ｜ 晴朗 ｜ US AQI 46 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：轻羽绒或风衣叠穿，日照充足宜外出赏冬灯；早晚温差7°C留意保暖；御堂筋线及关西干线运行正常。",
+      "url": "https://www.accuweather.com/en/jp/osaka-shi/225007/air-quality-index/225007"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "⛅ 2–10°C",
+      "meta": "降水 20% ｜ 晴时多云 ｜ US AQI ~38 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：厚外套+围巾，清晨仅2°C注意防寒；湿度较低做好保湿；东海道新干线明日预计正常运转。",
+      "url": "https://www.jma.go.jp/bosai/forecast/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "☀️ 9–15°C",
+      "meta": "降水 10% ｜ 晴朗 ｜ US AQI 28 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风夹克+毛衣，西北风轻拂较清爽；紫外线弱适合夜间灯饰漫步；九州新干线与地下铁运行顺畅。",
+      "url": "https://www.iqair.com/air-quality/japan/fukuoka"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】中日冬季灯景盛季迎高潮：大阪光之文艺复兴、东京丸之内与上海北外滩冬日市集同频点亮",
+    "body": "随着 12 月中旬寒潮与晴冷交替，中日多座核心城市冬季灯饰与岁末市集全面进入观赏高峰。大阪「光之文艺复兴 2026」于 12 月 11 日至 25 日每晚 17:00—22:00 在中之岛历史建筑群上演光影投影，串联起全长约 4 公里的御堂筋彩灯（展至 12/31，免费入场）。东京方面，丸之内中通彩灯持续至 2027 年 2 月 14 日，东京中城花园「光之步道」也将亮灯至 2 月 23 日；名古屋近郊名花之里冬季灯海及札幌大通公园灯饰（至 12/25）同步迎客。中国方面，上海外滩源圆明园路德国圣诞市集与北外滩冬日市集逢周五至周日开放至 12 月 27 日，上海迪士尼「冬季冰雪季」持续至明年 2 月 20 日，为周末夜游增添暖意。另据 JR 东日本提示，12 月 18 日北日本日本海侧及东北常磐线、东北本线等部分区间预计出现强风，跨区旅行者需提前核查列车运行动态。",
+    "imageURL": "https://hikari-kyoen.com/wp-content/themes/kyoen2026/images/kv-renaissance.jpg",
+    "imageCaption": "大阪光之文艺复兴 2026 官方主视觉（OSAKA Festival of Lights）",
+    "sources": [
+      {
+        "name": "OSAKA 光之文艺复兴",
+        "url": "https://hikari-kyoen.com/en/core/renaissance/"
+      },
+      {
+        "name": "Japan Guide",
+        "url": "https://www.japan-guide.com/e/e2304.html"
+      },
+      {
+        "name": "Shanghai Tourism",
+        "url": "https://www.shanghaitourism.org/shanghai-festivals-events-calendar/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜要闻・天气・特辑・中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国家移民管理局推出6项新政支持海南自贸港，明起新增20国免签入境",
+              "body": "国家移民管理局 12 月 17 日宣布推出 6 项支持海南自由贸易港建设的新政策措施，自 12 月 18 日起新增对摩尔多瓦、老挝等 20 个国家公民实施海南入境免签，持普通护照人员免签入境停留便利进一步扩大，助力封关运作后的国际人员往来。",
+              "sourceName": "文汇网",
+              "sourceURL": "https://www.wenweipo.com/a/202612/17/AP6b238b32e4b028ec01987215.html"
+            },
+            {
+              "title": "央行发言人回应2027货币政策：保持流动性充裕并适时储备增量工具",
+              "body": "在国新办新年招待会上，中国人民银行新闻发言人李克歆表示，2027 年将按照中央经济工作会议部署执行好存量政策并适时研究储备增量政策，重点引导金融资源支持科技创新、“六张网”建设、民营小微企业及服务消费领域。",
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.sohu.com/a/1116075185_260616?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "商务部回应欧盟中国商会报告：敦促欧方提供公平透明营商环境",
+              "body": "在 12 月 17 日商务部例行发布会上，发言人指出欧盟中国商会最新报告反映多数在欧中资企业面临投资审查加严、市场准入壁垒增多及贸易保护工具滥用等问题，中方希望欧方重视企业诉求，维护中欧经贸合作稳定性。",
+              "sourceName": "证券时报网",
+              "sourceURL": "https://www.stcn.com/article/detail/4385353.html"
+            },
+            {
+              "title": "发改委谈“AI抢饭碗”治理：研究制定人工智能法并兼顾效率与就业",
+              "body": "国家发展改革委新闻发言人蒋毅 12 月 17 日表示，针对公众关注的人工智能替代就业议题，中央经济工作会议已释放研究制定人工智能法的信号，未来政策将把 AI 视作效率工具并同步完善配套治理及“一老一小”、家政等民生服务。",
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.sohu.com/a/1116075185_260616?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "外交部回应中美元首迈阿密晚宴涉伊朗议题提问",
+              "body": "12 月 17 日外交部例行记者会上，发言人郭嘉昆就彭博社关于中美元首在 G20 迈阿密峰会期间双边晚宴是否提及伊朗问题的提问表示，相关互动情况已通过官方渠道发布，建议查阅公开通报。中方重申愿推动中美建设性战略稳定关系。",
+              "sourceName": "紫荆网",
+              "sourceURL": "https://bau.com.hk/web/article/1583143988567044096/web/content_1583143988567044096.html"
+            },
+            {
+              "title": "科创半导体ETF举牌六家科创板公司，规模超700亿元引发市场关注",
+              "body": "12 月 17 日国内资本市场消息显示，规模逾 700 亿元的科创半导体相关 ETF 近期触发对六家科创板半导体产业链公司的举牌，但明确不谋求控制权、不触发要约收购，折射长线资金在年末持续加仓硬科技赛道。",
+              "sourceName": "新浪财经",
+              "sourceURL": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekxiu6532624.shtml"
+            },
+            {
+              "title": "A股三大指数涨跌互现：沪指微跌0.17%，消费电子与量子科技领涨",
+              "body": "12 月 17 日收盘，上证指数报 3,616.04 点（▼ 0.17%），深证成指报 10,813.23 点（▲ 0.07%），创业板指报 2,366.47 点（▲ 0.31%）。盘面上消费电子、移动支付及量子科技板块全天强势，煤炭及光伏板块回调明显。",
+              "sourceName": "新浪财经",
+              "sourceURL": "https://finance.sina.cn/stock/dpps/2026-12-17/detail-inkemqfz3727847.d.html"
+            },
+            {
+              "title": "生态环境部：年内正式施行生态环境法典，重污染治理聚焦能源结构调整",
+              "body": "生态环境部发言人裴晓菲表示，今年正式施行的生态环境法典已整合大气、水、土壤及固废领域制度并设立绿色发展专篇。未来空气质量改善将更多依靠风光等可再生能源替代煤炭，同时回应公众对噪声与农村水体的新关切。",
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.sohu.com/a/1116075185_260616?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本新闻・全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225指数大幅反弹1,732点，逼近60,000点大关",
+              "body": "12 月 17 日东京股市受隔夜美股芯片股大涨及中美半导体合作预期提振，日经 225 指数收盘劲升 1,732.85 点（▲ 2.99%），报 59,765.96 点，创近一周新高。软银集团与东京电子等 AI 及半导体权值股领涨。",
+              "sourceName": "FNNプライムオンライン",
+              "sourceURL": "https://www.fnn.jp/articles/-/1173436"
+            },
+            {
+              "title": "日本与南美南方共同市场（Mercosur）敲定明年1月启动EPA谈判",
+              "body": "共同社 12 月 17 日报道，日本政府与由巴西、阿根廷等国组成的南美关税同盟“南方共同市场”决定于 2027 年 1 月正式启动经济伙伴协定（EPA）谈判，日方力求借此深化在关键矿产、农食供应链与汽车出口领域的合作。",
+              "sourceName": "共同通信",
+              "sourceURL": "https://www.oanda.jp/lab-education/market_news/kn_2026121701001315/"
+            },
+            {
+              "title": "日本央行政策会议进入第二天，市场押注明日加息至1.50%",
+              "body": "日本银行金融政策决定会议于 12 月 17—18 日举行，目前短期政策利率维持在 1.25%。在日元兑美元逼近 162 关口及通胀黏性背景下，彭博及路透调查显示市场普遍预计明日将加息 25 个基点至 1.50%，创 1995 年以来新高。",
+              "sourceName": "OSolto",
+              "sourceURL": "https://osolto.com/en/articles/bce-boe-boj-decisions-17-18-decembre-2026"
+            },
+            {
+              "title": "经团联发表评论评估国际最低税“并轨方案”对日企影响",
+              "body": "日本经团联 12 月 17 日发布《周刊经团联时报》评论，深入分析全球最低税率（GMT）与“并轨安全港（SbS SH）”合意后各国 QDMTT 征收态势的变化，提示日本政府需在税负平衡与跨国企业合规成本间审慎权衡。",
+              "sourceName": "経団連タイムス",
+              "sourceURL": "https://www.keidanren.or.jp/journal/times/2026/1217_12.html"
+            },
+            {
+              "title": "日本地方税収首破50万亿日元，但高利率推升地方债偿付压力",
+              "body": "地方财政审议会近期公布的 2027 年度意见指出，2025 年度日本地方税总收入预计首次突破 50 万亿日元。然而人件费、社保支出及利率上行带来的公债费攀升，促使审议会呼吁扩大超长期地方资金借贷规模并推动水道广域化。",
+              "sourceName": "economic.jp",
+              "sourceURL": "http://economic.jp/?p=123783"
+            },
+            {
+              "title": "日本电产（Nidec）上调全年盈利预期，股价逆势上涨7.8%",
+              "body": "尽管尚未取得审计机构对财报的正式批准，日本电产（Nidec）因上半年业绩表现强劲并上调盈利指引，12 月 17 日在东京股市逆势收涨 7.8%，成为当日制造业板块备受瞩目的焦点个股之一。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/japan/stock-market"
+            },
+            {
+              "title": "JR东日本预警明日北日本强风：常磐线与东北本线部分区间或延误停运",
+              "body": "JR 东日本 12 月 17 日发布次日运行预警称，受快速发展低气压及转入冬季型气压配置影响，12 月 18 日常磐线（岩沼—仙台—原之町）、东北本线（仙台—盛冈）、盘越西线及大凑线等区间可能出现延误或停运，且不设替代巴士。",
+              "sourceName": "JR East",
+              "sourceURL": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx/1000"
+            },
+            {
+              "title": "高市首相结束G20行程，返程前就中日高层互动及外访议题受访",
+              "body": "日本首相高市早苗结束在美国迈阿密举行的 G20 峰会行程后召开记者会。针对峰会期间与中国领导人简短寒暄及韩国总统李在明双边会谈的成果，日媒关注日方在地区稳定与经贸摩擦上的后续政策走向。",
+              "sourceName": "日本テレビ / Japan Times",
+              "sourceURL": "https://www.youtube.com/watch?v=10uBx4u7CTg"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "欧盟峰会谴责俄罗斯并要求“无条件停火”，欧洲理事会反驳美方涉乌言论",
+              "body": "12 月 17 日召开的欧盟峰会通过决议谴责俄方持续军事行动并呼吁无条件停火。欧洲理事会主席科斯塔当面反驳美国总统特朗普关于“泽连斯基不愿达成和平协议”的说法，强调“没有人比乌克兰人民更渴望和平”。",
+              "sourceName": "ANN News",
+              "sourceURL": "https://www.youtube.com/watch?v=10uBx4u7CTg"
+            },
+            {
+              "title": "G20迈阿密峰会闭幕，中美确立“建设性战略稳定关系”新定位",
+              "body": "中国外长王毅在总结迈阿密 G20 峰会成果时表示，中美元首今年在多地密集会晤，确立了基于尊重、公平、对等的“建设性战略稳定关系”新定位，并在峰会期间举行了唯一一场双边晚宴，释放稳定全球预期的信号。",
+              "sourceName": "人民网",
+              "sourceURL": "http://politics.people.com.cn/n1/2026/1217/c1001-40852769.html"
+            },
+            {
+              "title": "美最高法院将复审特朗普涉 E. Jean Carroll 8,300万美元诽谤案裁决",
+              "body": "据外媒 12 月 17 日报道，美国最高法院已决定复审针对特朗普向作家 E. Jean Carroll 支付 8,300 万美元诽谤赔偿金的下级法院裁决，此案在总统豁免与民事责任边界上再次引发美国法律界高度关注。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+            },
+            {
+              "title": "美官员预警至少12亿美元受控芯片疑经台湾周边网络流向中国大陆",
+              "body": "据外媒 12 月 17 日披露，美国国务院官员此前发出警告称至少价值 12 亿美元的芯片及硬件疑似经由台湾及周边据点网络流入中国。台行政院发言人李慧芝回应称，双方正就出口管制保持密切沟通并协助检调打击不法转运。",
+              "sourceName": "联合新闻网",
+              "sourceURL": "https://money.udn.com/money/story/7307/9946234?from=edn_newest_index"
+            },
+            {
+              "title": "澳洲遭遇连锁网络攻击影响零售系统，官方呼吁民众理性采购",
+              "body": "澳大利亚 12 月 17 日通报零售业线上购物及供应链系统遭网络攻击干扰，政府官员紧急呼吁消费者“按需购买”、避免恐慌性囤货。与此同时，安全机构正全力排查事件源头并评估对圣诞前夕消费季的连锁影响。",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+            },
+            {
+              "title": "中东油轮再遭袭击推升国际油价逾3%，航运与能源安全警报拉响",
+              "body": "受中东海域油轮最新遇袭事件影响，市场对全球原油供给中断的担忧迅速升温，国际油价单日跳涨逾 3%。西方多国军政部门正密集磋商护航机制与能源储备应对措施，以防止能源通胀再度反弹。",
+              "sourceName": "CaixaBank Research",
+              "sourceURL": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/17-december-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技影像",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "欧洲央行与英国央行今日压轴公布利率决议，加息预期主导汇市",
+              "body": "三大央行超级周迎来关键一日：欧洲央行今日（北京时间晚间）预计将存款机制利率上调 25 个基点至 2.75%；英国央行则在内部票型严重分歧下权衡是否连续第二个月加息至 4.25%。市场焦点已转向 2027 年政策指引。",
+              "sourceName": "OSolto / FXStreet",
+              "sourceURL": "https://www.fxstreet.com/news/european-central-bank-set-to-hike-interest-rates-to-275-202612170800"
+            },
+            {
+              "title": "美元指数盘踞21个月高位106.47，录得连续七周上涨",
+              "body": "受美国利率优势与 AI 资产回流支撑，美元指数近日触及 21 个月高位后小幅整理于 106.47 附近，全年累计涨约 5%。目前美元仍占全球外汇储备约 57%（约 7.5 万亿美元）及国际支付份额约 51%。",
+              "sourceName": "Reuters / CW",
+              "sourceURL": "https://ca.investing.com/news/economy-news/morning-bid-four-central-banks-three-growth-scares-but-few-nervous-doves-5018092"
+            },
+            {
+              "title": "韩国KOSPI大涨2.25%收复5,153点，台湾加权指数飙升3.6%",
+              "body": "受隔夜美股半导体强劲反弹带动，12 月 17 日亚太科技板块全面走强。韩国 KOSPI 收涨 113.4 点（▲ 2.25%）至 5,153.09 点，台股大涨 3.6%；MSCI 亚太（除日本）指数上扬 1.2%，唯有港股恒指小幅收跌 0.44%。",
+              "sourceName": "TokenPost / Reuters",
+              "sourceURL": "https://www.tokenpost.com/news/investing/77127"
+            },
+            {
+              "title": "美国11月工业产出意外下滑0.1%，12月综合PMI初值回落至51.3",
+              "body": "美联储与标普全球最新数据显示，美国 11 月工业产出环比下降 0.1%，不及增长 0.1% 的预期；12 月综合 PMI 初值降至 51.3，制造业与服务业双双放缓。与此同时美联储理事鲍曼提醒通胀仍具黏性，政策两难加深。",
+              "sourceName": "TradingView",
+              "sourceURL": "https://www.tradingview.com/news/binance_news:0d0ed813a094b:0-us-market-close-investors-buy-the-dip-as-dow-s-p-500-and-nasdaq-rebound-on-december-16/"
+            },
+            {
+              "title": "黄金收盘跌1.67%至3,673.5美元，10年期美债收益率回落至4.84%",
+              "body": "隔夜市场风险偏好修复之际，避险资产小幅回调。现货黄金跌 1.67% 至每盎司 3,673.50 美元，10 年期美国国债收益率微降 2 个基点至 4.84%。华尔街今晚盘后将迎来美光、埃森哲及耐克等多家巨头财报考验。",
+              "sourceName": "Nasdaq",
+              "sourceURL": "https://www.nasdaq.com/articles/stock-market-today-dec-16-stocks-rebound-chipmakers-rally-us-china-trade-hopes"
+            },
+            {
+              "title": "澳大利亚11月全职就业人数下滑，失业率小幅回落受退出劳动力影响",
+              "body": "澳大利亚 12 月 17 日公布的 11 月就业数据不及预期，全职就业人数出现减少；尽管失业率自五年高点微幅回落，但主要系部分求职者暂时退出劳动力市场所致，令澳股涨势（▲ 0.3%）明显落后于亚太同行。",
+              "sourceName": "Reuters",
+              "sourceURL": "https://ca.investing.com/news/economy-news/morning-bid-four-central-banks-three-growth-scares-but-few-nervous-doves-5018092"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "苹果与美光达成85亿美元美国本土存储芯片合作，美光股价飙升7.87%",
+              "body": "美光科技与苹果宣布达成总值 85 亿美元的合作协议，将在美光弗吉尼亚州晶圆厂首次实现美国本土先进 LPDDR5X 内存芯片量产，专门供应苹果自研 5G 基带调制解调器，推动美光股价大涨 7.87%。",
+              "sourceName": "Micron / The Daily Upside",
+              "sourceURL": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+            },
+            {
+              "title": "Anthropic被曝洽谈170亿美元债务融资以采购英伟达AI芯片",
+              "body": "据彭博报道，AI 巨头 Anthropic 正与阿波罗、黑石及高盛等机构初步磋商约 170 亿美元债务融资用于购买英伟达芯片。英伟达据称提供最高 25% 的残值担保，但担保比例低于博通同类方案，成为交易谈判关键变量。",
+              "sourceName": "天下杂志 / Bloomberg",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5202"
+            },
+            {
+              "title": "传SpaceX联合博通秘密研发自研AI芯片，三星拟斥资1,330亿美元扩产美国芯片",
+              "body": "彭博 12 月 17 日披露，SpaceX 正与博通合作推进自研 AI 芯片项目以强化星链与算力布局；同日有消息称三星电子计划最高投入 1,330 亿美元加码美国半导体制造产能，凸显全球算力供应链重构加速。",
+              "sourceName": "The Edge Singapore",
+              "sourceURL": "https://www.theedgesingapore.com/news/semiconductor/spacex-said-be-developing-house-ai-chip-broadcom"
+            },
+            {
+              "title": "亚洲并购市场降温：年内流产交易累计达1,000亿美元",
+              "body": "12 月 17 日行业统计显示，受高利率环境、地缘监管趋严及估值分歧影响，2026 年以来亚洲地区宣告失败或撤回的并购交易总额已累积突破 1,000 亿美元，科技与半导体跨境并购审核周期明显拉长。",
+              "sourceName": "The Edge Singapore",
+              "sourceURL": "https://www.theedgesingapore.com/news/semiconductor/spacex-said-be-developing-house-ai-chip-broadcom"
+            },
+            {
+              "title": "数字安全跃居2027年全球头号商业风险，科技股回调风险紧随其后",
+              "body": "12 月 17 日最新发布的年度机构风险调查报告显示，随着 AI 生成式攻击手段与关键零售基础设施遭袭事件频发，数字与网络安全已超越宏观衰退跃居 2027 年头号风险，科技股剧烈波动位居第二。",
+              "sourceName": "新浪财经",
+              "sourceURL": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekxiu6532624.shtml"
+            },
+            {
+              "title": "影像安全动态：富士继理光后警告用户远离非官方破解固件",
+              "body": "富士胶片本周在全球 X 系列与 GFX 系列支持页面发布公告，明确提示安装未经授权的修改或破解固件不仅可能导致机身异常变砖，还将直接导致官方保修失效并被拒修。今日暂未见索尼、佳能、尼康等主流品牌发布重磅新机身。",
+              "sourceName": "DPReview",
+              "sourceURL": "https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD医学・顶刊・光影・社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "里程碑！FDA正式批准GRAIL旗下Galleri成为首个多癌种早筛血液检测（MCED）",
+              "body": "美国 FDA 于 12 月 15 日正式批准 Galleri 靶向甲基化 NGS 液体活检产品用于 50 岁及以上无症状成年人辅助筛查，可单次采血检测约 100 种癌症信号。GRAIL 同步将自费定价从 949 美元下调至 799 美元，并重申 2026 年筛查营收增速至少达 15%。",
+              "sourceName": "GRAIL / PRNewswire",
+              "sourceURL": "https://investors.grail.com/news-releases/news-release-details/fda-approves-grails-gallerir-first-and-only-approved-multi"
+            },
+            {
+              "title": "欧洲肺癌联盟深度解读Galleri获批：不可替代低剂量CT肺癌筛查",
+              "body": "Lung Cancer Europe（LuCE）12 月 16 日指出，Galleri 在 PATHFINDER 2 试验中特异性高达 99.5%—99.6%，阳性预测值 77%，对肺癌检出率为 37/58；但在全部受检者中仍有较多癌症未触发信号，因此仅可作为指南推荐单癌筛查的补充。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/galleri-multi-cancer-blood-test-what-the-fda-approval-means"
+            },
+            {
+              "title": "GRAIL加速推进欧盟IVDR审批，预计2027年迎来欧洲读出结果",
+              "body": "在获得英国 UKCA 标志并于 2026 年 7 月开启英格兰私立渠道商用后，GRAIL 已向欧盟提交 IVDR 法规下的正式审查申请，力争于 2027 年获得欧洲监管结论，多癌种甲基化液体活检全球准入赛全面提速。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/galleri-multi-cancer-blood-test-what-the-fda-approval-means"
+            },
+            {
+              "title": "NMPA明确AI医疗器械审查导向，发布优先审评实施细则",
+              "body": "中国药监局（NMPA）12 月监管月报显示，新近出台的优先审评细则将人工智能医疗器械视作以数据集和算法为核心生产要素的软件产品，要求企业比照传统器械标准加强全生命周期质量风险管控。",
+              "sourceName": "China Med Device",
+              "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
+            },
+            {
+              "title": "日本PMDA细化肿瘤NGS伴随诊断一致性证据标准",
+              "body": "日本 PMDA 近期两份通知明确了 DNA 测序仪类伴随诊断（CDx）与关联临床试验检测方法之间的一致性桥接数据要求，为多癌种肿瘤基因组分析及 MRD 产品赴日申报扫清早期技术盲区。",
+              "sourceName": "Pure Global",
+              "sourceURL": "https://www.pureglobal.com/news/japan-pmda-companion-diagnostics-early-consideration-ngs-llt-2026"
+            },
+            {
+              "title": "ctDNA MRD伴随诊断商业化加速，Signatera日本PMDA申请持续推进",
+              "body": "继 FDA 批准阿替利珠单抗联合 Signatera CDx 用于 ctDNA MRD 阳性肌层浸润性膀胱癌（MIBC）辅助治疗并获 NCCN 1 类推荐后，Natera 针对日本市场的 PMDA 伴随诊断申报稳步推进，引领东亚 MRD 规范化落地。",
+              "sourceName": "OncLive",
+              "sourceURL": "https://www.onclive.com/view/signatera-is-submitted-to-japan-s-pmda-for-companion-diagnostic-approval-in-mibc"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "前瞻性LIQUIK研究：转移性非鳞NSCLC中ctDNA联合ctRNA显著提升基因融合检出率28.6%",
+              "body": "据欧洲肺癌联盟综述引述，针对初诊转移性非鳞状非小细胞肺癌的前瞻性 LIQUIK 研究表明，在血浆 ctDNA 检测基础上叠加循环肿瘤 RNA（ctRNA）分析，可将经组织证实的驱动基因重排/融合检出率提升 28.6%，且周转周期快于组织 NGS，凸显 DNA+RNA 双组学液体活检在 ALK/ROS1/RET 等融合筛查中的互补价值。",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            },
+            {
+              "title": "Nature子刊纵深模型：三时间点纵向液体活检预测晚期NSCLC免疫治疗获益",
+              "body": "发表于《npj Precision Oncology》的前瞻性队列研究（113 例晚期 NSCLC 接受免疫检查点抑制剂治疗）显示，通过整合治疗基线、首个周期后及影像学评估期三个时间点的纵向液体活检 NGS 数据与临床特征，可大幅提升免疫治疗响应的风险分层精度，为动态调整联合方案提供依据。",
+              "sourceName": "Springer Nature",
+              "sourceURL": "https://communities.springernature.com/posts/integrating-clinico-pathological-features-and-longitudinal-liquid-biopsy-results-to-predict-clinical-benefit-from-immune-checkpoint-inhibitors-in-advanced-non-small-cell-lung-cancer-patients"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京都写真美术馆正在展出：冈田敦《Phantom Horses Yururi Island 1950–2026》",
+              "body": "惠比寿东京都写真美术馆（TOP Museum）展期自 12 月 1 日至 2027 年 1 月 17 日，呈现摄影师冈田敦长期纪实北海道根室近海无人岛“尤鲁里岛”野马群跨越七十余载的光影变迁，画册与银盐印相极具荒凉诗意。",
+              "sourceName": "Tokyo Art Beat",
+              "sourceURL": "https://www.tokyoartbeat.com/en/articles/-/best-exhibitions-starting-in-december-2026-news-202612"
+            },
+            {
+              "title": "FCCJ 12月特展：高圆宫妃久子《日本野鸟—风与翼的旅人》",
+              "body": "位于丸之内的日本外国特派员协会（FCCJ）正举办《Wings of Nature》生态摄影展（至 12 月 30 日），收录久子妃过去二十年深入日本阿尔卑斯及多处湿地捕捉的候鸟生态瞬间，呈现自然保护视角。",
+              "sourceName": "FCCJ",
+              "sourceURL": "https://www.fccj.or.jp/exhibition/december-2026-exhibition"
+            },
+            {
+              "title": "富士胶片重申第三方改装固件风险：拒绝保修与维修服务",
+              "body": "针对近期摄影社区兴起的破解固件讨论，富士明确警示未经授权的固件修改可能造成感光元件或散热控制异常，建议拍摄者仅通过官方渠道更新机身及镜头固件以保障可靠性。",
+              "sourceName": "DPReview",
+              "sourceURL": "https://www.dpreview.com/news/fujifilm-warns-that-modified-firmware-can-void-your-warranty-and-get-repairs-ref/"
+            },
+            {
+              "title": "冬季夜拍灯饰实用建议：控温防结露与长曝防眩光",
+              "body": "本周大阪中之岛、东京丸之内及上海外滩夜间光影密集。建议随身备好备用电池贴身保温（0°C附近续航明显下降），进出室内外注意镜头缓冲防结露，拍点光源灯树可收缩至 f/8—f/11 获取干净星芒。",
+              "sourceName": "Japan Guide",
+              "sourceURL": "https://www.japan-guide.com/e/e2304.html"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "来华入境游持续升温，“中国生活在未来世界”成海外青年热议标签",
+              "body": "国家移民管理局 12 月 17 日透露，继 2025 年增速超越前一年后，2026 年前三季度外国人来华数量继续攀升。240 小时过境免签及多国免签延期正带动更多年轻游客深入体验移动支付与城市轨交便利。",
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.sohu.com/a/1116075185_260616?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "日本2026年度汉字揭晓：“岚”折射全年情绪起伏与社会期盼",
+              "body": "随着年末临近，2026 年日本年度代表汉字正式出炉为「嵐」，精准呼应这一年在物价波动、汇率震荡与政局变动中市民经历的波澜起伏，同时也寄托着雨过天晴的新年愿望。",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/china-visa-exemption-extend/"
+            },
+            {
+              "title": "中国“一老一小”与家政服务业被纳入明年扩内需重点议程",
+              "body": "发改委最新解读指出，中央经济工作会议专门点名家政服务业高质量发展，意在打通城市双职工家庭育儿与居家养老痛点，同步创造弹性就业机会并释放居民服务型消费潜力。",
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.sohu.com/a/1116075185_260616?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "日本冬季新退税制度已全面生效，年末商圈免税排队方式更新",
+              "body": "伴随年末购物季开启，日本面向访日旅客的新版先税后退（Refund System）购物流程已正式投入运行。游客在离境机场海关确认后退还消费税，大幅减少免税店现场封装核验耗时。",
+              "sourceName": "Travelism Japan",
+              "sourceURL": "https://travelism.jp/tabi-navi/japan-travel-update/japan-travel-update-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・周末推荐・小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本央行公布年内收官利率决议及政策声明（北京时间约11:00）",
+              "body": "日本银行 12 月 18 日结束两天议息会议并公布政策决议，市场高度关注其是否如期加息 25 个基点至 1.50%，以及行长植田和男在午后记者会上对日元贬值与 2027 年薪资通胀循环的表态。",
+              "sourceName": "Bank of Japan",
+              "sourceURL": "https://www.boj.or.jp/en/about/calendar/index.htm"
+            },
+            {
+              "title": "海南自贸港新增20国公民免签入境新政明日正式生效",
+              "body": "自 12 月 18 日起，老挝、摩尔多瓦等 20 个新增国家公民持普通护照可免签入境海南，进一步扩容自贸港国际旅游与商务往来“朋友圈”。",
+              "sourceName": "文汇网",
+              "sourceURL": "https://www.wenweipo.com/a/202612/17/AP6b238b32e4b028ec01987215.html"
+            },
+            {
+              "title": "上海浦东美术馆全新声音艺术个展《Sound Theatre》明日开幕",
+              "body": "继 12 月 16 日重新开馆并迎来达米安·赫斯特中国首展后，瑞士声音艺术家 Dimitri 个展《Sound Theatre》将于 12 月 18 日在上海浦东美术馆正式向公众开放，一票通览全馆。",
+              "sourceName": "LyrikTrip",
+              "sourceURL": "https://www.lyriktrip.com/en-GB/destinations/shanghai/attractions/museum-of-art-pudong"
+            },
+            {
+              "title": "京都细辻伊兵卫美术馆明日开启《小林かいち与象征主义》特展",
+              "body": "京都中京区细辻伊兵卫美术馆于 12 月 18 日至明年 5 月 11 日举办抒情版画与和装小物特展《Kaichi Kobayashi et Symbolisme》，呈现大正至昭和初年京都象征主义美学印记。",
+              "sourceName": "Tokyo Art Beat",
+              "sourceURL": "https://www.tokyoartbeat.com/en/events/-/Kaichi-Kobayashi-et-Symbolisme-Exposition/hosotsuji-ihee-museum/2026-12-18"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "中国对日本短期免签延长两年至2028年底，航司冬季运力结构分化",
+              "body": "中方已正式宣布将包括日本在内的多国短期免签入境政策延长两年至 2028 年 12 月 31 日。受双边政治与客流预期影响，部分航司在 2026/27 冬春航季对中日航线进行动态运力微调，建议近期往返上海/天津与东京/大阪/名古屋/福冈的旅客提前确认航班时刻及日本新退税流程。",
+              "sourceName": "The Japan Times / Aviation Week",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/china-visa-exemption-extend/"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【上海陆家嘴】浦东美术馆重开双展同看 + 外滩源德国圣诞市集",
+              "body": "浦东美术馆刚于 12 月 16 日携达米安·赫斯特中国首展《Making Belief》重开，明日再添《Sound Theatre》声音艺术展（每日 10:00—21:00）；傍晚过江即可漫步圆明园路圣诞市集（周五至周日开放至 12/27），热红酒与江景灯火相得益彰。",
+              "imageURL": "https://images.adsttc.com/media/images/6128/a9be/f91c/811f/3100/0039/large_jpg/%C2%A9Chen_Hao_AJN_TJAD_TongjiAD_MAP_DSC7344-7348-2.jpg?1630054673",
+              "imageCaption": "上海浦东美术馆建筑外观（ArchDaily / ©Chen Hao）",
+              "sourceName": "LyrikTrip / Shanghai Tourism",
+              "sourceURL": "https://www.lyriktrip.com/en-GB/destinations/shanghai/attractions/museum-of-art-pudong"
+            },
+            {
+              "title": "【东京惠比寿 & 六本木】冈田敦北海道野马摄影展 + 三得利美术馆《法华经之美》",
+              "body": "本周末推荐先访惠比寿东京都写真美术馆欣赏冈田敦《尤鲁里岛幻影之马》，再前往六本木三得利美术馆参观刚开幕的《法华经的艺术—创造即祈祷》（展至 2/7），顺路可打卡东京中城花园夜间冬季灯海。",
+              "imageURL": "https://cdn.prod.tabdev.net/asset_files/transferred/images.ctfassets.net/j05yk38inose/import_venue_image__B6131856/7121cde074f0f2868ffda4184753c36d/topmuseum_main.jpg",
+              "imageCaption": "东京惠比寿・东京都写真美术馆（Tokyo Art Beat）",
+              "sourceName": "Tokyo Art Beat",
+              "sourceURL": "https://www.tokyoartbeat.com/en/articles/-/best-exhibitions-starting-in-december-2026-news-202612"
+            },
+            {
+              "title": "【南京 & 上海】江浙沪湿冷周末：南京雨雪寒潮打卡注意防滑保暖",
+              "body": "南京本周末（12/18—19）将迎来明显阴雨及夜里转雨夹雪过程，最低温降至 0°C 上下。计划赴宁城墙或紫金山赏雪摄影的旅人，建议携带防水防滑鞋与镜头雨衣，室内备选南京博物院或上海博物馆东馆（免预约，持身份证/护照入馆）。",
+              "sourceName": "Weather Underground / Trip.com",
+              "sourceURL": "https://www.wunderground.com/hourly/cn/nanjing/date/2026-12-19"
+            },
+            {
+              "title": "【京都・东北・北海道】京都细辻伊兵卫美术馆新展 & 十和田现代美术馆冬展",
+              "body": "京都国立博物馆 12 月 20 日前仅开放庭园布展休整，周末在京可转访明日新开幕的细辻伊兵卫美术馆；若计划远行东北或北海道，青森十和田现代美术馆正展出 Steve Bishop 影像装置展（至 3/31），札幌大通公园灯饰持续点亮至 12/25。",
+              "sourceName": "Kyoto National Museum / Tokyo Art Beat",
+              "sourceURL": "https://www.kyohaku.go.jp/eng/calendar/2026/12/?date=30"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "「寒波（かんぱ）」・仲冬",
+              "body": "指冬季自西伯利亚高压南下、带来剧烈降温与雨雪的强冷空气团。日语俳句中常用“寒波来る”描绘一夜之间霜结瓦檐、江面起雾的凛冽质感；今年十二月中旬寒潮正悄然南压，提醒旅人与通勤者添衣护颈、谨防早晚结冰。",
+              "sourceName": "気象庁",
+              "sourceURL": "https://www.jma.go.jp/bosai/forecast/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "一滴血筛查百种癌信号的多癌早筛终于跨过监管门槛，而资本市场却在算力泡沫与央行加息之间反复横跳。技术的指针越走越快，人心的安稳却依然系于具体的小事：比如明日晚间能否赶上一趟不被强风耽搁的列车，比如周末美术馆重开后那束刚好落在画框上的微光。寒波将至，愿你我在这岁末急景里，留一盏不急不躁的暖灯。"
+      }
+    }
+  ]
+}
