@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-20",
+  "editionTitle": "2026年12月20日（日）",
+  "summaryRows": [
+    {
+      "label": "周末与收官",
+      "value": "距下个周末（12/26 周六）还剩 6 天 ｜ 🇨🇳 中国：🎉 周日休息中！无调休补班，明迎冬至新周！ ｜ 🇯🇵 日本：🎉 日曜日休み！留意今夜大雪及明晨通勤！"
+    },
+    {
+      "label": "假期倒计时",
+      "value": "🇨🇳 中国下个法定假期：元旦（2027年1月1日—3日，连休3天无调休），距今 12 天 ｜ 🇯🇵 日本下个国民祝日：元日（2027年1月1日），距今 12 天"
+    },
+    {
+      "label": "参考汇率",
+      "value": "CNY/JPY 24.11 ｜ USD/JPY 161.69 ｜ USD/CNY 参考 6.706（周末休市，沿用周五傍晚收盘参考）"
+    },
+    {
+      "label": "亚洲收盘",
+      "value": "日经 225 60,482.35（▲ 1.20%）｜ 上证 3,619.74（▲ 0.10%）｜ 深成指 10,722.55（▼ 0.84%）｜ 韩国 KOSPI 5,150.48（▼ 0.06%）"
+    },
+    {
+      "label": "美股隔夜",
+      "value": "标普 500 7,301.33（▲ 1.46%）｜ 纳斯达克 24,888.18（▲ 1.92%）｜ 道琼斯 49,574.63（▲ 1.23%）｜ 周末休市，明日迎新周"
+    }
+  ],
+  "weatherSectionTitle": "六城明日天气・空气质量（US EPA AQI）与生活指数（12月21日 周一・冬至）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "⛅ 1–7°C",
+      "meta": "降水 15% ｜ 多云 ｜ US EPA ~46 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：厚羽绒服+围巾；冬至晨间逼近冰点注意保暖，市内轨交与铁路正常。",
+      "url": "https://aqicn.org/city/shanghai/hk/"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☀️ -7–3°C",
+      "meta": "降水 0% ｜ 晴 ｜ US EPA ~68 中等（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风厚羽绒服+手套；干燥显著注意保湿，京津城际与地铁正常运行。",
+      "url": "https://www.ventusky.com/zh-tw/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "🌨️ 0–4°C",
+      "meta": "降水 70% ｜ 阴转雪或雨 ⚠️ ｜ US EPA ~28 良（PM2.5）｜ 杉花粉极低",
+      "advice": "穿衣：防水防风大衣+防滑靴；23区预计降雪5cm、首都高部分封路，早高峰防延误。",
+      "url": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "⛅ 4–11°C",
+      "meta": "降水 20% ｜ 多云间晴 ｜ US EPA ~36 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：毛呢大衣+针织衫；雨过转冷早晚防寒，关西干线与地铁预计正常。",
+      "url": "https://www.ventusky.com/zh-tw/osaka"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "☀️ 3–12°C",
+      "meta": "降水 10% ｜ 天晴 ｜ US EPA ~34 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：保暖外套+围巾；昼夜温差近9°C，东海道新干线东行方向留意东京雪情。",
+      "url": "https://hk.trip.com/guide/info/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B0%A3%E6%BA%AB.html"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "🌦️ 6–12°C",
+      "meta": "降水 40% ｜ 局部阵雨 ｜ US EPA ~31 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风夹克+毛衣；备折叠伞防局部短时降雨，九州新干线预计正常。",
+      "url": "https://tw.trip.com/guide/info/%E7%A6%8F%E5%B2%A1%E5%A4%A9%E6%B0%A3.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】东京23区降雪预报上调至5cm！特急停运与首都高预防封路启动，迎冬至寒潮",
+    "body": "受南岸低气压东移影响，日本气象厅 12 月 20 日晨将明日（21 日）早间前东京 23 区降雪预期上调至 5 厘米，关东北部山地、甲信及多摩箱根一带可达 20 厘米。受此影响，JR 东日本宣布特急「あずさ」「かいじ」与青梅线（青梅—奥多摩）陆续停运，首都高与圈央道部分区间启动预防性封路；若今夜都心观测初雪，将较常年提早 14 天，21 日（冬至）最高气温骤降至 4°C。中国方面，南京与江浙沪本周经历冬至转冷，12 月 22—24 日日本多地将短暂回暖（东京重回 12°C）。明日早高峰出行请务必预留换乘与防滑时间。",
+    "imageURL": "https://travel.rakuten.com/contents/sites/contents/files/styles/max_1300x1300/public/2024-10/illuminations-tokyo_4.jpg?itok=1zJobMmP",
+    "imageCaption": "东京冬季灯光与东京塔夜景（今夜至明晨防范降雪与路面结冰）",
+    "sources": [
+      {
+        "label": "读卖新闻（20日最新）",
+        "url": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+      },
+      {
+        "label": "读卖新闻（预警详情）",
+        "url": "https://www.yomiuri.co.jp/national/20261219-GYT1T00084/"
+      },
+      {
+        "label": "东京初雪统计",
+        "url": "https://yutakani-nikki.com/2026/12/19/tokyo-first-snow-2026-when-dec-20/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜要闻・天气・特辑・中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中央农村工作会议部署2027“三农”工作：粮食单产首破400公斤",
+              "body": "据《新华每日电讯》12 月 20 日报道，中央农村工作会议 17—18 日在京召开。2026 年我国粮食产量连续 3 年稳在 1.4 万亿斤以上、单产首破 400 公斤，明年将严守 18 亿亩耕地红线并推进高标准农田建设。",
+              "sourceName": "新华每日电讯",
+              "sourceURL": "http://mrdx.cn/content/20261220/IssueIndex.htm"
+            },
+            {
+              "title": "中央财办解读经济工作会议：预计2026增速4.6%、人均GDP破10万",
+              "body": "权威解读披露，2026 年“十五五”开局平稳，新动能贡献率超 40%，前 11 个月货物贸易进出口增 20.8%。2027 年将连续第三年实施“适度宽松”货币政策，并强化中央汇金类“平准基金”稳市功能。",
+              "sourceName": "人民网 / 中央财办",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1214/c64387-40851178.html"
+            },
+            {
+              "title": "新华每日电讯盘点2026元首外交与中美“5年10万”青年交流进展",
+              "body": "12 月 20 日新华社刊发长文回顾迈阿密 G20 峰会及中俄元首年内 4 次会晤；同时披露中方“未来 5 年邀请 10 万名美国青少年来华交流”倡议宣布不足三月已获广泛响应，多批美生赴华参访。",
+              "sourceName": "新华每日电讯",
+              "sourceURL": "http://mrdx.cn/content/20261220/IssueIndex.htm"
+            },
+            {
+              "title": "《沙丘3》因服装设计师涉达赖言论取消中国大陆上映计划",
+              "body": "据美联社 12 月 20 日报道，好莱坞科幻大片《沙丘：第三部》在引发涉藏舆论风波后，中国方面取消其排映安排。该消息在国际影视娱乐与跨文化发行领域引发高度关注。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "安徽蚌埠打造“箭、星、端”商业航天生态，材料产业集群加速跃升",
+              "body": "《新华每日电讯》报道，皖北工业重镇蚌埠以九州云箭为链主集聚火箭发动机、卫星制造与航空材料企业，叠加前三季度河南规上高技术制造业增 28.4%，中部先进制造集群协同势头强劲。",
+              "sourceName": "新华每日电讯",
+              "sourceURL": "http://mrdx.cn/content/20261220/IssueIndex.htm"
+            },
+            {
+              "title": "中国将扩大“一老一小”服务消费与以旧换新政策覆盖范围",
+              "body": "围绕 2027 年稳内需主线，相关部门明确将优化消费品以旧换新补贴标准，大力培育银发经济、体验消费、文旅康养及家政服务等增长点，推动“十五五”规划 109 项重大工程加快落地。",
+              "sourceName": "人民网 / 中央财办",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1214/c64387-40851178.html"
+            },
+            {
+              "title": "北京人形机器人创新中心发布轮式工业人形机器人TianYi 3.0",
+              "body": "据 12 月 20 日科技快讯，X-Humanoid 在全球生态大会正式推出轮式工业人形机器人 TianYi 3.0，面向柔性装配与仓储物流场景加速商业化落地，凸显中国具身智能赛道迭代提速。",
+              "sourceName": "Emergent / 科技快讯",
+              "sourceURL": "https://emergent.sh/news/x-humanoid-launches-tianyi-3-wheeled-humanoid"
+            },
+            {
+              "title": "我国2026年常态化防返贫监测体系基本成型，守牢民生底线",
+              "body": "作为实施常态化帮扶第一年，农业农村部门已基本构建监测识别、产业扶持与兜底保障机制，明年将结合农村改厕与宜居乡村建设继续拓宽农民稳定增收渠道。",
+              "sourceName": "新华每日电讯",
+              "sourceURL": "http://mrdx.cn/content/20261220/IssueIndex.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本新闻・全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京23区明晨降雪预报上调至5cm，首都高与圈央道预防性封路",
+              "body": "据《读卖新闻》12 月 20 日上午通报，南岸低气压东移将带来大范围雨雪，21 日早间前关东北部山地/甲信/箱根预计积雪 20cm、东京 23 区 5cm。首都高与圈央道部分区间已启动预防性通行止。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "JR东日本停运特急「あずさ」「かいじ」及青梅线部分区间",
+              "body": "因关东甲信大雪预警，JR 东日本 12 月 20 日下午起陆续停运中央线特急「あずさ」「かいじ」以及青梅线（青梅—奥多摩），提醒旅客实时关注列车运行变更与路面结冰风险。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "东京若今夜观测初雪，将较常年平均提早14天",
+              "body": "气象统计显示，20 日夜间若东京都心出现降雪，不仅较往年提早 14 天，且若积雪达 1cm 以上将刷新 2004 年以来 12 月积雪纪录。气温骤降亦导致电线着雪与大棚倒塌隐患上升。",
+              "sourceName": "气象统计 / 读卖",
+              "sourceURL": "https://yutakani-nikki.com/2026/12/19/tokyo-first-snow-2026-when-dec-20/"
+            },
+            {
+              "title": "公寓地下设数据中心引发异变：室温飙升、自来水升温至40°C",
+              "body": "据《读卖新闻》社会版 12 月 20 日报道，日本一处住宅公寓地下室安装数据中心设备后出现散热异常，不仅住户室温明显升高，连自来水管出水温度也高达 40°C，管委会已正式要求整改。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "冲绳本岛南北铁轨道建设迈步，冲绳县拟与政府设协议体",
+              "body": "为破解长期交通拥堵并促进南北均衡发展，冲绳县 12 月 20 日正就引入纵贯本岛的铁轨道系统与日本中央政府协调成立专项协议体，轨道规划评估进入实质对接期。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "阿尔茨海默新药“仑卡奈单抗”上市满3年，地域差距与医保成课题",
+              "body": "《读卖新闻》追踪指出，仑卡奈单抗（Lecanemab）在日本上市三周年以来，可开展诊断与投与的医疗机构仍存在显著地区不均，高昂费用对国民医疗保险财政的影响亦引发持续争论。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "北海道近海7.4级地震后续强震警戒持续受国际关注",
+              "body": "美联社 12 月 20 日热门榜单持续关注日本在北海道外海 7.4 级地震后发布的潜在重大地震警示，防灾部门呼吁沿海及北部居民在冬季恶劣天气下同步保持避难物资完备。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "调查称“停寄年贺卡”后3人中有1人后悔，岁末习俗引讨论",
+              "body": "随着邮费上涨与数字化普及，越来越多日本人选择“年賀状じまい”（停寄年贺卡）。最新读者调研显示约三分之一受访者感到遗憾，但因难以重新开启往来而陷入纠结。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "冬至前夕日本多地动物园开启“水豚柚子浴”，暖冬氛围拉满",
+              "body": "迎接明日（21 日）冬至节气，日本多地动物园推出传统“柚子汤”泡浴，水豚头顶柚子闭目惬意的画面走红网络，为寒潮大雪前的周末带来一丝治愈暖意。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "以色列爆发新总理艾森科特上任以来最大规模反政府抗议，数十人受伤",
+              "body": "美联社与半岛电视台 12 月 20 日报道，数千名示威者在特拉维夫阻塞高速公路、挥舞照明弹抗议新政府，冲突导致数十人受伤，显示以色列国内政治撕裂依然严峻。",
+              "sourceName": "AP News / Al Jazeera",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "美副总统万斯在保守派大会遭喝倒彩，现场高呼“结束伊朗战争”",
+              "body": "12 月 19—20 日，美副总统 JD Vance 在凤凰城 Turning Point USA 年会登台演讲时遭年轻听众嘘声干扰，人群中响起“Never Vance”与“End the war”口号，折射保守派内部因战事产生裂痕。",
+              "sourceName": "Al Jazeera / Reuters",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention"
+            },
+            {
+              "title": "美参议院拟就特朗普政府如何卷入伊朗战争展开正式调查",
+              "body": "美国资深参议员 12 月 20 日表态称，参议院将调查总统特朗普在未获充分共识下将美国卷入对伊朗战事的决策过程，并暗示可能通过五角大楼拨款权限对白宫施压。",
+              "sourceName": "Asharq Al-Awsat",
+              "sourceURL": "https://english.aawsat.com/world/5354752-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
+            },
+            {
+              "title": "印度与欧盟签署重磅贸易协定，同时与美国达成临时贸易协议",
+              "body": "美联社 12 月 20 日报道，印度与欧盟签署被称为“交易之母”的里程碑贸易协定以多元分散对美依赖；同期印美亦达成临时协议以修复关税摩擦带来的双边关系裂痕。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "吉布提外海沙特关联油轮起火仍漂浮，德国召集多国商讨海事安全",
+              "body": "海事监测机构通报一艘沙特关联油轮在吉布提外海着火但尚未沉没；鉴于红海与霍尔木兹海峡双重风险，德国紧急主办欧洲与地区国家海事安全会议协调护航。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "乌克兰推进欧盟入盟谈判，罗马尼亚指俄无人机袭击黑海3艘船只",
+              "body": "乌克兰扩大与欧盟的入盟谈判被视为重大象征性突破；与此同时，罗马尼亚总统指控俄罗斯无人机在黑海袭击 3 艘船只，欧洲东翼海上安全风险再度升高。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "加拿大总理卡尼警告网络攻击恐致城市断电断网，呼吁民众备灾",
+              "body": "美联社热榜消息，加拿大总理卡尼警示潜在重大网络攻击可能瘫痪城市基础设施，敦促公民提前做好应急准备，反映北美关键基础设施安全防线持续吃紧。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "美军在加勒比海打击涉嫌贩毒船只致4人死亡，东太平洋3人生还",
+              "body": "美联社 12 月 20 日快讯，美军在加勒比海对一艘疑似运毒船实施打击造成 4 人丧生，另在东太平洋海域类似行动中有 3 名涉事人员获救。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "法国7万警力应对生活成本抗议；巴西最高法减轻2023骚乱部分量刑",
+              "body": "法国小规模人群无视禁令发起生活成本抗议，当局出动 7 万名警力布防；南美方面，巴西最高法院裁定对数十名 2023 年亲博索纳罗骚乱定罪者减轻刑期。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技影像",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "UNCTAD：2026年全球贸易额再创新高，服务贸易逼近10万亿美元",
+              "body": "联合国贸发会议 12 月报告显示，2026 年全球货物与服务贸易额将双双刷新纪录，其中服务贸易达约 10 万亿美元（▲ 8%），东亚区域内贸易劲增 30%，AI 部件涨价与霍尔木兹绕航推高名义贸易额。",
+              "sourceName": "UNCTAD",
+              "sourceURL": "https://unctad.org/publication/global-trade-update-december-2026"
+            },
+            {
+              "title": "标普全球12月展望：人民币获贸易顺差支撑，日元有望触底回升",
+              "body": "S&P Global 经济展望指出，中国庞大的货物贸易顺差将继续支撑人民币偏强运行；而随着日本央行推进货币政策正常化及财政担忧缓和，日元预计将自历史低位逐步企稳反弹。",
+              "sourceName": "Seeking Alpha / S&P Global",
+              "sourceURL": "https://seekingalpha.com/article/4978903-global-economic-outlook-december-2026"
+            },
+            {
+              "title": "全球前1%大型双边贸易走廊占总贸易额46%，供应链向核心集聚",
+              "body": "UNCTAD 数据揭示全球贸易失衡加剧：高技术电子与 AI 基础设施贸易增速远超传统化工、钢铁和纺织领域，欧盟货物贸易逆差已连续第三个季度扩大，未来贸易壁垒风险升温。",
+              "sourceName": "UNCTAD",
+              "sourceURL": "https://unctad.org/publication/global-trade-update-december-2026"
+            },
+            {
+              "title": "鲁比奥称霍尔木兹海峡原油流量目前维持80%，美伊和谈未见突破",
+              "body": "半岛电视台 12 月 20 日报道，美国务卿鲁比奥表示美方在结束伊朗战争问题上未见实质拉近，当前霍尔木兹海峡原油通行量维持在约 80% 水平，能源地缘风险溢价短期难消。",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention"
+            },
+            {
+              "title": "印度煤矿爆炸致18人遇难、至多55人被困，能源保供蒙阴影",
+              "body": "美联社 12 月 20 日通报，印度一座煤矿发生严重爆炸事故，死亡人数升至 18 人，另有最多 55 名矿工恐仍被困井下，救援作业正紧张推进，当地工业安全与冬季煤炭供应受关注。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "厄瓜多尔受厄尔尼诺强降雨冲击引发致命洪涝，农产出口承压",
+              "body": "受厄尔尼诺叠加极端强降雨影响，厄瓜多尔多地爆发严重洪灾，救援队正全力搜寻失踪者，南美初级农产品与交通基建供应链面临短期扰动。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "中国“十五五”开局前11月货物贸易进出口劲增20.8%",
+              "body": "中央财办权威解读指出，我国已成为全球约 170 个国家和地区的主要贸易伙伴，2026 年在应对中东战事等外部冲击下展现出强大供应链韧性，为来年稳外贸筑牢底座。",
+              "sourceName": "人民网 / 中央财办",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1214/c64387-40851178.html"
+            },
+            {
+              "title": "美国政府拟向以色列追加70亿美元军售，军工与中东局势联动",
+              "body": "据《中东报》12 月 20 日报道，特朗普政府正推进向以色列提供价值 70 亿美元的武器军售方案，在美伊冲突僵持背景下持续推高全球地缘财政支出预期。",
+              "sourceName": "Asharq Al-Awsat",
+              "sourceURL": "https://english.aawsat.com/world/5354752-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
+            },
+            {
+              "title": "明日（21日）英国Q3 GDP终值与商业投资终值出炉，成圣诞前焦点",
+              "body": "Trading Economics 财经日历显示，周一英国将公布 Q3 GDP 同比终值（预期 1.9%）与商业投资终值，在英债收益率突破 5% 高位背景下将直接左右英镑与欧债情绪。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/calendar"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "X-Humanoid发布TianYi 3.0轮式工业人形机器人，加速产线部署",
+              "body": "12 月 19—20 日，X-Humanoid 在全球生态大会推出轮式工业人形机器人 TianYi 3.0，主打高稳定性移动底盘与灵巧双臂协作，瞄准汽车、3C 装配与智能仓储批量应用。",
+              "sourceName": "Emergent",
+              "sourceURL": "https://emergent.sh/news/x-humanoid-launches-tianyi-3-wheeled-humanoid"
+            },
+            {
+              "title": "AP年度科技复盘：AI迈入“失控代理、大国竞赛与算力风波”并行年",
+              "body": "美联社 12 月 20 日重磅综述将 2026 年定义为 AI 动荡之年，失控智能体（Rogue Agents）、中美算力竞速与英伟达供应链合规审查成为全年三大核心主线。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "金融时报复盘迈阿密中美元首晚宴：芯片合作表述差异引业界关注",
+              "body": "《金融时报》关注到中方通报中关于“双方同意在芯片领域开展互利合作”的表述与美方加紧出口管制的现实反差，跨国半导体巨头与云厂商正处于政策夹缝期。",
+              "sourceName": "Financial Times",
+              "sourceURL": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
+            },
+            {
+              "title": "住宅地下部署数据中心致自来水40°C，折射城市算力散热新痛点",
+              "body": "日本公寓地下数据中心引发异常升温事件成为“算力进城”的典型反面案例，行业开始重新审视边缘计算节点在民用建筑内的热排放、噪音及安全审批边界。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "日本明日举办半导体产业战略研讨会，聚焦“人才密度”破局之道",
+              "body": "12 月 21 日东京将举行《世界半导体产业动向与日本战略》专题论坛，呼吁从“T型专家”转向“剑山型通才”，将半导体视为以顶尖脑力为核心的人力资源竞争。",
+              "sourceName": "BRI Japan",
+              "sourceURL": "https://www.bri.or.jp/activity/news/141869/"
+            },
+            {
+              "title": "全球AI零部件涨价带动电子贸易名义额激增，需警惕资本开支拐点",
+              "body": "UNCTAD 最新警告称，当前全球商品贸易扩张高度依赖 AI 算力组件与电子产品支撑，一旦未来数季 AI 基础设施投资放缓，全球贸易增速可能面临阶段性回落风险。",
+              "sourceName": "UNCTAD",
+              "sourceURL": "https://unctad.org/publication/global-trade-update-december-2026"
+            },
+            {
+              "title": "加拿大加强关键基础设施网络安全预警，能源通信防护升级",
+              "body": "在总理卡尼警告网络攻击风险后，北美多地政企正紧急提升电网、供水与通信骨干网的离线容灾与零信任验证等级。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "“十五五”新动能对经济增长贡献率超40%，AI赋能千行百业提速",
+              "body": "中央财办解读指出，2026 年我国基础研究持续加码，人工智能在先进制造、医疗研发与现代农业领域全面渗透，推动产业结构加速向新质生产力跃迁。",
+              "sourceName": "人民网 / 中央财办",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1214/c64387-40851178.html"
+            },
+            {
+              "title": "影像器材动态平稳：今日主流相机与镜头品牌无重磅新品或固件发布",
+              "body": "截至 12 月 20 日傍晚，索尼、佳能、尼康、富士、徕卡、奥之心、松下、大疆、影石及适马/腾龙/唯卓仕等副厂均无新机身或重大固件更新，主栏保持精炼。",
+              "sourceName": "行业观察",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD医学・顶刊・光影・社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本阿尔茨海默病抗体新药Lecanemab上市3周年，医疗可及性承压",
+              "body": "《读卖新闻》12 月 20 日深度追踪指出，仑卡奈单抗在日本落地三年来，早期诊断 PET/脑脊液检测能力及输注机构存在明显城乡地域差距，医保财政可持续性面临考验。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "WHO警告非洲中部莫桑比克霍乱疫情扩散，已致150人住院治疗",
+              "body": "美联社 12 月 20 日公共卫生通报，莫桑比克中部霍乱暴发导致至少 150 名患者住院，世卫组织警告非洲更广泛区域存在传染扩散风险，呼吁强化快速分子检测与净水供给。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "医学界提醒节假日警惕“圣诞冠脉综合征”，寒潮叠加压力诱发急症",
+              "body": "美联社健康板块提醒，年末假期情绪波动、饮食变化与低温寒潮叠加会显著升高心梗等急性心血管事件风险，高危人群应坚持规律服药并及时识别胸闷气短信号。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "早期NSCLC精准分层持续深化：ctDNA MRD临床干预验证成2027主战场",
+              "body": "肿瘤学界普遍认为，在围手术期免疫与第三代 TKI 巩固标准地位后，下一步必须通过前瞻性随机试验确立 ctDNA MRD 阴性降阶梯及阳性强化干预的生存获益。",
+              "sourceName": "OncoDaily",
+              "sourceURL": "https://oncodaily.com/lung-oncology/early-stage-nsclc"
+            },
+            {
+              "title": "PMDA推进肿瘤NGS伴随诊断一致性桥接规范，缩短新药同步落地周期",
+              "body": "围绕 DNA 测序仪平台一致性证据与早期临床试验衔接申报，日本 PMDA 细化指导原则正促使中日跨国药企与 IVD 企业在早期即同步规划 CDx 注册策略。",
+              "sourceName": "PureGlobal / PMDA",
+              "sourceURL": "https://www.pureglobal.com/news/japan-pmda-companion-diagnostics-early-consideration-ngs-llt-2026"
+            },
+            {
+              "title": "美参议院委员会推迟CDC局长提名投票，美国公卫领导层仍存变数",
+              "body": "据美联社 12 月 20 日最新动态，参议院委员会暂缓表决 CDC 局长提名人选推进议案，公共卫生政策与疫病监测资源配置在新年到来前仍具不确定性。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "肺癌多组学整合展望：基因组+免疫微环境+纵向ctDNA成下一代标志物",
+              "body": "综合 2026 年度 NSCLC 综述，单一静态基因位点已难以解释全部耐药与复发异质性，融合肿瘤突变负荷、PD-L1、病理响应与动态 ctDNA 清除率的多维模型正加速迈向临床转化。",
+              "sourceName": "OncoDaily",
+              "sourceURL": "https://oncodaily.com/lung-oncology/early-stage-nsclc"
+            },
+            {
+              "title": "肺腺癌可靶向变异检出率超60%，DNA+RNA双检成减少融合漏检关键",
+              "body": "随着 EGFR、KRAS、ERBB2、ALK、ROS1、RET 等靶向药物矩阵成熟，临床实践持续强调用组织与液体 NGS 全面覆盖，尤其配合 RNA 测序提高罕见融合检出率。",
+              "sourceName": "ResearchGate / NSCLC 2026",
+              "sourceURL": "https://www.researchgate.net/publication/404677665_Non-Small_Cell_Lung_Cancer_in_2026_A_Narrative_Review_of_Clinical_Advances_and_Systemic_Challenges"
+            },
+            {
+              "title": "血液肿瘤MRD替代终点加速获认，为实体瘤动态监测监管提供样板",
+              "body": "结合 FDA 对多发性骨髓瘤 MRD 与完全缓解指标的指导意见及 IsKia 等研究数据，持续 MRD 阴性正加速从预后指标转向新药加速审批的关键替代终点。",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/view/fda-issues-guidance-on-mrd-cr-outcomes-for-multiple-myeloma-approvals"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京雪夜拍灯指南：六本木/丸之内冰蓝与暖黄交错的曝光技巧",
+              "body": "若今夜东京如期飘雪，雪花对路灯与冬灯的漫反射易导致自动测光偏暗，建议曝光补偿 +0.3 至 +0.7 EV，用稍慢快门拉出雪丝，或高速定格灯下晶莹雪片。",
+              "sourceName": "Rakuten Travel / 气象",
+              "sourceURL": "https://travel.rakuten.com/contents/usa/en-us/guide/illuminations-tokyo/"
+            },
+            {
+              "title": "低温防雾与电池保暖：冬至寒潮外拍实战提醒",
+              "body": "明晨东京 0°C、上海 1°C、天津 -7°C。从寒冷室外进入暖气室内前请先将机身镜头放入密封摄影包回温 15 分钟，防止镜片与 CMOS 内部结露。",
+              "sourceName": "实拍手账",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "京都国立博物馆平成知新馆：谷口吉生极简几何光影值得细拍",
+              "body": "京都国立博物馆新馆平成知新馆以米色石材、水池倒影与大面玻璃幕墙著称，冬季低角度斜阳光影投射在中庭极具层次感，配 24–35mm 广角构图绝佳。",
+              "sourceName": "Wallpaper*",
+              "sourceURL": "https://www.wallpaper.com/architecture/yoshio-taniguchis-new-heisei-chishinkan-wing-is-a-minimalist-counterpoint-to-the-kyoto-national-museum"
+            },
+            {
+              "title": "故宫雪景构图灵感：红墙金瓦与冰面护城河的冷暖留白",
+              "body": "参考中国日报故宫冬雪纪实图景，阴冷雪后拍摄古建可将画面重心放于红墙、覆雪飞檐与冷灰冰河的三段式对比，避开正午顶光更能突出历史厚重感。",
+              "sourceName": "中国日报",
+              "sourceURL": "https://govt.chinadaily.com.cn/s/202312/12/WS6577f62b498ed2d7b7ea2aa0/inaugural-snowfall-graces-the-forbidden-city.html"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本“停寄年贺卡”风潮引反思：便捷与仪式感间的微妙拉扯",
+              "body": "随着数字拜年取代纸质贺卡，三分之一停寄者表示遗憾，折射出快节奏社会下人们对维系弱连接人情温度的重新审视。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "水豚柚子浴刷屏日本社交平台，治愈系动物冬日IP持续吸睛",
+              "body": "冬至前夕动物园“柚子汤”活动带动家庭周边游升温，简单纯粹的季节仪式感成为年末对抗焦虑的情绪消费出口。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "中国“年味与银发经济”并进，文旅康养成2027消费新引擎",
+              "body": "随着“一老一小”政策红利持续落地，兼具文化体验与慢节奏康养的冬季微度假模式在一二线城市加速普及。",
+              "sourceName": "人民网 / 中央财办",
+              "sourceURL": "https://cpc.people.com.cn/n1/2026/1214/c64387-40851178.html"
+            },
+            {
+              "title": "意大利外海移民沉船死亡人数升至19人，含9名儿童",
+              "body": "美联社 12 月 20 日报道，地中海移民海难再添悲剧，19 名遇难者中包括 9 名儿童，欧盟边境治理与人道救援困境再度刺痛舆论。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・文化速递・小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "明日（12月21日）迎二十四节气「冬至」，北半球白昼最短",
+              "body": "中日民间同迎冬至传统：中国北方吃饺子、南方汤圆；日本泡柚子汤、吃南瓜祈愿冬日安康。",
+              "sourceName": "岁时记 / 读卖",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "东京早高峰大雪与路面结冰考验，首都圈轨交或限速延误",
+              "body": "预计 21 日晨间东京 23 区积雪达 5cm、最高温仅 4°C，首都高封路解除进度及各电铁运行状况需实时核查。",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            },
+            {
+              "title": "英国公布Q3 GDP终值与商业投资终值，指引英债与英镑走势",
+              "body": "周一将发布英国三季度经济终值数据（市场预期 GDP 同比 1.9%），成为圣诞节前欧洲市场最受瞩目指标。",
+              "sourceName": "Trading Economics",
+              "sourceURL": "https://tradingeconomics.com/calendar"
+            },
+            {
+              "title": "日本半导体产业战略研讨会在东京举行（14:00—16:00）",
+              "body": "聚焦全球半导体格局变迁与日本人才培养战略，回应 AI 算力供应链重组新阶段。",
+              "sourceName": "BRI Japan",
+              "sourceURL": "https://www.bri.or.jp/activity/news/141869/"
+            },
+            {
+              "title": "东京都举办海外IR与中小企业全球融资支援论坛（10:00—12:00）",
+              "body": "面向东京都未上市成长企业提供海外路演与跨境融资策略指导，线上线下同步开展。",
+              "sourceName": "PR TIMES",
+              "sourceURL": "https://prtimes.com/main/html/rd/p/000000021.000185501.html"
+            },
+            {
+              "title": "周一全球汇市与股市迎圣诞周开盘，关注原油及避险情绪",
+              "body": "随着欧美进入圣诞假期周，市场交投趋清淡，吉布提油轮起火与中东局势或放大盘中波动。",
+              "sourceName": "AP News / 市场追踪",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "明晨羽田/成田防降雪与除冰延误，请提前核查航司起降动态",
+              "body": "今日中日签证与航线政策无新增重大调整；但受今夜至明晨（21 日）东京及关东甲信大雪与首都高预防封路影响，前往羽田、成田机场的旅客请预留充足轨道交通时间并留意航班除冰延误通知。",
+              "sourceName": "读卖新闻 / 气象厅",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【京都】京都国立博物馆平成知新馆与冬日古美术常设特展",
+              "body": "日本四大国立博物馆之一的京都国立博物馆，由建筑大师谷口吉生打造的平成知新馆与明治红砖本馆新旧对话，冬季展出经典书画、漆艺与茶道珍品，清幽雅致。",
+              "imageURL": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:141,cw:1258,ch:944,q:80,w:1258/SNsoZYFEXq92C6i9W8ywHW.jpg",
+              "imageCaption": "京都国立博物馆平成知新馆外景（Wallpaper*）",
+              "sourceName": "Wallpaper*",
+              "sourceURL": "https://www.wallpaper.com/architecture/yoshio-taniguchis-new-heisei-chishinkan-wing-is-a-minimalist-counterpoint-to-the-kyoto-national-museum"
+            },
+            {
+              "title": "【北京】故宫博物院冬日雪霁人文漫步与书画文物常设展",
+              "body": "冬至前后紫禁城红墙覆雪、护城河薄冰初结，珍宝馆与书画馆常设展持续开放。清晨入宫避开人流，细观宫殿榫卯与雪中脊兽，尽显中式冬日美学。",
+              "imageURL": "https://govt.chinadaily.com.cn/images/202312/12/6577f62a498ed2d78b0ff0a1.jpeg",
+              "imageCaption": "北京故宫冬日雪景（中国日报）",
+              "sourceName": "中国日报",
+              "sourceURL": "https://govt.chinadaily.com.cn/s/202312/12/WS6577f62b498ed2d7b7ea2aa0/inaugural-snowfall-graces-the-forbidden-city.html"
+            },
+            {
+              "title": "【东京】东京冬季点灯季（六本木/丸之内）与雨雪夜景漫步",
+              "body": "乐天旅游精选 2026—2027 东京冬季必看点灯路线，涵盖六本木榉树坂冰蓝灯海与东京塔同框机位。若明晨雪后放晴，街头残雪映衬灯火更添电影氛围。",
+              "sourceName": "Rakuten Travel",
+              "sourceURL": "https://travel.rakuten.com/contents/usa/en-us/guide/illuminations-tokyo/"
+            },
+            {
+              "title": "【书影精选】《沙丘3》中国撤映动态与AP年度世界纪实影像",
+              "body": "科幻续作《沙丘：第三部》无缘中国大陆大银幕引发影迷讨论；若想周末静观纪实力量，AP 最新推出的全球新闻与气候摄影年鉴值得细读。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "「冬至（とうじ）」・仲冬",
+              "body": "二十四节气之一，北半球一年中白昼最短、黑夜最长之日。自这一天起“一阳来复”，白昼将逐日变长。日本习惯在冬至吃南瓜、泡柚子汤（ゆず湯）驱寒祈安。",
+              "sourceName": "岁时记",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261220-GYT1T00062/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
