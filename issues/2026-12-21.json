@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-21",
+  "editionTitle": "2026年12月21日（月）",
+  "summaryRows": [
+    {
+      "label": "周末与收官",
+      "value": "距本周六（12/26）还剩 5 天 ｜ 🇨🇳 中国：本周一开工！无调休补班，冬至记得吃饺子/汤圆 ｜ 🇯🇵 日本：月曜日スタート！无祝日，今夜冬至泡柚子汤暖身"
+    },
+    {
+      "label": "假期倒计时",
+      "value": "🇨🇳 中国下个法定假期：元旦（2027年1月1日—3日，连休3天无调休），距今 11 天 ｜ 🇯🇵 日本下个国民祝日：元日（2027年1月1日），距今 11 天"
+    },
+    {
+      "label": "参考汇率",
+      "value": "CNY/JPY 24.09 ｜ USD/JPY 161.58 ｜ USD/CNY 中间价 6.7083（截至 12/21 东京傍晚参考）"
+    },
+    {
+      "label": "亚洲收盘",
+      "value": "日经 225 61,438.71（▲ 1.58%）｜ 上证 3,624.26（▲ 0.12%）｜ 深成指 10,833.03（▲ 1.03%）｜ 韩国 KOSPI 5,290.34（▲ 2.72%）"
+    },
+    {
+      "label": "美股隔夜",
+      "value": "标普 500 7,301.33（▲ 1.46%）｜ 纳斯达克 24,888.18（▲ 1.92%）｜ 道琼斯 49,574.63（▲ 1.23%）｜ 周一晚开盘关注圣诞周交投"
+    }
+  ],
+  "weatherSectionTitle": "六城明日天气・空气质量（US EPA AQI）与生活指数（12月22日 周二）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "🌦️ 7–12°C",
+      "meta": "降水 50% ｜ 多云转小雨 ｜ US EPA ~49 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：羊毛大衣+防雨外套；明显回暖但偏湿冷，备折叠伞；市内轨交正常。",
+      "url": "https://aqicn.org/city/shanghai/hk/"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "☀️ -6–4°C",
+      "meta": "降水 0% ｜ 晴间多云 ｜ US EPA ~58 中等（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风羽绒服+围巾；干燥晴冷注意保湿润唇，京津城际与地铁正常。",
+      "url": "https://www.ventusky.com/zh-tw/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "⛅ 3–11°C",
+      "meta": "降水 20% ｜ 晴转多云 ｜ US EPA ~34 良（PM2.5）｜ 杉花粉极低",
+      "advice": "穿衣：大衣叠穿针织衫；雪后气温显著回升，首都圈各轨交早晚防局部融冰滑倒。",
+      "url": "https://forecast.weathermap.jp/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "⛅ 5–13°C",
+      "meta": "降水 15% ｜ 晴时多云 ｜ US EPA ~39 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：风衣或轻羽绒；午间舒适宜漫步赏冬灯，关西干线运行顺畅。",
+      "url": "https://www.ventusky.com/zh-tw/osaka"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "☀️ 3–13°C",
+      "meta": "降水 10% ｜ 晴朗 ｜ US EPA ~36 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：保暖外套+毛衣；昼夜温差达10°C，东海道新干线明日预计正常。",
+      "url": "https://forecast.weathermap.jp/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "⛅ 5–13°C",
+      "meta": "降水 15% ｜ 晴时多云 ｜ US EPA ~32 良（PM2.5）｜ 花粉极低",
+      "advice": "穿衣：防风夹克+针织衫；体感偏清爽，九州新干线与地铁正常运行。",
+      "url": "https://tw.trip.com/guide/info/%E7%A6%8F%E5%B2%A1%E5%A4%A9%E6%B0%A3.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】冬至回暖窗口开启：圣诞前夕中日冬季灯景迎错峰观赏期",
+    "body": "经历昨日关东雨雪寒潮与江浙沪湿冷降温后，日本气象与亚太预报显示 12 月 22 日（周二）至 24 日（平安夜）东京、大阪、名古屋及福冈将迎短暂晴暖窗口，午间最高气温回升至 11—13°C（福冈 24 日更可达 16°C）。东京中城花园「Midtown Christmas」灯光秀、丸之内彩灯及大阪中之岛「光之文艺复兴」均进入圣诞压轴期，夜间体感较周末大为柔和，极适合下班后错峰夜拍。中国方面，上海明起气温亦重返 7—12°C，外滩源与陆家嘴夜色渐暖；天津晴冷干燥，适合室内展馆搭配晚间古文化街灯光漫步。",
+    "imageURL": "https://www.tokyo-midtown.com/jp/event/xmas/resources/img/common/sp_m_t_img1.jpg",
+    "imageCaption": "东京中城冬季圣诞灯光装置（Tokyo Midtown Christmas）",
+    "sources": [
+      {
+        "label": "Tokyo Midtown",
+        "url": "https://www.tokyo-midtown.com/jp/event/xmas/illuminations.html"
+      },
+      {
+        "label": "Weathermap Japan",
+        "url": "https://forecast.weathermap.jp/"
+      },
+      {
+        "label": "Trip.com 福冈预报",
+        "url": "https://tw.trip.com/guide/info/%E7%A6%8F%E5%B2%A1%E5%A4%A9%E6%B0%A3.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面｜要闻・天气・特辑・中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "世界银行宣布上调2026年中国经济增速预期",
+              "body": "新华社 12 月 21 日消息，世界银行最新报告宣布上调 2026 年中国经济增长预期，肯定中国在外贸韧性、新动能培育与宏观政策发力方面的稳健表现，为岁末海内外市场注入信心。",
+              "sourceName": "新华社",
+              "sourceURL": "http://www.xinhuanet.com/20261221/ca4fa0d708ca4bd69e4216245c91f681/c.html"
+            },
+            {
+              "title": "我国在海南商业航天发射场成功发射卫星互联网低轨32组卫星",
+              "body": "12 月 21 日 8 时 46 分，我国在海南商业航天发射场顺利将卫星互联网低轨 32 组卫星发射升空并入轨，岁末商业航天与低轨星座组网节奏持续提速。",
+              "sourceName": "新华社 / 证券时报",
+              "sourceURL": "https://www.stcn.com/article/detail/4389034.html"
+            },
+            {
+              "title": "A股三大指数集体收涨：深成指涨1.03%，超4,700股飘红",
+              "body": "12 月 21 日收盘，上证指数报 3,624.26 点（▲ 0.12%），深成指报 10,833.03 点（▲ 1.03%），创业板指涨 1.15%。三市成交额 1.37 万亿元，软件开发、量子科技与医疗服务领涨，贵金属回调。",
+              "sourceName": "新京报 / 新浪",
+              "sourceURL": "https://news.sina.com.cn/o/2026-12-21/doc-inkewuyw1185821.shtml"
+            },
+            {
+              "title": "财政部：1—11月证券交易印花税2,675亿元，同比劲增44.2%",
+              "body": "据财联社 12 月 21 日早报，财政部数据显示前 11 个月全国印花税收入达 4,907 亿元（▲ 21.3%），其中证券交易印花税同比大增 44.2%，反映今年资本市场交投活跃度显著回升。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "三部门公布“尊界V800事件”调查结论：制动踏板结构强度设计缺陷",
+              "body": "工信部等三部门联合调查组公布结果，认定制动踏板“结构强度设计”存在问题系断裂主因，要求相关车企全面落实缺陷召回与安全冗余整改，强化智能电动车核心件品控。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "国家数据局就《国家数据基础设施建设行动计划》公开征求意见",
+              "body": "文件明确提出培育壮大数据基础设施企业，重点攻关异构计算协同、长记忆存储、向量数据库与时序数据库等关键技术，加速夯实全国一体化算力网底座。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "工行拟出资100亿、农行拟出资50亿投资中国互联网投资基金",
+              "body": "两大国有大行同日公告大额出资参与中国互联网投资基金，发挥耐心资本引导作用，重点投向人工智能、云计算与网络安全等关键信息基础设施领域。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "证监会严肃查处中昊芯英、天普股份重大违法案件并处重罚",
+              "body": "经查天普股份虚增 2023—2024 年营收利润及存在重大遗漏披露，证监会依法对中昊芯英及公司分别处以 850 万元与 500 万元罚款，释放财务造假“零容忍”信号。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面｜日本新闻・全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225大涨956点收于61,438.71，2.2万亿日元回购周期启动",
+              "body": "12 月 21 日东京股市高开高走，日经 225 劲升 1.58% 盘中一度涨超千点；防卫三社大幅走强，市场关注 2.2 万亿日元规模股票回购启动与“年末行情”预期，铠侠股价则续跌。",
+              "sourceName": "TokenPost / 日经CNBC",
+              "sourceURL": "https://www.tokenpost.com/news/investing/79375"
+            },
+            {
+              "title": "日本拳击巨星井上尚弥正式宣布挑战羽量级（フェザー級）",
+              "body": "12 月 21 日日本体育界重磅新闻，多级别世界拳王井上尚弥正式宣布升重挑战羽量级，引发海内外拳迷与媒体轰动，明年重磅战期备受期待。",
+              "sourceName": "日经 / 体育快讯",
+              "sourceURL": "https://www.youtube.com/watch?v=ujNvUZ0IYi4"
+            },
+            {
+              "title": "央行设定人民币中间价6.7083；MUFG预警USD/JPY 162干预红线",
+              "body": "三菱UFJ研究周报显示，日银上周加息后日元短线回升但仍徘徊 161.58 附近；市场警惕年末流动性偏薄之际，若美元兑日元再破 162 或触发日本当局外汇干预警戒。",
+              "sourceName": "MUFG Research / Minkabu",
+              "sourceURL": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/"
+            },
+            {
+              "title": "市场消化日银1.50%加息：预期明年再加1—2次或触及中性利率",
+              "body": "Kabutan 市场分析指出，日银 18 日加息 25bp 符合预期，当前机构逐步定价“日美利差收敛”与 2027 年上半年加息节奏放缓，为成长股估值修复提供喘息。",
+              "sourceName": "Kabutan",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202612181199"
+            },
+            {
+              "title": "东海与关东雪后放晴回暖，明日东京最高气温重回11°C",
+              "body": "随着南岸低气压东移远去，今夜起东海与关东转晴，22—24 日迎短暂暖冬窗口，名古屋明日最高 13°C、大阪 13°C，早间仍需警惕背阴路面残留暗冰。",
+              "sourceName": "Weathermap / 快讯",
+              "sourceURL": "https://forecast.weathermap.jp/"
+            },
+            {
+              "title": "日媒聚焦“年末世界株逆向买入信号”时隔四年再次亮起",
+              "body": "日经 CNBC 指出，伴随欧美央行加息落地与英伟达止跌、Anthropic 估值创新高，部分量化指标显示全球股市时隔四年触发逆向买入信号。",
+              "sourceName": "日经CNBC",
+              "sourceURL": "https://www.youtube.com/watch?v=ujNvUZ0IYi4"
+            },
+            {
+              "title": "明日（22日）14:00日银公布核心CPI指标，周三发布10月会议纪要",
+              "body": "日本外汇与债市交易员紧盯明日核心物价指标及周三 10 月日银议息会议纪要，寻找明年是否继续稳步加息的最新政策措辞线索。",
+              "sourceName": "Gaitame.com",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/21/121924"
+            },
+            {
+              "title": "AP深度回顾日本新版安保战略：强化防卫能力与本土军工体系",
+              "body": "美联社 12 月 21 日中国/亚太专栏聚焦日本新版安保战略对东亚安全格局与防卫产业订单的深远影响，防卫三社今日在东京股市显著走强。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "圣诞假期前夕东京汇市交投趋淡，实需结汇与仓位调整交错",
+              "body": "据 Minkabu 外汇分析，由于欧美圣诞假期临近，美元指数虽维持高位但上行弹性受限，欧元兑美元软化至 1.0680 附近，年末调仓主导短线震荡。",
+              "sourceName": "Minkabu FX",
+              "sourceURL": "https://s.minkabu.jp/news/4689228"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "以色列新总理艾森科特谴责暴力示威，明日赴佛州高风险会晤特朗普",
+              "body": "美联社 12 月 21 日报道，艾森科特严辞谴责前总理内塔尼亚胡支持者的暴力抗议；他已启程赴美，将于周二在佛罗里达会晤特朗普以重建美国支持。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "孟加拉安全部队与前总理哈西娜支持者冲突，致7人死亡、多人受伤",
+              "body": "美联社突发消息，孟加拉国国内政治对峙再度演变为流血冲突，安全部队清场行动造成至少 7 人丧生、数十人受伤，局势稳定性令人担忧。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "马来西亚政坛震动：安瓦尔政府关键盟友撤回支持，部长拟集体辞职",
+              "body": "美联社 12 月 21 日快讯，执政联盟关键伙伴党宣布撤回对总理安瓦尔的支持，相关部长准备辞职，给马来西亚政府稳定性带来重大打击。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "俄罗斯空袭乌方致4死；基辅出动200架无人机与导弹袭击刻赤大桥",
+              "body": "俄乌战事持续胶着，俄军最新打击致乌克兰 4 人死亡，乌方则以约 200 架无人机及导弹大规模反击克里米亚刻赤大桥；北约正在评估东翼安全新挑战。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "美国国会最终批准临时延长情报监听授权；美参议院拒表决争议提名",
+              "body": "美国国会赶在到期前最终通过临时延长情报监听权限法案；参议院则拒绝推进特朗普提名的某民权机构人选，并批准禁止议员与员工发生性关系的新规。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "菲律宾总统任命参议员盟友接任被罢免的副总统职务",
+              "body": "美联社 12 月 21 日亚洲要闻，菲律宾总统正式提名亲信参议员填补副总统空缺，巩固执政团队权力版图。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "泰国前总理兼陆军总司令差瓦立逝世，享年94岁",
+              "body": "泰国政坛元老、曾于 1996—1997 年担任总理的差瓦立·永猜裕 12 月 21 日辞世，享年 94 岁，其任内曾历经亚洲金融危机。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "印巴因边境枪击爆发外交争执；黎巴嫩贝鲁特真主党支持者集会",
+              "body": "印度与巴基斯坦围绕边境枪杀事件相互指责、外交紧张升温；与此同时真主党支持者在贝鲁特举行数周来最大规模反政府抗议。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "教皇欢迎古巴释放囚犯与俄乌圣诞停火倡议；美多州起诉AI企业",
+              "body": "梵蒂冈教皇公开肯定圣诞前夕释放囚犯及停火努力；美国国内则有四个州联合对多家 AI 公司提起诉讼，围绕安全与版权边界博弈升级。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面｜全球经济・科技影像",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "韩国KOSPI大涨2.72%收复5,290点，亚太股市随美股AI狂欢全线飘红",
+              "body": "受美股连涨三日及 Anthropic 市值破两万亿刺激，12 月 21 日韩国 KOSPI 飙升 2.72% 收报 5,290.34 点，与日经 225 携手领跑亚太主要股指。",
+              "sourceName": "TokenPost",
+              "sourceURL": "https://www.tokenpost.com/news/investing/79375"
+            },
+            {
+              "title": "Anthropic股价六连涨飙升超12%，总市值突破2万亿美元跃居全球第七",
+              "body": "据财联社 12 月 21 日早报，AI 巨头 Anthropic 连续六个交易日大涨并再创历史新高，总市值正式跨过 2 万亿美元大关，强化资本市场对头部大模型商业化的信心。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "中国央行上调人民币中间价至6.7083，强于市场预期",
+              "body": "12 月 21 日中国人民银行将美元兑人民币中间价设为 6.7083（前值 6.7060），在强美元背景下继续释放稳汇率、防单边超调的明确政策信号。",
+              "sourceName": "FXStreet / TradingPedia",
+              "sourceURL": "https://www.tradingpedia.com/2026/12/21/pboc-sets-usd-cny-fix-at-6-7083-stronger-than-view/"
+            },
+            {
+              "title": "世界银行上调2026年中国GDP增速预期，看好政策协同与出口韧性",
+              "body": "国际多边机构年底再度修正预期，世界银行认为中国内需政策工具充裕、制造业升级动能强劲，全年经济运行有望稳居主要经济体前列。",
+              "sourceName": "新华社",
+              "sourceURL": "http://www.xinhuanet.com/20261221/ca4fa0d708ca4bd69e4216245c91f681/c.html"
+            },
+            {
+              "title": "欧洲股市全线收高：德国DAX涨1.16%，上周累涨0.6%",
+              "body": "财联社统计显示，上周五欧股延续稳健反弹，德国 DAX 指数领涨；本周因欧美圣诞休市临近，市场重点聚焦美国消费者信心、PCE 与 Q3 GDP 确报值。",
+              "sourceName": "财联社 / 钻石周刊",
+              "sourceURL": "https://zai.diamond.jp/articles/-/501102"
+            },
+            {
+              "title": "国际油价上周大涨超5%—6%，地缘冲突与美元坚挺交织",
+              "body": "WTI 原油上周累涨 5.25%，布伦特累涨 6.19%；尽管周五小幅震荡分化，但中东护航风险叠加美元处于 21 个月高位附近，持续压制新兴市场货币。",
+              "sourceName": "财联社 / FXStreet",
+              "sourceURL": "https://www.fxstreet.com/news/pboc-sets-usd-cny-reference-rate-at-67083-vs-67060-previous-202612210115"
+            },
+            {
+              "title": "德科立拟发可转债募资不超12亿，加码AI算力与数据中心光连接",
+              "body": "国内光通信产业链持续扩产，德科立 12 月 21 日公告拟发行可转债用于高速光模块及数据中心互联产品，印证 AI 基础设施资本开支高景气。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "华尔街关注本周美国PCE物价与消费者信心，研判明年加息终点",
+              "body": "周二消费者信心与周三 PCE 物价指数将成为年底最重要数据锚点，机构普遍预期日美两国本轮紧缩周期或于 2027 年上半年逐步见顶。",
+              "sourceName": "钻石周刊 / Kabutan",
+              "sourceURL": "https://zai.diamond.jp/articles/-/501102"
+            },
+            {
+              "title": "量子科技与软件开发掀起A股涨停潮，资金回流科技成长主线",
+              "body": "周一 A 股启明星辰、天融信、中国长城等十余只个股涨停，叠加微软提前量子抗性混合密码过渡节点，信息安全与量子计算赛道迎来主题催化。",
+              "sourceName": "新京报 / 新浪",
+              "sourceURL": "https://news.sina.com.cn/o/2026-12-21/doc-inkewuyw1185821.shtml"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "谷歌推出Gemini Helium AI模型，部分编程任务成本直降20%—30%",
+              "body": "据财联社 12 月 21 日早报，谷歌正式发布轻量化高效模型 Gemini Helium，大幅压缩企业级代码生成与调试调用成本，推动 AI 编程工具向高频常态化普及。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "微软将关键产品向混合密码技术过渡期限提前两年至2027年底",
+              "body": "为应对量子计算潜在破密威胁，微软将原定 2029 年底完成的后量子混合密码迁移计划提前至 2027 年底，刺激全球网络安全与量子加密板块大涨。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "Anthropic扩大Claude安全护栏，限制下一代Opus参与大模型预训练",
+              "body": "在市值突破 2 万亿美元之际，Anthropic 主动升级 AI 安全约束，明确限制下一代 Opus 模型深度参与大模型自主预训练研究，防范“失控递归改进”风险。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "第二名谷歌工程师因AI安全担忧公开辞职，美参议院通过AI法案",
+              "body": "美联社 12 月 21 日热点显示，又一名谷歌工程师公开离职并警示 AI 风险；与此同时美国参议院通过多项 AI 监管法案，国会亦加速收紧芯片出口管制。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "台湾鸿海配合调查计算机芯片被盗并流往中国大陆案件",
+              "body": "美联社中国栏目报道，鸿海正协助相关部门追查一批涉嫌被盗并转卖至中国大陆的计算芯片流向，凸显全球高端芯片供应链内控安防持续收紧。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "卫星互联网低轨32组卫星发射成功，低轨通信星座再添新军",
+              "body": "12 月 21 日海南商业航天发射场圆满完成发射任务，中国商业火箭与低轨宽带星座高频组网能力进一步验证。",
+              "sourceName": "新华社 / 证券时报",
+              "sourceURL": "https://www.stcn.com/article/detail/4389034.html"
+            },
+            {
+              "title": "国家数据局布局异构计算与长记忆存储，瞄准AI基础设施自主可控",
+              "body": "新征求意见稿直指向量数据库、时序数据库与算存协同瓶颈，旨在为国产大模型训练与行业知识库落地提供底层支撑。",
+              "sourceName": "财联社",
+              "sourceURL": "https://www.cls.cn/detail/2567174"
+            },
+            {
+              "title": "美股关注英伟达生态柱石效应：AP剖析其如何牵动全球金融神经",
+              "body": "美联社财经特稿指出，尽管面临合规审查与市场波动，英伟达仍是 AI 产业、华尔街估值与美国经济资本开支的核心支柱。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "影像器材动态平稳：今日主流相机与镜头品牌无重磅新品或固件",
+              "body": "截至 12 月 21 日傍晚，索尼、佳能、尼康、富士、徕卡、奥之心、松下、大疆、影石及适马/腾龙/唯卓仕等均无重磅新品或固件更新，岁末进入年度复盘季。",
+              "sourceName": "CineD / 行业观察",
+              "sourceURL": "https://www.cined.com/canon-nikon-sony-and-fujifilm-on-the-future-of-cameras-video-shared-platforms-and-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面｜IVD医学・顶刊・光影・社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "A股医疗服务与IVD检测板块强势拉升，迪安诊断与成都先导涨超10%",
+              "body": "12 月 21 日 A 股盘面，医疗服务与精准诊断标的集体走强，皓元医药涨停，迪安诊断、成都先导、毕得医药、泓博医药涨超 10%，诺禾致源与南模生物跟涨。",
+              "sourceName": "新京报 / 新浪",
+              "sourceURL": "https://news.sina.com.cn/o/2026-12-21/doc-inkewuyw1185821.shtml"
+            },
+            {
+              "title": "2026全球伴随诊断（CDx）市场营收预计迈向100亿美元关口",
+              "body": "徕卡生物系统年度趋势报告指出，伴随多重检测、AI 数字病理与空间组学融入临床，全球 CDx 市场在 2026 年达到约 100 亿美元里程碑，肿瘤靶向仍为主力。",
+              "sourceName": "Leica Biosystems",
+              "sourceURL": "https://www.leicabiosystems.com/educational-resources/articles/companion-diagnostics-precision-medicine-depth-review-and-future-trends/"
+            },
+            {
+              "title": "FDA拟将多数肿瘤核酸类CDx降级为II类，加速510(k)上市通道",
+              "body": "鉴于 PCR 与 NGS 伴随诊断积累了海量安全性数据，FDA 推进将其从严苛的 PMA（III 类）调整为 510(k)（II 类）并强化标签一致化监管，有望显著缩短报批周期。",
+              "sourceName": "Exponent / MDX CRO",
+              "sourceURL": "https://www.exponent.com/article/fda-proposes-down-classifying-companion-diagnostics"
+            },
+            {
+              "title": "NMPA明确AI医疗器械优先审评细则，强调数据集与算法全周期风控",
+              "body": "China Med Device 12 月监管月报总结，国家药监局正围绕数据质量、算法可解释性与单臂试验绩效标准完善审批体系，同步推动国际器械评审报告透明化。",
+              "sourceName": "China Med Device",
+              "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
+            },
+            {
+              "title": "日本PMDA两份新通知厘清DNA测序仪CDx一致性与早筛桥接要求",
+              "body": "针对跨国药企与 IVD 厂商利用境外临床数据衔接申报的场景，日本 PMDA 明确了 NGS 伴随诊断与临床试验方法的桥接一致性证据清单，减少重复验证。",
+              "sourceName": "Pure Global",
+              "sourceURL": "https://www.pureglobal.com/news/japan-pmda-companion-diagnostics-early-consideration-ngs-llt-2026"
+            },
+            {
+              "title": "欧盟IVDR强化Class C级CDx审查，跨国同步策略成IVD企业必修课",
+              "body": "随着欧美日三大监管区对核酸 CDx 分类与标签联动要求日趋分化，头部诊断企业正构建“一次分析性能验证、多地同步申报”的全球合规架构。",
+              "sourceName": "MDX CRO",
+              "sourceURL": "https://mdxcro.com/fda-downclassifies-oncology-companion-diagnostics-class-ii/"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "空间组学与AI病理协同：提升肿瘤微环境伴随诊断预测精度",
+              "body": "综合精准医疗趋势评述，单一基因变异之外，融合组织切片空间表型与 AI 特征提取的多模态 CDx 正从科研加速迈向免疫联合疗法临床筛选。",
+              "sourceName": "Leica Biosystems",
+              "sourceURL": "https://www.leicabiosystems.com/educational-resources/articles/companion-diagnostics-precision-medicine-depth-review-and-future-trends/"
+            },
+            {
+              "title": "肿瘤PCR/NGS技术族安全性获监管背书：非特异性干扰仍为召回主因",
+              "body": "FDA 历史召回数据复盘显示，过去核酸类 CDx 风险主要集中在非特异性分子相互作用、组件偏差与标签错误，而非测序/扩增底层技术本身。",
+              "sourceName": "MDX CRO",
+              "sourceURL": "https://mdxcro.com/fda-downclassifies-oncology-companion-diagnostics-class-ii/"
+            },
+            {
+              "title": "单臂性能目标值试验指导意见落地，助力罕见突变IVD/器械加速转化",
+              "body": "NMPA 近期就医疗器械单臂性能目标值临床试验发布草案征求意见，为发生率较低的肿瘤驱动基因检测与伴随诊断提供更务实的临床验证路径。",
+              "sourceName": "China Med Device",
+              "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2026年度五大相机盘点：索尼FX5与大疆Osmo Pocket 4P等入围",
+              "body": "专业影像媒体 CineD 在最新年度节目 Focus Check ep147 中盘点 2026 年度最受关注器材，并剖析四大厂商在视频融合、共享平台与 AI 机内赋能上的路线分化。",
+              "sourceName": "CineD",
+              "sourceURL": "https://www.cined.com/canon-nikon-sony-and-fujifilm-on-the-future-of-cameras-video-shared-platforms-and-ai/"
+            },
+            {
+              "title": "东京中城圣诞灯光夜拍攻略：泡泡光柱与长焦虚化技巧",
+              "body": "今冬东京中城花园打造冰蓝与紫粉光柱装置，搭配大光圈定焦拍摄前景光斑虚化，明日转晴回暖（3—11°C），是圣诞前绝佳手持夜拍窗口。",
+              "sourceName": "Tokyo Midtown",
+              "sourceURL": "https://www.tokyo-midtown.com/jp/event/xmas/illuminations.html"
+            },
+            {
+              "title": "苏州当代美术馆（BIG设计）镜面水景与屋檐几何极简构图",
+              "body": "由 BIG 事务所设计的苏州当代美术馆以起伏金属屋檐与湖面镜面倒影惊艳亮相，清晨或傍晚低角度斜光拍摄，对称倒影极具现代东方张力。",
+              "sourceName": "ArchDaily",
+              "sourceURL": "https://www.archdaily.com/1035969/suzhou-museum-of-contemporary-art-big"
+            },
+            {
+              "title": "奈良国立博物馆明治洋风立面：冬日枯木与石柱光影层次",
+              "body": "作为日本四大国立博物馆之一，奈良国立博物馆本馆的对称拱门与古典科林斯柱式极富历史厚重感，适合 35–50mm 焦段平视角记录庄重对称感。",
+              "sourceName": "Japan Guide",
+              "sourceURL": "https://www.japan-guide.com/e/e4109.html"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2026流行文化复盘：重磅回归、大婚与治愈系动物顶流霸屏",
+              "body": "美联社年度娱乐盘点指出，2026 年人们在焦虑新闻之外强烈追逐怀旧复出与治愈系动物 IP，“情绪避风港”成为跨国年轻世代的共同消费密码。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "《沙丘3》停映事件引发国际对电影“政治红线”热议",
+              "body": "AP 深度报道梳理了《沙丘：第三部》在中国取消上映的前因后果，指出全球大片发行方在跨文化宣传与主创言论风控上面临更高敏感度。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "AI引发美国校园学生孤立感担忧，多方呼吁平衡数字工具与社交",
+              "body": "美联社科技教育专栏指出，生成式 AI 聊天陪伴在校园迅速渗透的同时，正引发教育学者对青少年真实社交能力退化与心理孤立的新忧虑。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/"
+            },
+            {
+              "title": "中日同迎冬至：北方饺子、南方汤圆与日本柚子汤的温情共鸣",
+              "body": "今日冬至（12 月 21 日）恰逢岁末寒潮尾声，无论东京家庭泡柚子汤还是中国南北吃饺子汤圆，一碗热食与团聚仪式始终是跨越海域的共同记忆。",
+              "sourceName": "岁时记",
+              "sourceURL": "https://forecast.weathermap.jp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面｜明日大事・航线・文化速递・小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "以色列新总理艾森科特在佛罗里达会晤美国总统特朗普",
+              "body": "高风险美以首脑会谈登场，聚焦中东安全协调、加沙人道局势及美国对以色列军事外交支持走向。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            },
+            {
+              "title": "日本央行14:00发布核心CPI指标，澳联储公布议息会议纪要",
+              "body": "周二上午 9:30 澳洲联储发布纪要，下午 14:00 日银发布基调通胀指标，为汇率与债券市场定调。",
+              "sourceName": "Gaitame / FXComp",
+              "sourceURL": "https://www.fxcomp-plus.com/parts/marketCalendarToDayWindow.jsp?DAY=20261222"
+            },
+            {
+              "title": "英国公布Q3 GDP改定值（16:00 JST），成欧盘焦点",
+              "body": "数据将直接验证英国经济在 5% 高国债收益率环境下的实际增速韧性。",
+              "sourceName": "FXComp",
+              "sourceURL": "https://www.fxcomp-plus.com/parts/marketCalendarToDayWindow.jsp?DAY=20261222"
+            },
+            {
+              "title": "美国公布12月消费者信心指数；为周三PCE与GDP确报预热",
+              "body": "圣诞假期前夕最后一批关键美方宏观数据，市场警惕低流动性下的汇率波动放大。",
+              "sourceName": "钻石周刊",
+              "sourceURL": "https://zai.diamond.jp/articles/-/501102"
+            },
+            {
+              "title": "东京迎雪后晴暖（11°C），圣诞灯光秀迎来下班错峰观展高峰",
+              "body": "随着气温回升，东京中城、六本木与丸之内夜间赏灯客流预计显著反弹。",
+              "sourceName": "Weathermap",
+              "sourceURL": "https://forecast.weathermap.jp/"
+            },
+            {
+              "title": "上海转小雨回暖（7—12°C），早晚通勤备伞防滑",
+              "body": "较周末寒潮明显回暖但偏湿冷，建议留意高架与机场路段雨天能见度。",
+              "sourceName": "AQICN",
+              "sourceURL": "https://aqicn.org/city/shanghai/hk/"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "中日航线与签证政策今日无重大变动，明日晴暖利好起降准点",
+              "body": "今日上海/天津往返东京/大阪/名古屋/福冈航线及通关政策保持平稳。随着关东雪后转晴、上海仅局部小雨，明日航班运行天气条件整体较昨日显著改善。",
+              "sourceName": "Weathermap",
+              "sourceURL": "https://forecast.weathermap.jp/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "【奈良】奈良国立博物馆：冬日古佛像与法隆寺级国宝常设展",
+              "body": "日本四大国立博物馆之一的奈良国立博物馆，典雅的明治欧风本馆与新馆串联起千年佛教艺术脉络。圣诞周游走奈良公园，静观古佛雕刻与廊下冬阳极具禅意。",
+              "imageURL": "https://www.japan-guide.com/g19/4109_11.jpg",
+              "imageCaption": "奈良国立博物馆本馆外观（Japan Guide）",
+              "sourceName": "Japan Guide",
+              "sourceURL": "https://www.japan-guide.com/e/e4109.html"
+            },
+            {
+              "title": "【苏州】苏州当代美术馆（BIG设计）落成亮相，江南建筑美学新地标",
+              "body": "由国际著名建筑事务所 BIG 打造的苏州当代美术馆临湖而立，金属波浪屋顶致敬传统园林飞檐，与玻璃幕墙水面倒影交织，为江浙沪增添一座极具打卡价值的艺术空间。",
+              "imageURL": "https://images.adsttc.com/media/images/6914/7c83/3682/eb01/7f61/0e6a/newsletter/suzhou-museum-of-contemporary-art-big_7.jpg?1762950343",
+              "imageCaption": "苏州当代美术馆外景（ArchDaily / BIG）",
+              "sourceName": "ArchDaily",
+              "sourceURL": "https://www.archdaily.com/1035969/suzhou-museum-of-contemporary-art-big"
+            },
+            {
+              "title": "【东京】东京中城与丸之内冬季点灯：圣诞周最暖夜游窗口",
+              "body": "东京中城花园打造冰蓝泡泡光柱景观，明日关东回暖至 11°C，下班后顺路漫步六本木或丸之内捕捉冬夜暖光正合适。",
+              "sourceName": "Tokyo Midtown",
+              "sourceURL": "https://www.tokyo-midtown.com/jp/event/xmas/illuminations.html"
+            },
+            {
+              "title": "【书影精选】保罗·麦卡特尼纪录片《Man on the Run》获格莱美提名",
+              "body": "美联社 12 月 21 日报道，聚焦保罗·麦卡特尼离开披头士后音乐新生历程的纪录片《Man on the Run》收获格莱美提名，乐迷岁末必看。",
+              "sourceName": "AP News",
+              "sourceURL": "https://apnews.com/world-news"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "navy",
+          "layout": "single-col",
+          "items": [
+            {
+              "title": "「柚子湯（ゆずゆ）」・仲冬",
+              "body": "日本冬至传统风俗：在温热浴池中投入整颗新鲜香柚。柚子清香象征“融通（ゆうずう）”顺遂，寓意驱散冬寒、来年无病息灾。",
+              "sourceName": "岁时记",
+              "sourceURL": "https://forecast.weathermap.jp/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "冬至夜里，日经站上六万一千四百点，Anthropic 市值冲破两万亿美元，微软甚至把量子加密防线提前了两年。世界跑得越快，越显出冬至本身的可贵：它是全年白昼最短的一天，也是光阴悄悄转身的一天。愿你在热腾腾的饺子、汤圆或一池清香柚子汤里卸下周一的疲惫，安心迎接明日转暖的晨光。"
+      }
+    }
+  ]
+}
