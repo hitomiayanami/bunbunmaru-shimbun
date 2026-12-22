@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-22",
+  "editionTitle": "文々。新聞　2026年12月22日（火）",
+  "countdown": {
+    "nextWeekendDays": 4,
+    "nextWeekendDate": "2026-12-26（土）",
+    "cnWeekdayNote": "周二稳步推进，无调休补班",
+    "jpWeekdayNote": "火曜日，无国民祝日，后天平安夜",
+    "nextCnHoliday": "元旦（2027年1月1日—3日，剩 10 天）",
+    "nextJpHoliday": "元日（2027年1月1日，剩 10 天）"
+  },
+  "summaryRows": [
+    {
+      "label": "汇率参考",
+      "value": "CNY/JPY ≈ 24.08 · USD/JPY 161.50 · USD/CNY 中间价 6.7060"
+    },
+    {
+      "label": "亚洲市场",
+      "value": "日经225 61,013.60 (▼ 0.69%) · 上证 3,603.06 (▼ 0.59%) · 深成 10,621.37 (▼ 1.95%) · KOSPI 5,173.41 (▼ 2.21%)"
+    },
+    {
+      "label": "隔夜美股",
+      "value": "标普500 7,349.16 (▲ 0.66%) · 纳指 25,017.28 (▲ 0.52%) · 道指 49,799.83 (▲ 0.45%)"
+    },
+    {
+      "label": "核心看点",
+      "value": "国家医保局创新药首发定价机制明年1月实施；日本マイナポータル遭非法访问紧急停服；美众院通过半导体出口管制强化案。"
+    }
+  ],
+  "weatherSectionTitle": "六城明日天气与空气质量（2026-12-23 周三 · US EPA AQI）",
+  "weatherCities": [
+    {
+      "city": "上海",
+      "weather": "小雨转阴",
+      "temp": "11°C / 14°C",
+      "rainProb": "60%–70%",
+      "aqi": "预计 65–85（待实测更新）",
+      "aqiLevel": "良（Moderate）",
+      "pollutant": "PM2.5",
+      "warning": "23日新一波冷空气东移降温",
+      "pollen": "低",
+      "advice": "携带雨伞与防风外套，湿冷体感明显；留意京沪/沪宁城际及地铁早晚高峰进出站防滑。"
+    },
+    {
+      "city": "天津",
+      "weather": "多云，北转东北风1–4级",
+      "temp": "-3°C / 6°C",
+      "rainProb": "10%",
+      "aqi": "181（12/22实测参考，23日重污染持续）",
+      "aqiLevel": "不健康（Unhealthy / 重度污染风险）",
+      "pollutant": "PM2.5",
+      "warning": "静稳天气叠加重度污染过程",
+      "pollen": "极低",
+      "advice": "防寒保暖并佩戴 N95/KN95 口罩，减少晨晚户外剧烈运动；关注高速与城际能见度限速提示。"
+    },
+    {
+      "city": "东京",
+      "weather": "晴间多云（夜间局地转弱雨）",
+      "temp": "2°C / 13°C",
+      "rainProb": "20%（深夜升至60%）",
+      "aqi": "预计 35–55",
+      "aqiLevel": "优至良（Good–Moderate）",
+      "pollutant": "PM2.5 / O3",
+      "warning": "无重大预警，空气干燥（午间湿度46%–49%）",
+      "pollen": "低",
+      "advice": "早晚寒凉需羽绒/厚呢外套，午间晴暖适宜晾晒；夜间归家备折叠伞，轨道交通预计正常运行。"
+    },
+    {
+      "city": "大阪",
+      "weather": "晴转阴，夜间小雨",
+      "temp": "6°C / 14°C",
+      "rainProb": "20%–30%（21时后70%–80%）",
+      "aqi": "预计 40–60",
+      "aqiLevel": "优至良（Good–Moderate）",
+      "pollutant": "PM2.5",
+      "warning": "无重大预警",
+      "pollen": "低",
+      "advice": "白天适合出行与观景，晚上21点后外出请带伞；关注JR西日本与大阪地铁夜间雨天晚点信息。"
+    },
+    {
+      "city": "名古屋",
+      "weather": "晴转阴，夜间小雨",
+      "temp": "4°C / 15°C",
+      "rainProb": "0%–20%（21–24时40%–70%）",
+      "aqi": "预计 35–55",
+      "aqiLevel": "优至良（Good–Moderate）",
+      "pollutant": "PM2.5",
+      "warning": "午后偏干（湿度44%），昼夜温差11°C",
+      "pollen": "低",
+      "advice": "洋葱式穿搭应对早晚低温，保湿补水；夜间东海道新干线与名铁线预计正常，但留意雨天低速。"
+    },
+    {
+      "city": "福冈",
+      "weather": "间歇性多云",
+      "temp": "7°C / 14°C",
+      "rainProb": "20%–30%",
+      "aqi": "预计 35–50",
+      "aqiLevel": "优（Good）",
+      "pollutant": "PM2.5",
+      "warning": "无重大预警",
+      "pollen": "低",
+      "advice": "体感在四城中相对温和，仍需防风外套；西铁与九州新干线预计保持正点。"
+    }
+  ],
+  "specialReport": {
+    "title": "冬季点灯季进入高峰：大阪御堂筋与上海滨江跨海同辉",
+    "subtitle": "2026年12月下旬时令特辑 · 无台风/强震预警，聚焦晴暖观灯窗口",
+    "body": "本周关西与关东迎来短暂晴暖窗口，大阪御堂筋及中之岛冬季点灯（Osaka Light Renaissance）进入平安夜前客流高峰；关西地区明日白天晴朗干燥，21时后转小雨，建议观灯旅客尽量安排在日落后至20时前完成核心机位拍摄。华东方面，上海受短波槽与23日新冷空气影响转小雨，滨江及商圈室内展陈成为雨夜优选。跨城出行建议关注夜间降雨带来的轨道客流集中与地面湿滑。",
+    "imageURL": "https://d2mgzmtdeipcjp.cloudfront.net/files/magazine/2026/11/20/17951385656597.jpg",
+    "imageCaption": "大阪御堂筋冬季点灯景观（来源：WAUG）",
+    "sourceURL": "https://www.waug.com/en/magazines/3132"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "title": "第一面",
+      "subtitle": "要闻总览 · 六城气象与特辑",
+      "sections": [
+        {
+          "heading": "编辑导读",
+          "items": [
+            {
+              "title": "本周市场与政策共振",
+              "summary": "周二亚太半导体与科技股普遍承压，日经225止步四连涨，A股三大指数午后集体回调；中国国家医保局明确创新药首发定价机制明年元旦实施，日本则聚焦マイナポータル安全事件与春季加薪延续。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "title": "第二面",
+      "subtitle": "今日中国新闻",
+      "sections": [
+        {
+          "heading": "医药、消费与政策",
+          "items": [
+            {
+              "title": "国家医保局优化创新药首发价格形成机制",
+              "summary": "发布通知实行新上市药品企业自评制度，高价值创新药将享受价格稳定期，将于2027年1月1日起正式实施。",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml"
+            },
+            {
+              "title": "最高法发布跨境消费维权司法解释",
+              "summary": "为消费者依法跨境维权提供程序便利与裁判指引，降低跨国电商与服务纠纷门槛。",
+              "sourceURL": "https://www.yzwb.net/news/txs/202612/t20261222_424714.html"
+            },
+            {
+              "title": "两部门下达36.6亿元救灾冬春资金",
+              "summary": "保障受灾群众安全温暖过冬，重点支持取暖物资与临时生活救助。",
+              "sourceURL": "https://www.yzwb.net/news/txs/202612/t20261222_424714.html"
+            },
+            {
+              "title": "商务部党组扩大会议强调大力提振消费",
+              "summary": "部署扩大内需与文旅商融合新场景，南京新街口等地同步推出国际地标商圈升级规划。",
+              "sourceURL": "https://www.cls.cn/detail/2235855"
+            },
+            {
+              "title": "上海交大新一代光计算芯片研究进展",
+              "summary": "在高速低功耗光子计算架构领域取得突破，为大模型推理提供新硬件路径。",
+              "sourceURL": "https://www.cls.cn/detail/2235855"
+            },
+            {
+              "title": "A股午后集体回调，食品与海南板块逆势走强",
+              "summary": "沪指收报3,603.06点（▼ 0.59%），深成指收报10,621.37点（▼ 1.95%），沪深京三市成交1.44万亿元。",
+              "sourceURL": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkeyxxw1906662.shtml"
+            },
+            {
+              "title": "星舰第16次试飞V3版助推器动态追踪",
+              "summary": "全球商业航天关注新一代重型火箭助推器迭代与回收测试窗口。",
+              "sourceURL": "https://pd.qq.com/g/tengxunima/post/B_2ace296bdced0c001441152202211985130X60"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "title": "第三面",
+      "subtitle": "今日日本新闻",
+      "sections": [
+        {
+          "heading": "信息安全、宏观经济与企业动向",
+          "items": [
+            {
+              "title": "マイナポータル遭非法访问紧急停服",
+              "summary": "部分自治体申请与注册服务暂停，政府相关部门正全面排查是否存在个人信息泄露。",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00192/"
+            },
+            {
+              "title": "三井住友信托银行曝信息泄露风险",
+              "summary": "最多约377万件客户信息存在泄露可能，引发日本金融业对第三方系统安全的高度警惕。",
+              "sourceURL": "https://note.com/clever_otter54/n/n4742eb4f16bc?sub_rt=share_pb"
+            },
+            {
+              "title": "日经225止步四连涨收报61,013.60点",
+              "summary": "较前日下跌425.16日元（▼ 0.69%），爱德万测试与东京电子受美半导体管制担忧拖累，但东证主板约六成个股上涨。",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00317/"
+            },
+            {
+              "title": "大和证券2027年延续5%加薪",
+              "summary": "实现连续第6年大幅调薪，并计划将证券担保贷款上限扩大至10亿日元。",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00192/"
+            },
+            {
+              "title": "内阁府月例经济报告上调企业景况判断",
+              "summary": "大企业制造业短观DI升至27（约35年半高位），但个人消费仍显踏步。",
+              "sourceURL": "https://note.com/clever_otter54/n/n4742eb4f16bc?sub_rt=share_pb"
+            },
+            {
+              "title": "物流新法「適正原価」引发出版与零售关注",
+              "summary": "JPIC理事长近藤敏贵指出分阶段引入新规将带来运费上涨与供应链调整不确定性。",
+              "sourceURL": "https://www.bunkanews.jp/"
+            },
+            {
+              "title": "日本全国迎今冬最强晨间低温之一",
+              "summary": "22日清晨大阪4.3°C、福冈5.0°C、奈良1.5°C均创今冬新低，23日午后短暂回暖后夜间迎降雨。",
+              "sourceURL": "https://weathernews.jp/news/202612/220061/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "title": "第四面",
+      "subtitle": "全球政治、财经科技与明日焦点",
+      "sections": [
+        {
+          "heading": "国际政治与安全",
+          "items": [
+            {
+              "title": "美特使向欧洲就俄乌安全协议施压",
+              "summary": "美方特使库什纳表示欧洲须先与俄罗斯就欧洲新安全框架达成协议，美方才提供对乌安全保障。",
+              "sourceURL": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60424692/%E7%BE%8E%E5%9C%8B%E5%90%91%E6%AD%90%E6%B4%B2%E6%94%A4%E7%89%8C-%E5%BA%AB%E4%BB%80%E7%B4%8D-%E4%B8%8D%E8%88%87%E4%BF%84%E9%81%94%E5%AE%89%E5%85%A8%E5%8D%94%E8%AD%B0%E7%BE%8E%E4%B8%8D%E4%BF%9D%E7%83%8F%E5%85%8B%E8%98%AD"
+            },
+            {
+              "title": "特朗普将会晤以色列新任总理艾森科特",
+              "summary": "双方将于佛罗里达探讨伊朗核问题与加沙停火20点计划落地，聚焦哈马斯解除武装与以军撤出安排。",
+              "sourceURL": "https://www.voachinese.com/a/trump-to-host-talks-with-new-israeli-leader-eisenkot-20261221/8238506.html"
+            },
+            {
+              "title": "美国众议院通过半导体出口管制强化法案",
+              "summary": "进一步收紧对华先进AI芯片与制造设备出口，市场关注后续是否波及日本相关企业。",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00192/"
+            },
+            {
+              "title": "全球地缘风险指数处于高位",
+              "summary": "近期监测显示地缘风险指数仍高于历史均值，多国贸易关税调整与红海周边局势持续牵动供应链。",
+              "sourceURL": "https://geopoliticaleconomist.com/articles/geopolitical-risk-monitor-december-2026"
+            }
+          ]
+        },
+        {
+          "heading": "科技商业与明日日历",
+          "items": [
+            {
+              "title": "SpaceX与马斯克拟向美国儿童赠股",
+              "summary": "无偿向约920万名儿童赠予价值约28亿美元（约4,500亿日元）的SpaceX股份，配合儿童资产形成计划。",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00192/"
+            },
+            {
+              "title": "HONOR Magic9 Pro Max 中东发布",
+              "summary": "联合ARRI推出ARRI LogC3 / Wide Gamut 3（4K 60fps 10-bit），强化移动端专业视频工作流。",
+              "sourceURL": "https://www.finanznachrichten.de/nachrichten-2026-12/70447164-honor-hosts-its-largest-global-imaging-technology-event-in-the-middle-east-and-unveils-the-honor-magic9-pro-max-regionally-008.htm"
+            },
+            {
+              "title": "马来西亚前9个月获批投资同比增长20.7%",
+              "summary": "总计3,504亿林吉特，支撑其前三季度GDP增速达5.6%。",
+              "sourceURL": "https://theedgemalaysia.com/node/830693"
+            },
+            {
+              "title": "明日（12/23）核心财经日程",
+              "summary": "美国将于美东时间08:30公布2026年Q3实际GDP终值（Third Estimate，前次修正值4.3%）及PCE物价数据。",
+              "sourceURL": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "title": "第五面",
+      "subtitle": "近期书影与文化速递（周二轮换）",
+      "sections": [
+        {
+          "heading": "中日双城展馆推荐",
+          "items": [
+            {
+              "title": "九州国立博物馆（福冈·太宰府）",
+              "summary": "流线型玻璃穹顶建筑掩映于太宰府山林之间，以“从亚洲史视角理解日本文化形成”为核心脉络，冬季观展安静舒适，可与太宰府天满宫串联半日人文路线。",
+              "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/19/Southern_face_of_the_Kyushu_National_Museum_in_January_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+              "sourceURL": "https://en.wikipedia.org/wiki/Kyushu_National_Museum"
+            },
+            {
+              "title": "浦东美术馆（上海·陆家嘴）",
+              "summary": "由让·努维尔设计的滨江光影空间，紧邻黄浦江，镜厅与江景落地窗在冬季阴雨夜尤具质感，适合避开寒风慢逛国际现当代艺术特展。",
+              "imageURL": "https://images.adsttc.com/media/images/6128/a9be/f91c/811f/3100/0039/large_jpg/%C2%A9Chen_Hao_AJN_TJAD_TongjiAD_MAP_DSC7344-7348-2.jpg?1630054673",
+              "sourceURL": "https://www.archdaily.com/967555/atelier-jean-nouvels-museum-of-art-pudong-opens-to-the-public"
+            }
+          ]
+        }
+      ],
+      "kigo": "冬至（とうじ）· 一阳来复，短昼将尽，柚汤与暖灯相伴岁末。",
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "冬至刚过，白天终于要一分一秒往回长了。外头风凉、屏幕里的数字起起落落，反倒让人更珍惜那些稳稳当当的小事：一杯热茶、一条准点的末班电车，还有年末终于能安心喘口气的十天倒计时。今天天冷，出门多添一件，顺便记得把伞塞进包里。"
+      }
+    }
+  ]
+}
