@@ -1,14 +1,6 @@
 {
   "date": "2026-12-23",
   "editionTitle": "文々。新聞　2026年12月23日（水）",
-  "countdown": {
-    "nextWeekendDays": 3,
-    "nextWeekendDate": "2026-12-26（土）",
-    "cnWeekdayNote": "周三，距周末仅剩 3 天，本周无调休补班",
-    "jpWeekdayNote": "水曜日，无国民祝日，明日平安夜",
-    "nextCnHoliday": "元旦（2027年1月1日—3日，剩 9 天）",
-    "nextJpHoliday": "元日（2027年1月1日，剩 9 天）"
-  },
   "summaryRows": [
     {
       "label": "汇率参考",
@@ -30,238 +22,294 @@
   "weatherSectionTitle": "六城明日天气与空气质量（2026-12-24 周四 · 平安夜 · US EPA AQI）",
   "weatherCities": [
     {
-      "city": "上海",
-      "weather": "阴，局地不排除有雨",
-      "temp": "6°C / 10°C",
-      "rainProb": "40%–50%",
-      "aqi": "预计 55–75",
-      "aqiLevel": "良（Moderate）",
-      "pollutant": "PM2.5",
-      "warning": "23–25日阴凉持续，26日后转晴",
-      "pollen": "低",
-      "advice": "湿冷明显，建议厚呢/羽绒外套并随身带折叠伞；早晚通勤留意地铁站口地面湿滑。"
+      "name": "上海",
+      "iconTemp": "🌧️ 6°C / 10°C",
+      "meta": "阴，局地不排除有雨 ｜ 降水 40%–50% ｜ EPA AQI 预计 55–75（良（Moderate），PM2.5） ｜ 花粉：低",
+      "advice": "湿冷明显，建议厚呢/羽绒外套并随身带折叠伞；早晚通勤留意地铁站口地面湿滑。",
+      "url": "https://weathernews.com/news/zh-CN/china/2026/12/22/weather-8172/"
     },
     {
-      "city": "天津",
-      "weather": "多云，东北风微弱",
-      "temp": "-6°C / 2°C",
-      "rainProb": "10%",
-      "aqi": "59",
-      "aqiLevel": "良（Moderate）",
-      "pollutant": "PM2.5",
-      "warning": "清晨低温降至-6°C，注意防寒",
-      "pollen": "极低",
-      "advice": "冷空气后扩散条件转好、空气质量回落至良；防风保暖必备围巾手套，高速与城际铁路正常。"
+      "name": "天津",
+      "iconTemp": "⛅ -6°C / 2°C",
+      "meta": "多云，东北风微弱 ｜ 降水 10% ｜ EPA AQI 59（良（Moderate），PM2.5） ｜ 花粉：极低",
+      "advice": "冷空气后扩散条件转好、空气质量回落至良；防风保暖必备围巾手套，高速与城际铁路正常。",
+      "url": "https://www.tianqi.com/tianqi/tianjin/20261224.html?qd=tq30"
     },
     {
-      "city": "东京",
-      "weather": "凌晨弱雨，日间转晴",
-      "temp": "6°C / 16°C",
-      "rainProb": "03–06时 80%–90%，09时后 0%–10%",
-      "aqi": "预计 30–50",
-      "aqiLevel": "优（Good）",
-      "pollutant": "PM2.5",
-      "warning": "今年关东圣诞可能连续第二年逢雨",
-      "pollen": "低",
-      "advice": "早起通勤备伞，白天转晴且升温至16°C适宜平安夜出行；晚间偏凉，轨道交通预计正常运行。"
+      "name": "东京",
+      "iconTemp": "☀️ 6°C / 16°C",
+      "meta": "凌晨弱雨，日间转晴 ｜ 降水 03–06时 80%–90%，09时后 0%–10% ｜ EPA AQI 预计 30–50（优（Good），PM2.5） ｜ 花粉：低",
+      "advice": "早起通勤备伞，白天转晴且升温至16°C适宜平安夜出行；晚间偏凉，轨道交通预计正常运行。",
+      "url": "https://tenki.jp/forecast/3/16/4410/13117/1hour.html"
     },
     {
-      "city": "大阪",
-      "weather": "晴间短暂阵雨",
-      "temp": "9°C / 15°C",
-      "rainProb": "03时30%，日间10%–20%",
-      "aqi": "预计 35–55",
-      "aqiLevel": "优至良（Good–Moderate）",
-      "pollutant": "PM2.5",
-      "warning": "无重大预警，25日将再转阴雨",
-      "pollen": "低",
-      "advice": "平安夜白天温和晴朗，适合御堂筋与中之岛晚间散步观灯；夜间气温降至10°C左右需防风外套。"
+      "name": "大阪",
+      "iconTemp": "🌦️ 9°C / 15°C",
+      "meta": "晴间短暂阵雨 ｜ 降水 03时30%，日间10%–20% ｜ EPA AQI 预计 35–55（优至良（Good–Moderate），PM2.5） ｜ 花粉：低",
+      "advice": "平安夜白天温和晴朗，适合御堂筋与中之岛晚间散步观灯；夜间气温降至10°C左右需防风外套。",
+      "url": "https://tenki.jp/forecast/6/30/6200/27100/"
     },
     {
-      "city": "名古屋",
-      "weather": "凌晨弱雨，日间转晴",
-      "temp": "6°C / 15°C",
-      "rainProb": "凌晨80%，午后10%–20%",
-      "aqi": "预计 35–50",
-      "aqiLevel": "优（Good）",
-      "pollutant": "PM2.5",
-      "warning": "无重大预警",
-      "pollen": "低",
-      "advice": "晨间留意路面湿滑，午后适宜户外活动；东海道新干线与名铁线预计正点。"
+      "name": "名古屋",
+      "iconTemp": "🌦️ 6°C / 15°C",
+      "meta": "凌晨弱雨，日间转晴 ｜ 降水 凌晨80%，午后10%–20% ｜ EPA AQI 预计 35–50（优（Good），PM2.5） ｜ 花粉：低",
+      "advice": "晨间留意路面湿滑，午后适宜户外活动；东海道新干线与名铁线预计正点。",
+      "url": "https://tenki.jp/forecast/5/26/5110/23100/1hour.html"
     },
     {
-      "city": "福冈",
-      "weather": "晴转多云，深夜局地小雨",
-      "temp": "8°C / 16°C",
-      "rainProb": "日间20%–30%，24时升至70%",
-      "aqi": "预计 30–45",
-      "aqiLevel": "优（Good）",
-      "pollutant": "PM2.5",
-      "warning": "无重大预警",
-      "pollen": "低",
-      "advice": "白天气温舒适温和，深夜归家需带伞；九州新干线与西铁线预计正常运行。"
+      "name": "福冈",
+      "iconTemp": "⛅ 8°C / 16°C",
+      "meta": "晴转多云，深夜局地小雨 ｜ 降水 日间20%–30%，24时升至70% ｜ EPA AQI 预计 30–45（优（Good），PM2.5） ｜ 花粉：低",
+      "advice": "白天气温舒适温和，深夜归家需带伞；九州新干线与西铁线预计正常运行。",
+      "url": "https://tenki.jp/forecast/9/43/8210/40130/1hour.html"
     }
   ],
   "specialReport": {
     "title": "平安夜点灯窗口期：东京丸之内晴暖返场，关东连续两年迎雨圣诞提醒",
-    "subtitle": "2026年12月23日时令特辑 · 无台风/强震预警，聚焦圣诞出行与跨海气象联动",
     "body": "气象预报显示，今年东京等地在24日凌晨至25日受锋面影响出现降雨，可能迎来连续第二年“雨夜圣诞”。不过明日（24日）平安夜白天，东京、大阪与名古屋雨止转晴，最高气温回升至15°C—16°C，是年内少有的温暖观灯窗口。东京丸之内仲通的香槟金冬季点灯与大阪御堂筋晚间街景均适合趁晴完成拍摄。华东上海明后两天阴凉偶有小雨，建议优先选择室内美术馆或商圈暖光展陈。",
     "imageURL": "https://www.gotokyo.org/en/spot/ev002/images/ev002_main_gd10143.webp",
     "imageCaption": "东京丸之内冬季香槟金点灯街景（来源：Tokyo Official Travel Guide）",
-    "sourceURL": "https://www.gotokyo.org/en/spot/ev002/index.html"
+    "sources": [
+      {
+        "label": "Tokyo Travel",
+        "name": "Tokyo Travel",
+        "url": "https://www.gotokyo.org/en/spot/ev002/index.html"
+      }
+    ]
   },
   "pages": [
     {
-      "page": 1,
-      "title": "第一面",
-      "subtitle": "要闻总览 · 六城气象与特辑",
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "2026年12月23日（水） 第一面",
       "sections": [
         {
-          "heading": "编辑导读",
+          "title": "编辑导读",
+          "theme": "navy",
+          "layout": "single",
           "items": [
             {
               "title": "圣诞前夕：半导体分化与债市高压",
-              "summary": "日经225今日再跌816日元失守61,000关口，A股银行与保险护盘仍难挽三大指数收跌；但特朗普对芯片出口限制松口提振韩股KOSPI反弹近1%。同时10年期美债收益率升破5%、布油突破90美元，宏观通胀担忧再度升温。"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "title": "第二面",
-      "subtitle": "今日中国新闻",
-      "sections": [
-        {
-          "heading": "医药新政、市场与民生",
-          "items": [
-            {
-              "title": "创新药首发价格将享3至6年稳定期",
-              "summary": "央视《新闻1+1》解读国家医保局新规：新上市药品实行“一省办理、全国通行”，2027年1月1日起正式实施，北京、上海、江苏、浙江等10省市成为首批受理单位。",
-              "sourceURL": "https://news.cctv.cn/2026/12/23/ARTIWugnxrxBlOLkKeJTFQAO261223.shtml"
-            },
-            {
-              "title": "A股三大指数集体收跌，银行保险逆势扛旗",
-              "summary": "上证综指收报3,578.63点（▼ 0.68%），深证成指收报10,437.29点（▼ 1.73%），科创50跌2.67%，两市约1.31万亿元成交，仅约600只个股飘红。",
-              "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26122300515"
-            },
-            {
-              "title": "人民日报聚焦五年规划落实与高质量发展",
-              "summary": "刊发社评强调迎接香港回归30周年新气象，持续推动粤港澳大湾区融合与内需扩大。",
-              "sourceURL": "http://politics.people.com.cn/n1/2026/1223/c1001-40856086.html"
-            },
-            {
-              "title": "冷空气南下，华东24–25日阴凉偶雨",
-              "summary": "Weathernews预报上海本周三至周五白天最高8°C—10°C，26日周末起重新放晴。",
-              "sourceURL": "https://weathernews.com/news/zh-CN/china/2026/12/22/weather-8172/"
-            },
-            {
-              "title": "中方回应美方AI芯片管制，网络安全概念受关注",
-              "summary": "国内市场对自主可控算力与网络信息安全产业链配置热情升温。",
-              "sourceURL": "https://cn.investing.com/news/stock-market-news/article-3723452"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": 3,
-      "title": "第三面",
-      "subtitle": "今日日本新闻",
-      "sections": [
-        {
-          "heading": "社会、安全与经济动向",
-          "items": [
-            {
-              "title": "上皇陛下迎来93岁生日",
-              "summary": "NHK晨间新闻报道上皇93岁寿辰相关日程与皇室近况，各界送上祝福。",
-              "sourceURL": "https://datazoo.jp/tv/NHK%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9+%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E6%97%A5%E6%9C%AC/1913981"
-            },
-            {
-              "title": "能登半岛灾区人口流失严峻，珠洲减少率达34%",
-              "summary": "重建成本飙升导致年轻家庭外迁轮岛与珠洲，部分学校面临新生归零的严峻教育课题。",
-              "sourceURL": "https://www.yomiuri.co.jp/national/20261223-GYT1T00004/"
-            },
-            {
-              "title": "日本政府拟借Physical AI推进福岛废炉",
-              "summary": "计划明年夏前制定新政策集，利用AI自主控制机器人参与2051年目标废炉工程，并培育当地AI人才。",
-              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00446/"
-            },
-            {
-              "title": "日经225续跌816日元收报60,196点",
-              "summary": "受隔夜美股回调与半导体卖压拖累，指数两日累计跌去逾1,240日元，逼近60,000点心理关口。",
-              "sourceURL": "https://s.kabutan.jp/news/n202612231030/"
-            },
-            {
-              "title": "防卫费5年拟调整至60兆日元台半ば",
-              "summary": "围绕2027—2031年度新安保3文件改定，日本政府将AI、无人机与太空防卫纳入重点投向，目标2031年度达GDP约3%。",
-              "sourceURL": "https://www.yomiuri.co.jp/politics/20261211-GYT1T00017/"
-            },
-            {
-              "title": "美元兑日元持稳161.74高位",
-              "summary": "盘中一度回落至161.36后企稳，日本央行底层通胀升温与美债5%收益率形成拉锯。",
-              "sourceURL": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261223/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "title": "第四面",
-      "subtitle": "全球政治、财经与明日焦点",
-      "sections": [
-        {
-          "heading": "国际宏观与科技博弈",
-          "items": [
-            {
-              "title": "特朗普对华芯片管制表态松动提振韩股反弹",
-              "summary": "节前清淡交投中，市场捕捉到暂缓迹象，韩国KOSPI收涨0.97%报5,223.44点，结束前一日大跌。",
-              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
-            },
-            {
-              "title": "霍尔木兹海峡油轮遇袭推高布伦特原油至90美元上方",
-              "summary": "中东能源航道风险叠加美10年期国债收益率升至5.01%—5.02%，再次考验全球通胀韧性。",
-              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
-            },
-            {
-              "title": "现货黄金围绕3,602美元震荡，白银报41.19美元",
-              "summary": "高美债收益率压制无息资产反弹空间，市场紧盯即将公布的美国11月核心PCE与耐用品订单。",
-              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
-            },
-            {
-              "title": "明日（12/24）核心日程：日本央行植田和男总裁讲话",
-              "summary": "北京时间09:05（01:05 UTC）发表讲话，同日日本还将公布SPPI服务业生产者物价指数（预期4.0%），德国与新西兰银行假期休市，美国公布初请失业金人数（预期19万）。",
-              "sourceURL": "https://fxnx.com/en/blog/economic-calendar-thursday-24-december-2026-jpy-boj-gov-ueda"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "title": "第五面",
-      "subtitle": "近期书影与文化速递（周三轮换）",
-      "sections": [
-        {
-          "heading": "中日双城展馆精选",
-          "items": [
-            {
-              "title": "奈良国立博物馆（奈良公园）",
-              "summary": "明治时期西洋式红白本馆与现代地下展厅相连，以佛教美术与东亚丝路文物著称，冬季午后阳光洒在奈良公园草坪与古木之间，观展氛围尤为宁静。",
-              "imageURL": "https://www.narahaku.go.jp/english/wp-content/themes/narahaku-wp_theme_english/assets/img/top/pc_main-img01.webp",
-              "sourceURL": "https://www.narahaku.go.jp/english/"
-            },
-            {
-              "title": "苏州博物馆本馆（贝聿铭设计）",
-              "summary": "粉墙黛瓦与几何采光顶构筑出极简江南山水意境，水庭倒影与片石假山在冬日阴晴光线下层次分明，适合串联平江路与园林慢行一日游。",
-              "imageURL": "https://images.adsttc.com/media/images/5af4/1ae4/f197/cca6/de00/027f/newsletter/DSC05275.jpg?1525947099",
-              "sourceURL": "https://www.archdaily.com/894202/ad-classics-suzhou-museum-im-pei-plus-pei-partnership-architects"
+              "body": "日经225今日再跌816日元失守61,000关口，A股银行与保险护盘仍难挽三大指数收跌；但特朗普对芯片出口限制松口提振韩股KOSPI反弹近1%。同时10年期美债收益率升破5%、布油突破90美元，宏观通胀担忧再度升温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
             }
           ]
         }
       ],
-      "kigo": "聖夜（せいや）· 十二月下旬街头暖灯与寒星并存，雨停后的石板路映出金黄倒影。",
+      "xiaoyan": null
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "2026年12月23日（水） 第二面",
+      "sections": [
+        {
+          "title": "医药新政、市场与民生",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "创新药首发价格将享3至6年稳定期",
+              "body": "央视《新闻1+1》解读国家医保局新规：新上市药品实行“一省办理、全国通行”，2027年1月1日起正式实施，北京、上海、江苏、浙江等10省市成为首批受理单位。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "央视新闻",
+              "sourceURL": "https://news.cctv.cn/2026/12/23/ARTIWugnxrxBlOLkKeJTFQAO261223.shtml"
+            },
+            {
+              "title": "A股三大指数集体收跌，银行保险逆势扛旗",
+              "body": "上证综指收报3,578.63点（▼ 0.68%），深证成指收报10,437.29点（▼ 1.73%），科创50跌2.67%，两市约1.31万亿元成交，仅约600只个股飘红。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "群益期货",
+              "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26122300515"
+            },
+            {
+              "title": "人民日报聚焦五年规划落实与高质量发展",
+              "body": "刊发社评强调迎接香港回归30周年新气象，持续推动粤港澳大湾区融合与内需扩大。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "人民网",
+              "sourceURL": "http://politics.people.com.cn/n1/2026/1223/c1001-40856086.html"
+            },
+            {
+              "title": "冷空气南下，华东24–25日阴凉偶雨",
+              "body": "Weathernews预报上海本周三至周五白天最高8°C—10°C，26日周末起重新放晴。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-CN/china/2026/12/22/weather-8172/"
+            },
+            {
+              "title": "中方回应美方AI芯片管制，网络安全概念受关注",
+              "body": "国内市场对自主可控算力与网络信息安全产业链配置热情升温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Investing.com",
+              "sourceURL": "https://cn.investing.com/news/stock-market-news/article-3723452"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "2026年12月23日（水） 第三面",
+      "sections": [
+        {
+          "title": "社会、安全与经济动向",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "上皇陛下迎来93岁生日",
+              "body": "NHK晨间新闻报道上皇93岁寿辰相关日程与皇室近况，各界送上祝福。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NHK早间新闻",
+              "sourceURL": "https://datazoo.jp/tv/NHK%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9+%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E6%97%A5%E6%9C%AC/1913981"
+            },
+            {
+              "title": "能登半岛灾区人口流失严峻，珠洲减少率达34%",
+              "body": "重建成本飙升导致年轻家庭外迁轮岛与珠洲，部分学校面临新生归零的严峻教育课题。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "読売新聞",
+              "sourceURL": "https://www.yomiuri.co.jp/national/20261223-GYT1T00004/"
+            },
+            {
+              "title": "日本政府拟借Physical AI推进福岛废炉",
+              "body": "计划明年夏前制定新政策集，利用AI自主控制机器人参与2051年目标废炉工程，并培育当地AI人才。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "読売新聞",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00446/"
+            },
+            {
+              "title": "日经225续跌816日元收报60,196点",
+              "body": "受隔夜美股回调与半导体卖压拖累，指数两日累计跌去逾1,240日元，逼近60,000点心理关口。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "株探",
+              "sourceURL": "https://s.kabutan.jp/news/n202612231030/"
+            },
+            {
+              "title": "防卫费5年拟调整至60兆日元台半ば",
+              "body": "围绕2027—2031年度新安保3文件改定，日本政府将AI、无人机与太空防卫纳入重点投向，目标2031年度达GDP约3%。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "読売新聞",
+              "sourceURL": "https://www.yomiuri.co.jp/politics/20261211-GYT1T00017/"
+            },
+            {
+              "title": "美元兑日元持稳161.74高位",
+              "body": "盘中一度回落至161.36后企稳，日本央行底层通胀升温与美债5%收益率形成拉锯。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "OANDA",
+              "sourceURL": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261223/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "2026年12月23日（水） 第四面",
+      "sections": [
+        {
+          "title": "国际宏观与科技博弈",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特朗普对华芯片管制表态松动提振韩股反弹",
+              "body": "节前清淡交投中，市场捕捉到暂缓迹象，韩国KOSPI收涨0.97%报5,223.44点，结束前一日大跌。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Samuel & Co",
+              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
+            },
+            {
+              "title": "霍尔木兹海峡油轮遇袭推高布伦特原油至90美元上方",
+              "body": "中东能源航道风险叠加美10年期国债收益率升至5.01%—5.02%，再次考验全球通胀韧性。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Samuel & Co",
+              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
+            },
+            {
+              "title": "现货黄金围绕3,602美元震荡，白银报41.19美元",
+              "body": "高美债收益率压制无息资产反弹空间，市场紧盯即将公布的美国11月核心PCE与耐用品订单。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Samuel & Co",
+              "sourceURL": "https://www.samuelandcotrading.com/morning-market-brief-23-december-2026-trump-chip-curbs-us-pce-test/"
+            },
+            {
+              "title": "明日（12/24）核心日程：日本央行植田和男总裁讲话",
+              "body": "北京时间09:05（01:05 UTC）发表讲话，同日日本还将公布SPPI服务业生产者物价指数（预期4.0%），德国与新西兰银行假期休市，美国公布初请失业金人数（预期19万）。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FXNX",
+              "sourceURL": "https://fxnx.com/en/blog/economic-calendar-thursday-24-december-2026-jpy-boj-gov-ueda"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "2026年12月23日（水） 第五面",
+      "sections": [
+        {
+          "title": "中日双城展馆精选",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "奈良国立博物馆（奈良公园）",
+              "body": "明治时期西洋式红白本馆与现代地下展厅相连，以佛教美术与东亚丝路文物著称，冬季午后阳光洒在奈良公园草坪与古木之间，观展氛围尤为宁静。",
+              "imageURL": "https://www.narahaku.go.jp/english/wp-content/themes/narahaku-wp_theme_english/assets/img/top/pc_main-img01.webp",
+              "imageCaption": null,
+              "sourceName": "奈良国立博物馆",
+              "sourceURL": "https://www.narahaku.go.jp/english/"
+            },
+            {
+              "title": "苏州博物馆本馆（贝聿铭设计）",
+              "body": "粉墙黛瓦与几何采光顶构筑出极简江南山水意境，水庭倒影与片石假山在冬日阴晴光线下层次分明，适合串联平江路与园林慢行一日游。",
+              "imageURL": "https://images.adsttc.com/media/images/5af4/1ae4/f197/cca6/de00/027f/newsletter/DSC05275.jpg?1525947099",
+              "imageCaption": null,
+              "sourceName": "ArchDaily",
+              "sourceURL": "https://www.archdaily.com/894202/ad-classics-suzhou-museum-im-pei-plus-pei-partnership-architects"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "当季季语",
+              "body": "聖夜（せいや）· 十二月下旬街头暖灯与寒星并存，雨停后的石板路映出金黄倒影。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
+            }
+          ]
+        }
+      ],
       "xiaoyan": {
         "title": "文々。小言",
         "body": "圣诞前夜的气氛已经悄然漫上街头。日经退守六万点、美债收益率重回五厘，远处的油轮与关税风声总让人心里发紧；好在明日白天雨歇天晴，东京与大阪都将迎来难得的十五度暖阳。忙了一整年，不妨在回程路上买杯热可可，给年底留一点松弛的余地。"
