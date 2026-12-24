@@ -27,42 +27,42 @@
   "weatherCities": [
     {
       "name": "上海",
-      "iconTemp": "🌤 晴到多云 · 最高11°C（次晨约5°C）",
+      "iconTemp": "晴到多云 · 最高11°C",
       "meta": "降水概率低 · 冬季花粉极低 · 空气良（参考华东冬日基准）",
       "advice": "早晚偏冷，建议羽绒内胆或厚呢外套配围巾；白天光照柔和适合午间出行，空气干燥注意补水润肤。地铁与沪杭/京沪高铁运行预计平稳。",
       "url": "https://m.sh.bendibao.com/news/235882.html"
     },
     {
       "name": "天津",
-      "iconTemp": "🌬 阴转晴 · -9°C / -2°C",
+      "iconTemp": "阴转晴 · -9°C/-2°C",
       "meta": "北风4–5级转3–4级 · 当前PM2.5 105 µg/m³（US AQI≈177 不健康，冷空气将逐步吹散）",
       "advice": "强风寒效应明显，务必加穿防风长羽绒服、手套与耳罩；午前仍偏灰霾建议佩戴KN95口罩，午后北风增强后能见度转好。京津城际关注瞬时阵风提示。",
       "url": "https://www.weather.com.cn/weather/101030100.shtml"
     },
     {
       "name": "东京",
-      "iconTemp": "🌧 阴转雨 · 约10–14°C转冷（26日骤降至7°C）",
+      "iconTemp": "阴转雨 · 10–14°C",
       "meta": "降水概率 60% · 冬季花粉极低 · 太平洋侧空气良",
       "advice": "圣诞节锋面过境，外出必带折叠伞或防水风衣；傍晚起冷空气南下气温明显跳水，26日关东平地亦存降雪可能。JR东日本与首都圈私铁留意夜间湿滑延误。",
       "url": "https://japan.co.jp/weather-2026-12-24.html"
     },
     {
       "name": "大阪",
-      "iconTemp": "🌧 阴有雨 · 较24日(16°C)显著转凉",
+      "iconTemp": "阴有雨 · 较24日转凉",
       "meta": "降水概率 70% · 冬季花粉极低 · 关西空气良",
       "advice": "湿冷感突出，建议防雨外套叠加保暖抓绒，防滑靴出行。圣诞夜外出拍摄灯饰注意保护相机免受雨水浸湿；JR西日本与大阪地铁高峰时段客流密集。",
       "url": "https://japan.co.jp/weather-2026-12-24.html"
     },
     {
       "name": "名古屋",
-      "iconTemp": "🌦 阴有时有雨 · 1°C / 7°C",
+      "iconTemp": "阴有雨 · 1°C/7°C",
       "meta": "降水概率 60%（JMA信頼度B）· 冬季花粉极低",
       "advice": "全天湿冷，晨间仅1°C，内搭发热打底与厚羽绒为宜，随身备雨具。东海道新干线名古屋段25日夜间至26日需留意寒潮降雪引发的临时限速提示。",
       "url": "https://www.jma.go.jp/bosai/forecast/"
     },
     {
       "name": "福冈",
-      "iconTemp": "🌧 阴有雨 · 转湿冷（26日最高仅6°C）",
+      "iconTemp": "阴有雨 · 湿冷转寒",
       "meta": "降水概率 70% · 冬季花粉极低 · 九州北部转寒",
       "advice": "冬型气压配置逐步增强，海风湿冷刺骨，请防雨防风并做好颈部保暖。九州新干线与福冈地铁运行关注大风预警，跨海航班起降或现小幅顺延。",
       "url": "https://japan.co.jp/weather-2026-12-24.html"
@@ -95,74 +95,74 @@
     {
       "id": "p1",
       "tabLabel": "第一面",
-      "fullLabel": "第一面・头版与中华要闻",
+      "fullLabel": "2026年12月24日（木） 第一面",
       "sections": [
         {
-          "title": "中国要闻",
-          "theme": "china",
-          "layout": "double",
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
           "items": [
             {
               "title": "中央企业资产总额历史性突破100万亿元",
               "body": "国务院国资委最新披露，截至目前中央企业资产总额首次突破100万亿元大关。今年1—11月，央企累计投入研发经费8,935.5亿元（同比增长0.6%），其中基础研究投入823.2亿元（同比增长6.5%），完成战略性新兴产业投资1.9万亿元，高质量发展底盘进一步夯实。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "央视新闻",
               "sourceURL": "https://news.cctv.com/2026/12/24/ARTI5aTkd5gBiDylDCrB8Utd261224.shtml"
             },
             {
               "title": "国家医保局：今年1—11月460种谈判药基金支付1,321亿元",
               "body": "国新办12月24日吹风会介绍，今年前11个月协议期内460种谈判药医保基金支付达1,321亿元，同比增长21%，报销惠及2.5亿人次，覆盖全国34万家定点医药机构。去年新增的105个品种已在5.5万家机构配备（较年初增长5倍），自2018年以来累计为患者减负1.4万亿元。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "中国新闻网",
               "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-24/10754114.shtml"
             },
             {
               "title": "央企总部疏解加速：4家集团总部及450余户企业进驻雄安",
               "body": "伴随京津冀协同发展纵深推进，目前已有4家央企集团总部及450余户各级子企业正式进驻雄安新区。新兴产业研发与区域供应链布局正围绕雄安形成新集聚点，带动人才与高端服务资源加快导入。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "央视新闻",
               "sourceURL": "https://news.cctv.com/2026/12/24/ARTI5aTkd5gBiDylDCrB8Utd261224.shtml"
             },
             {
               "title": "商务部回应美国出口管制新动向：警告将采取必要反制",
               "body": "针对美国国会最新通过的出口管制现代化立法及潜在技术限制，中方12月24日明确表态警告，若美方执意推进新一轮单边科技封锁，中方将采取相应反制措施维护产业链安全与正当权益，同时肯定双边继续保持经贸磋商渠道的重要性。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "The Edge / Bloomberg",
               "sourceURL": "https://theedgemalaysia.com/node/830955"
             },
             {
               "title": "A股圣诞前夕温和收红，科创50涨1.35%领跑",
               "body": "12月24日A股全天震荡偏强，上证指数收报3,583.72点（▲ 0.14%），深证成指收报10,478.06点（▲ 0.39%），创业板指涨0.48%，科创50劲升1.35%。特钢、汽车零部件、医疗服务与自动化设备板块涨幅居前。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "群益期货财经",
               "sourceURL": "https://www.capitalfutures.com.tw/zh-tw/Financial/BreakingNewsArticle?ContentId=C26122400490"
             },
             {
               "title": "光模块与AI算力股交投活跃，55股早盘涨停",
               "body": "盘面资金聚焦AI硬件与高端制造主线，中际旭创、新易盛及寒武纪位居两市成交额前列，市场情绪在年终机构调仓期保持韧性，午间已有55只个股封板涨停，结构性机会向业绩确定性标的集中。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "21世纪经济报道",
               "sourceURL": "https://m.21jingji.com/article/20261224/herald/e064cb0c27c12cce625c5e2a850f4299.html"
             },
             {
               "title": "上海岁末消费季与元旦出行预热，气温微升利好户外",
               "body": "伴随晴到多云天气回归，上海12月25日最高气温回升至11°C，豫园、外滩及静安商圈岁末市集客流持续攀升。交通部门提醒元旦前一周商圈晚高峰停车趋紧，建议市民优先选择轨交绿色出行。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "上海本地宝",
               "sourceURL": "https://m.sh.bendibao.com/news/235882.html"
             },
             {
               "title": "天津强冷空气接踵而至，供暖与防风保供进入戒备",
               "body": "受西伯利亚寒潮前锋影响，天津12月25日北风增强至4—5级，最低气温降至-9°C、26日进一步下探至-10°C。市政供热与电力部门启动低温应急巡检，气象台提醒市民做好管道防冻并谨防高空坠物。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "中国天气网",
               "sourceURL": "https://www.weather.com.cn/weather/101030100.shtml"
             }
@@ -174,129 +174,129 @@
     {
       "id": "p2",
       "tabLabel": "第二面",
-      "fullLabel": "第二面・日本与国际政治",
+      "fullLabel": "2026年12月24日（木） 第二面",
       "sections": [
         {
-          "title": "日本要闻",
-          "theme": "japan",
-          "layout": "double",
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
           "items": [
             {
               "title": "日银总裁植田和男经团连演讲：AI拉动半导体涨价成物价上行压力",
               "body": "日本银行总裁植田和男12月24日在经团连发表题为“AI与日本经济”的演讲，指出全球生成式AI基建热潮推高半导体价格，正通过耐久消费品渠道形成日本国内新的物价上行压力，日银将密切追踪成本传导节奏。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00164/"
             },
             {
               "title": "众议院定数削减31席法案成立，各大全国纸社论激烈交锋",
               "body": "围绕日本众议院议席定数削减31席法案正式成立，12月24日各大全国纸集中刊发社论。朝日新闻与每日新闻批评审议过程存在“强权政治”并担忧损害国会代表性；日本经济新闻则侧重呼吁完善公平选举规则。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "社説まとめ",
               "sourceURL": "https://shasetsu.jp/2026/20261224/"
             },
             {
               "title": "日经225止步两连跌，收盘站稳60,615点",
               "body": "受美股反弹与美中贸易战停火延长消息提振，东京股市12月24日低开高走，盘中一度拉升超800日元，最终收于60,615.39点（▲ 418.76日元 / ▲ 0.70%），半导体设备与出口股表现稳健。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00171/"
             },
             {
               "title": "黄瓜单根卖至380日元，蔬菜店主惊呼“近半世纪最高价”",
               "body": "受今秋以来异常气候与产区减产叠加年底餐饮需求旺盛影响，东京部分零售蔬果店一根黄瓜售价飙升至380日元。店主坦言此为从业近半世纪罕见高价，家庭年终采购菜篮子成本明显上升。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00171/"
             },
             {
               "title": "年末年始寒潮来袭，气象厅警示26日关东平地或现降雪",
               "body": "受25日锋面过境及26日起冬型气压配置急速强化影响，北海道与日本海侧将出现强降雪，札幌26日最低气温预计跌至-15°C；太平洋侧东京最高气温将由14–15°C骤降至7°C，平地亦需留意雨夹雪风险。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "日本天气汇总",
               "sourceURL": "https://japan.co.jp/weather-2026-12-24.html"
             },
             {
               "title": "日元汇率徘徊161.92关口，年终进口与出境成本承压",
               "body": "外汇市场上美元兑日元12月24日交投于161.73—161.94窄幅区间，最新报161.9250；交叉汇率CNY/JPY约24.15。高企的汇率继续支撑访日游客消费，但也对日本国内食品与能源进口价形成持续考验。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "综合外汇报价",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00164/"
             },
             {
               "title": "日本全国圣诞市集12月25日迎集中收官",
               "body": "东京新丰洲、芝公园、六本木Hills、横滨红砖仓库及札幌大通公园等地人气圣诞市集将于12月25日同步落下帷幕，不少会场推出20周年限定热红酒杯与岁末音乐演出，随后快速转入新年灯饰布置。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Tokyo Art Sphere",
               "sourceURL": "https://www.tokyoartsphere.com/zh-hant/article/christmas-markets-japan-2026"
             },
             {
               "title": "岁末归省高峰启动，东日本与西日本铁路呼吁错峰",
               "body": "随着12月25日周五收官工作日临近，日本各大企业陆续进入年末年始连休。JR各社预计26日起新干线指定席迎来首波返乡客流，受雨雪预警影响，呼吁旅客提前预留换乘与车站候车时间。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "日本天气与交通",
               "sourceURL": "https://ja.nativecamp.net/zh-tw/blog/20261224_nenmatsu_nenshi_weather_forecast_japanese/"
             }
           ]
         },
         {
-          "title": "国际政治",
-          "theme": "world",
-          "layout": "double",
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
           "items": [
             {
               "title": "美中同意将贸易战停火再延长6个月，涵盖稀土管制暂停",
               "body": "共同社12月24日报道，美中双方已同意将原定2027年1月10日到期的贸易战停火安排再延长6个月，覆盖中国暂停实施新的稀土出口管制举措，为全球供应链与年终市场提供了阶段性缓冲。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "共同社",
               "sourceURL": "https://english.kyodonews.net/articles/-/95447"
             },
             {
               "title": "美国参众两院全票通过《2026年出口管制现代化法案》",
               "body": "与白宫达成停火延期形成微妙对比，美国国会参众两院全票表决通过《2026年出口管制现代化法案》，票数足以在总统否决情况下实现推翻，预示2027年华盛顿对华高端科技出口审查框架将趋于制度化与刚性化。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "共同社",
               "sourceURL": "https://english.kyodonews.net/articles/-/95447"
             },
             {
               "title": "特朗普接受《华尔街日报》专访：担忧法案打击芯片业与农户",
               "body": "特朗普在接受《华尔街日报》采访时对国会全票立法表达保留，直言过于激进的技术管制可能削弱美国半导体企业竞争力、扰动美股走势，并在贸易摩擦外溢下波及美国中西部农场出口利益。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "The Edge / Bloomberg",
               "sourceURL": "https://theedgemalaysia.com/node/830955"
             },
             {
               "title": "韩国机构单日净买入1.78万亿韩元托举股市",
               "body": "在美中贸易停火延长及科技股走强背景下，韩国KOSPI指数12月24日连涨两日，机构投资者单日大举净买入1.7874万亿韩元，IT服务板块领涨3.04%；市场同时警惕新年国际政策不确定性。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "每日经济",
               "sourceURL": "https://www.mk.co.kr/cn/stock/12242371"
             },
             {
               "title": "全球多国进入圣诞假期窗口，欧美外交与立法暂转低速",
               "body": "伴随12月24日平安夜到来，欧美主要政府机构与议会进入年底休会模式，美股将于24日提前收市、25日全天休市；市场焦点转向2027年1月新一轮财报季与跨国贸易磋商排期。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "LA Times",
               "sourceURL": "https://www.latimes.com/world-nation/story/2026-12-23/us-stocks-rise-in-their-last-full-day-of-trading-for-week"
             },
             {
               "title": "国际社会高度关注关键矿产与AI算力供应链博弈",
               "body": "围绕稀土出口许可节奏与先进制程芯片配额，亚太与欧洲制造企业纷纷在年终更新2027年供应链风险预案，多元化采购与区域库存前置成为跨国财报电话会上的高频议题。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "共同社",
               "sourceURL": "https://english.kyodonews.net/articles/-/95447"
             }
@@ -308,113 +308,113 @@
     {
       "id": "p3",
       "tabLabel": "第三面",
-      "fullLabel": "第三面・全球经济与科技",
+      "fullLabel": "2026年12月24日（木） 第三面",
       "sections": [
         {
-          "title": "全球经济",
-          "theme": "econ",
-          "layout": "double",
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
           "items": [
             {
               "title": "美股三大指数圣诞周全线收高，道指重返50,000点上方",
               "body": "12月23日美股最后一个完整交易日，标普500收于7,378点（▲ 0.82%），纳斯达克综合指数收报25,028.96点（▲ 1.14%），道琼斯工业平均指数大涨303.18点收报50,087.62点（▲ 0.61%），全年累计涨幅保持稳健。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "FXNX / AP",
               "sourceURL": "https://fxnx.com/en/analysis/us30-2026-12-23"
             },
             {
               "title": "传SpaceX洽谈巨额芯片订单，英伟达引领半导体板块大涨",
               "body": "市场消息称SpaceX正推动规模高达2,500亿美元的芯片采购计划，推动英伟达12月23日强劲反弹，AMD收于487.62美元（▲ 2.52%）、博通收于399.65美元（▲ 2.75%），数据中心加速卡与网络互连全线活跃。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Nasdaq",
               "sourceURL": "https://www.nasdaq.com/articles/stock-market-today-dec-23-nvidia-rises-reports-250-billion-spacex-chip-order"
             },
             {
               "title": "VIX恐慌指数回落至16.4，年终风险偏好显著修复",
               "body": "随着美中贸易停火延期6个月落地，美股市场波动率指数（VIX）回落约5%至16.4附近，成长股与小盘股罗素2000（▲ 0.5%至2,688.78点）同步走强，展现典型的年底“圣诞行情”特征。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "TheStreet / AP",
               "sourceURL": "https://pro.thestreet.com/stock-market-today/2026-12-23"
             },
             {
               "title": "韩国KOSPI收于5,246.43点，IT服务领涨而KOSDAQ微跌",
               "body": "12月24日韩国综合指数KOSPI上涨22.99点（▲ 0.44%）实现两连涨，科技与IT服务板块强势；创业板性质的KOSDAQ则小幅回落0.45%至737.23点，显示资金偏好大型蓝筹。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "每日经济",
               "sourceURL": "https://www.mk.co.kr/cn/stock/12242371"
             },
             {
               "title": "日银警示耐用消费品成本传导，日本家庭面临年末通胀体感",
               "body": "除黄瓜等生鲜蔬果因气候涨价外，日银总裁植田和男特别点出半导体元件上涨正逐步向PC、家电及汽车电子渗透，企业是否能在2027年春季劳资谈判（春斗）延续涨薪成为经济软着陆关键。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00164/"
             },
             {
               "title": "中国央企新兴产业投资达1.9万亿元，托底宏观增长动能",
               "body": "在100万亿元总资产基数上，今年1—11月央企持续加大高端装备、新能源与算力基础设施投资力度，基础研究投入同比增长6.5%，为年底工业增加值与制造业升级提供坚实支撑。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "央视新闻",
               "sourceURL": "https://news.cctv.com/2026/12/24/ARTI5aTkd5gBiDylDCrB8Utd261224.shtml"
             }
           ]
         },
         {
-          "title": "全球科技与AI",
-          "theme": "tech",
-          "layout": "double",
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
           "items": [
             {
               "title": "AI算力资本开支外溢至太空与近地轨道数据中心设想",
               "body": "华尔街高度解读SpaceX潜在超大规模芯片采购传闻，认为算力需求正从地面云厂商进一步延伸至航天通信与轨道边缘计算场景，网络交换芯片与光互连技术持续成为资本焦点。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Nasdaq",
               "sourceURL": "https://www.nasdaq.com/articles/stock-market-today-dec-23-nvidia-rises-reports-250-billion-spacex-chip-order"
             },
             {
               "title": "芯片出口管制合规升级，跨国科技企业重塑研发协作链",
               "body": "美国国会全票通过《2026年出口管制现代化法案》后，全球半导体设备、EDA软件与云服务企业纷纷评估2027年合规边界，亚洲本地化替代与开源模型生态的战略权重进一步抬升。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "共同社",
               "sourceURL": "https://english.kyodonews.net/articles/-/95447"
             },
             {
               "title": "AI医疗器械监管定调：数据集与算法管理等同传统产线",
               "body": "中国国家药监局相关法规盘点显示，面向AI医疗器械软件驱动特性，监管部门明确将数据集质量与算法迭代纳入核心生产要素管理，要求企业建立与传统硬件产线同等级的全生命周期风险控制。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "China Med Device",
               "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
             },
             {
               "title": "CES 2027预热升温，无EVF紧凑全画幅与新型计算影像受瞩目",
               "body": "伴随12月下旬多家相机与消费电子新品完成FCC及中国无线电注册，业界预测2027年1月CES至CP+期间将迎来新一波轻量化全画幅机身与AI辅助影像处理芯片集中亮相。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "The New Camera",
               "sourceURL": "https://thenewcamera.com/tag/ces-2027/"
             },
             {
               "title": "日银关注AI生产力红利能否对冲少子老龄化劳动力缺口",
               "body": "植田和男在经团连演讲中强调，除短期推高芯片价格外，AI自动化工具在日本制造、医疗及零售业的落地效率，将直接决定日本中长期潜在增长率走势。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00164/"
             },
             {
               "title": "年终光通讯与算力龙头交投热度不减",
               "body": "受海外AI资本开支指引带动，A股光模块龙头中际旭创、新易盛及AI芯片厂商寒武纪在12月24日维持高成交额，产业链景气度验证成为机构跨年布局核心锚点。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "21世纪经济报道",
               "sourceURL": "https://m.21jingji.com/article/20261224/herald/e064cb0c27c12cce625c5e2a850f4299.html"
             }
@@ -426,89 +426,103 @@
     {
       "id": "p4",
       "tabLabel": "第四面",
-      "fullLabel": "第四面・IVD医药与摄影社会",
+      "fullLabel": "2026年12月24日（木） 第四面",
       "sections": [
         {
-          "title": "IVD / 伴随诊断与顶刊速递",
-          "theme": "science",
-          "layout": "double",
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
           "items": [
             {
               "title": "国家医保谈判药放量提速，创新肿瘤与伴随诊断协同受益",
               "body": "1—11月协议期内460种医保谈判药基金支付达1,321亿元（同比+21%），覆盖2.5亿人次并进入34万家机构。伴随更多靶向药与ADC在基层及区域医院可及性提升，前端精准基因检测（PCR/NGS伴随诊断）的刚性需求同步扩容。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "中国新闻网",
               "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-24/10754114.shtml"
             },
             {
               "title": "NMPA集中发布12月中旬医疗器械与IVD批准证明文件",
               "body": "国家药监局日前集中公开12月15—16日获批的国产及进口医疗器械与体外诊断试剂批件送达信息，涵盖多项分子诊断及临床检验试剂，年末审评审批保持高效节奏。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "HLONGMED",
               "sourceURL": "https://www.hlongmed.com/en/article-59662-65524.html"
             },
             {
               "title": "NMPA推进优先审批细则与单臂试验指导原则草案",
               "body": "China Med Device 12月监管盘点指出，NMPA正加速落地《医疗器械优先审批程序实施细则》并发布单臂性能评价临床试验指导原则草案，为罕见突变靶点伴随诊断与创新IVD提供更清晰的注册路径。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "China Med Device",
               "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
-            },
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
             {
               "title": "《Nature》：NeoCOAST-2研究揭示ctDNA清除率联用pCR精准分层",
               "body": "针对可切除NSCLC新辅助治疗，NeoCOAST-2转化分析证实将外周血ctDNA清除率（MRD指标）与病理完全缓解（pCR）结合可显著改善术后复发风险分层，Dato-DXd联合方案取得数值最高的pCR与EFS率。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Nature / PubMed",
               "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42927884/"
             },
             {
               "title": "《NEJM》：HER2突变NSCLC靶向药zongertinib一线疗效确证",
               "body": "Beamion LUNG-1研究数据表明，不可逆HER2-TKI zongertinib用于初治HER2（ERBB2）突变晚期NSCLC患者的中位缓解持续时间（mDoR）达15.2个月，中位无进展生存期（mPFS）达14.4个月，安全性以低级别不良事件为主。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "NEJM / BI",
               "sourceURL": "https://www.boehringer-ingelheim.com/us/human-health/cancer/lung-cancer/nejm-publishes-results-patients-her2-mutant-nsclc"
             }
           ]
         },
         {
-          "title": "摄影器材与中日社会观察",
-          "theme": "photo",
-          "layout": "double",
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
           "items": [
             {
               "title": "2026年12月相机收官战：富士X-T6与尼康Z70密集登场",
               "body": "RedShark News盘点2026年度17款重要新机，指出12月迎来少见的新品扎堆潮——继Insta360 Ace Pro 3与松下LUMIX SHX1之后，尼康Z70（12月17日）与富士X-T6（12月21日）先后落地，为年末升级提供丰富选择。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "RedShark News",
               "sourceURL": "https://www.redsharknews.com/best-new-cameras-2026"
             },
             {
               "title": "佳能神秘全画幅DS127010完成中美注册，传定价低于1,500美元",
               "body": "继12月4日完成中国注册后，佳能代号DS127010的新机身近日现身FCC名单。传闻该机定位低于EOS R8 Mark II、取消EVF主打极致紧凑轻量化，预计于2027年CES至CP+期间发布。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "The New Camera",
               "sourceURL": "https://thenewcamera.com/tag/ces-2027/"
             },
             {
               "title": "冬季夜景拍摄提示：寒潮降临谨防电池骤降与镜头起雾",
               "body": "本周末天津（-9°C）与日本列岛（关东骤降至7°C、北海道-15°C）温差剧烈，摄影爱好者夜拍圣诞灯饰或雨雪街头时，建议将备用电池贴身保温，入室前密封静置以防结露伤及传感器。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "气象综合提示",
               "sourceURL": "https://japan.co.jp/weather-2026-12-24.html"
-            },
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
             {
               "title": "日本社会：380日元一根黄瓜折射年末物价体感",
               "body": "相比亮眼的日经6万点与AI资本狂热，日本普通家庭在平安夜超市更能直观感受到蔬果涨价压力；如何让工资涨幅真正跑赢生鲜与能源成本，成为社会热议的跨年课题。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "读卖新闻",
               "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00171/"
             }
@@ -520,51 +534,50 @@
     {
       "id": "p5",
       "tabLabel": "第五面",
-      "fullLabel": "第五面・明日预告与周末特辑",
+      "fullLabel": "2026年12月24日（木） 第五面",
       "sections": [
         {
-          "title": "明日全球要事与航班出入境",
-          "theme": "event",
-          "layout": "double",
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
           "items": [
             {
               "title": "12月25日圣诞节：欧美港股全天休市，日韩与A股照常交易",
               "body": "明日周五美股、欧股及港股因圣诞节全天休市，外汇与商品市场流动性显著下降；中国A股、日本东证与韩国KRX照常开市，提醒关注跨市场联动缺失下的波动风险。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "LA Times",
               "sourceURL": "https://www.latimes.com/world-nation/story/2026-12-23/us-stocks-rise-in-their-last-full-day-of-trading-for-week"
             },
             {
               "title": "日本全境圣诞活动终场与寒潮降雪预警",
               "body": "东京中城、六本木Hills、麻布台Hills与晴空塔等多处圣诞灯饰及市集于明日晚间收官；与此同时冷锋东移，东京/大阪/福冈降水概率60%—70%，出行务必备伞防滑。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Matcha",
               "sourceURL": "https://matcha-jp.com/tw/5262"
-            },
-            {
-              "title": "中日航班与出入境：26日北海道与九州风雪或扰动航线",
-              "body": "本周五至周日中日干线（上海浦东/天津滨海—东京羽田/成田、大阪关西、福冈）正值年末探亲旅游高峰；北海道新千岁机场与福冈机场26日起受强寒潮降雪/大风影响，建议提前24小时核对航司动态。",
-              "imageURL": "",
-              "imageCaption": "",
-              "sourceName": "日本天气汇总",
-              "sourceURL": "https://japan.co.jp/weather-2026-12-24.html"
-            },
-            {
-              "title": "节气物候・冬至（初候）：乃东生",
-              "body": "【冬日季语：聖夜（せいや）・雪待月（ゆきまちづき）】平安夜后寒潮如约而至，关东与华北皆入深冬。此刻宜温一壶热饮、收拾行囊，静待2026年最后一个周末的微雪与清光。",
-              "imageURL": "",
-              "imageCaption": "",
-              "sourceName": "气象厅/节气资料",
-              "sourceURL": "https://www.jma.go.jp/bosai/forecast/"
             }
           ]
         },
         {
-          "title": "周末生活・美食/特展推荐（周四・周五轮换）",
-          "theme": "culture",
-          "layout": "double",
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "中日航班与出入境：26日北海道与九州风雪或扰动航线",
+              "body": "本周五至周日中日干线（上海浦东/天津滨海—东京羽田/成田、大阪关西、福冈）正值年末探亲旅游高峰；北海道新千岁机场与福冈机场26日起受强寒潮降雪/大风影响，建议提前24小时核对航司动态。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "日本天气汇总",
+              "sourceURL": "https://japan.co.jp/weather-2026-12-24.html"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "teal",
+          "layout": "two-col",
           "items": [
             {
               "title": "大阪中之岛冬季光影与河岸漫步",
@@ -585,18 +598,33 @@
             {
               "title": "东京涩谷“青之洞窟”延展至12月27日",
               "body": "与多数12月25日收官的圣诞市集不同，今年涩谷“青之洞窟SHIBUYA”约50万颗蓝色灯饰将一直持续至12月27日（周日）17:00—22:00，并新增THE BLUE TREE装置，周末晚间仍可从容打卡。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Matcha",
               "sourceURL": "https://matcha-jp.com/tw/5262"
             },
             {
               "title": "东京丸之内仲通香檳金灯海与周末热食市集",
               "body": "紧邻东京站的丸之内仲通香槟金灯海将持续点亮至明年2月14日，避开圣诞夜峰值后，周末散步观赏体验更为舒适；沿线多处法式小馆与拉面名店均适合微冷雨后暖胃。",
-              "imageURL": "",
-              "imageCaption": "",
+              "imageURL": null,
+              "imageCaption": null,
               "sourceName": "Matcha",
               "sourceURL": "https://matcha-jp.com/tw/5262"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "雪待月（ゆきまちづき）",
+              "body": "农历十一月（仲冬）的雅称，指寒气渐深、万物静候初雪落下的时节。恰逢冬至初候「乃东生」与本周末寒潮前夕，街头暖灯与清冷夜色交织，最适合备好热饮静待冬日雪景。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
             }
           ]
         }
