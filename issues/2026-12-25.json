@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-25",
+  "editionTitle": "文々。新聞　2026年12月25日（金）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（12/26 土）1天 ｜ 中国：周五收官迎正常双休（无调休） ｜ 日本：金曜（クリスマス），今日收官迎年末连休（无祝日） ｜ 下个法定假期：中国元旦 / 日本元日均剩 7 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 161.862 ｜ USD/CNY 6.7060 ｜ CNY/JPY 24.1368（12/25 参考汇率）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "日经225 60,245.04（▼ 370.35 / ▼ 0.61%）｜ 上证 3,557.74（▼ 0.73%）｜ 深成 ▼ 1.60% ｜ 韩国KOSPI 圣诞节休市（前收 5,246.43 / ▲ 0.44%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "12/25圣诞节休市 ｜ 12/24半日市收盘：标普500 7,430.93（▲ 0.71%）｜ 纳斯达克 25,187.15（▲ 0.63%）｜ 道琼斯 50,539.15（▲ 0.86%）｜ SOX ▼ 0.90%"
+    },
+    {
+      "label": "头版要点",
+      "value": "年末强寒潮明日全面来袭，上海发寒潮蓝警跌破冰点、福冈骤降11°C迎雪；特朗普称将签署对华芯片管制法案引发多国反弹；日美就5年1.66万亿日元驻军经费达成合意；日本政府拟向Sakana AI注资220亿日元。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2026年12月26日 土曜 · 年末寒潮）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "晴冷 · -2°C/3°C",
+      "meta": "寒潮蓝色预警 · 降水概率 10% · 西北风1–3级 · 空气转良",
+      "advice": "气温阶梯式骤降跌破冰点，外出务必穿厚羽绒服配羊毛衫与围巾；体感由湿冷转干冷，注意防风与呼吸道保暖。轨交与长三角高铁预计运行平稳。",
+      "url": "https://weathernews.com/news/zh-CN/cn-east/2026/12/25/weather-0388/"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "严寒 · -6°C/2°C",
+      "meta": "寒潮蓝色预警持续 · 冬季花粉极低 · 空气良（参考AQI 48）",
+      "advice": "24–26日累计降温达8°C，早晚寒意刺骨，建议长款防风羽绒、手套与保暖帽全副武装；空气通透适合短时午间活动。京津城际与高速留意路面防滑。",
+      "url": "http://weather.cma.cn/web/alarm/12000041600000_20261223162312.html"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "多云风寒 · 约7–9°C",
+      "meta": "圣诞雨后强冷空气南下 · 局部存雪/霰可能 · 空气良",
+      "advice": "体感较平安夜大幅跳水且北风强劲，务必换上防风厚外套与围巾；夜间路面湿滑注意防冻。JR东日本与首都圈私铁关注强风及日本海侧连锁延误。",
+      "url": "https://tenki.jp/forecaster/deskpart/2026/12/23/41736.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "多云有雪 · 最高8°C",
+      "meta": "强寒气南下 · 太平洋侧局部飘雪 · 强风注意 · 空气良",
+      "advice": "冬型气压配置强化，北风凛冽且部分区域可能飘雪，建议防风保暖大衣配防滑鞋。JR西日本与关西私铁返乡客流叠加风雪，出发前请核对列车动态。",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41723.html"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "阴冷风强 · 最高9°C",
+      "meta": "年末寒潮来袭 · 27日续降至6°C · 冬季花粉极低",
+      "advice": "全天偏冷且风势较强，内搭发热打底加厚羽绒为宜。东海道新干线名古屋至米原区间26–27日受关原一带降雪风险影响，存在临时减速延误可能。",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41723.html"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "雨雪大风 · 最高5°C",
+      "meta": "较24日(16°C)骤降11°C · 九州北部大范围降雪可能",
+      "advice": "断崖式降温叠加雨雪强风，务必做好防风防水与防滑措施；驾车须备雪地装备。九州新干线、福冈机场起降及高速巴士受风雪影响风险较高。",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】年末强寒潮横扫东亚：上海跌破冰点发蓝警，日本西日本现警报级大雪风险",
+    "body": "2026年最后一个周末（12月26日至27日）迎来入冬以来最强跨海寒潮，中日华东、华北与日本列岛同步进入速冻模式。中国方面，上海市气象台已于12月24日17时发布中心城区寒潮蓝色预警，浦东、闵行、松江等九区同步跟进；受强冷空气压境，上海明日（26日）放晴但气温阶梯式大跌，最高仅2–3°C、最低跌破冰点至-2°C至-1°C；天津寒潮蓝色预警持续，24至26日降温达8°C。日本方面，25日圣诞节雨区东移后，冬型气压配置急剧增强，平地降雪级别的强寒气将覆盖本州至九州全境：札幌明日最高气温跌至-6°C，福冈最高气温由24日的16°C断崖式暴跌11°C至5°C并出现降雪；大阪（8°C）与关东平地亦存在飘雪或霰的可能，山阴、近畿北部与北陆面临警报级大雪。恰逢日本年末归省首波高峰，气象厅与JR各社紧急提醒旅客备好防滑防寒装备，提前关注新干线、在来线及新千岁/福冈机场风雪调度信息。",
+    "imageURL": "https://ak-d.tripcdn.com/images/1mi2t224x99laffq75BA8_Q90.jpg?proc=source/trip",
+    "imageCaption": "日本札幌冬日积雪街景（资料图／Trip.com）",
+    "sources": [
+      {
+        "label": "日本气象",
+        "name": "tenki.jp 26–27日年末寒波与大雪预警",
+        "url": "https://tenki.jp/forecaster/deskpart/2026/12/23/41736.html"
+      },
+      {
+        "label": "上海预警",
+        "name": "上观新闻 上海发布寒潮蓝色预警",
+        "url": "https://www.jfdaily.com/news/detail?id=1236286"
+      },
+      {
+        "label": "上海预报",
+        "name": "Weathernews 12月26日上海降温速报",
+        "url": "https://weathernews.com/news/zh-CN/cn-east/2026/12/25/weather-0388/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "2026年12月25日（金） 第一面",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "《人民日报》评美芯片管制：外部打压将成为中国科技突破阶梯",
+              "body": "针对美国参众两院通过史上最严对华先进芯片出口管制法案，《人民日报》12月25日刊发评论指出，美方“小院高墙”政策代价递增，不仅遭荷兰、欧盟与日本等盟友强烈质疑，更促使中国半导体产业链凝聚自立自强共识，依托庞大应用场景加速技术迭代。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261225-10204946"
+            },
+            {
+              "title": "A股圣诞节震荡调整，上证跌0.73%、科创综指跌2.81%",
+              "body": "受特朗普表态将签署芯片出口管制法案扰动，12月25日A股承压回调。截至收盘，上证指数报3,557.74点（▼ 0.73%），深证成指跌1.60%，创业板指跌2.18%，科创综指跌2.81%；沪深北三市全天成交12,350亿元，网络安全概念逆势走强。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "搜狐财经",
+              "sourceURL": "https://m.sohu.com/a/1119806646_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            },
+            {
+              "title": "上海中心城区及九区发布寒潮蓝色预警，明日最低跌破冰点",
+              "body": "上海市气象台发布寒潮蓝色预警，预计48小时内最低气温降幅超8°C，12月26日市区最高仅2–3°C、最低下探-2°C至-1°C，全市防冻保暖与供水供电应急机制全面启动。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "上观新闻",
+              "sourceURL": "https://www.jfdaily.com/news/detail?id=1236286"
+            },
+            {
+              "title": "国内期货市场分化：多晶硅涨4%、白银涨2%，集运欧线跌5%",
+              "body": "12月25日国内商品期货主力合约走势分化，新能源产业链多晶硅主力日内涨4%报36,045元，白银涨2%报10,149元；而受圣诞节欧美外盘休市及需求预期压制，集运欧线跌5%、低硫燃料油跌4%、焦煤与棉花跌3%。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "网易财经",
+              "sourceURL": "https://www.163.com/dy/article/LF0A5C1H05568W0A.html"
+            },
+            {
+              "title": "“十五五”开局之年科技盘点：AI、具身智能与脑机接口加速落地",
+              "body": "中国青年报12月25日刊文梳理2026年科技重划边界的年度图景，聚焦“十五五”规划高水平科技自立自强部署，盘点AI智能体、具身智能机器人、脑机接口及中国航天事业创建70周年等标志性突破。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-25/10754497.shtml"
+            },
+            {
+              "title": "商务部重申将对美单边芯片限制采取坚决反制措施",
+              "body": "针对华盛顿最新芯片出口管制立法进程，中国商务部明确表态将采取坚决反制举措维护本国企业合法权益；外界高度关注关键矿产及稀土许可管理是否成为后续反制抓手。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / WSLS",
+              "sourceURL": "https://www.wsls.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+            },
+            {
+              "title": "天津寒潮蓝色预警持续生效，能源保供与道路除冰戒备升级",
+              "body": "受强冷空气连续南下影响，天津24日至26日最低气温降幅达8°C，城管与供热部门加强老旧小区管网巡检，交通部门提醒市民周末早间谨防桥面暗冰。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国气象局",
+              "sourceURL": "http://weather.cma.cn/web/alarm/12000041600000_20261223162312.html"
+            },
+            {
+              "title": "年末资金面偏稳，机构跨年调仓转向网络安全与防御板块",
+              "body": "伴随12月进入最后四个交易日，A股两市成交额维持在1.2万亿元上方，短线资金回避海外政策敏感型芯片股，转向自主可控软件、网络安全与高股息红利方向。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "东方财富",
+              "sourceURL": "https://caifuhao.eastmoney.com/news/20261225090319203140740"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "2026年12月25日（金） 第二面",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日美就2027年度起5年“体贴预算”达成合意，总额约1.66万亿日元",
+              "body": "日本政府12月25日上午宣布，已与美方就在日美军驻留经费日方负担（体贴预算）达成实质合意：2027年度起5年总额约1.66万亿日元，年均约3,320亿日元，较此前5年年均2,110亿日元大幅跃升。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "读卖新闻 / Livedoor",
+              "sourceURL": "https://news.livedoor.com/topics/detail/33151739/"
+            },
+            {
+              "title": "日本内阁12月25日正式决定2027年度政府预算案",
+              "body": "日本政府12月25日召开内阁会议，正式敲定2027年度国家预算案。伴随防卫费扩容、社保支出刚性增长以及国债付息压力抬升，新年度预算规模与财政纪律平衡成为国会审议焦点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NHK新闻",
+              "sourceURL": "https://podcasts.apple.com/ch/podcast/nhk%E3%83%A9%E3%82%B8%E3%82%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/id400203229?l=en-GB"
+            },
+            {
+              "title": "日本政府拟向本土AI新星 Sakana AI 最高注资 220 亿日元",
+              "body": "《读卖新闻》12月25日披露，日本经济产业省计划向东京AI初创企业 Sakana AI 最高投资220亿日元，全力扶持日本自主可控的基础大模型研发，降低对海外算力与模型的单向依赖。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "日经225圣诞节收跌370日元报60,245点，半导体股承压",
+              "body": "受美国SOX指数下跌及特朗普拟签署芯片出口管制法案拖累，12月25日东京股市日经225指数止步连涨，收报60,245.04点（▼ 370.35日元 / ▼ 0.61%），全周累计下跌237日元，节日期间外资交投清淡。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "株探 / 读卖新闻",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612251061"
+            },
+            {
+              "title": "东京都市中心发生4.3级地震，未引发海啸预警",
+              "body": "日本气象厅监测显示，东京都市中心近日发生4.3级地震，首都圈多地有轻微震感但未造成重大基础设施受损，交通运行正常。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "防卫大臣小泉叫停陆自外部“训练”活动，追责致死隐瞒报告",
+              "body": "针对陆上自卫队队员在训练中遇难且内部报告涉嫌淡化事实一案，防卫大臣小泉下令全面暂停陆自外部训练活动并启动严查，要求重塑自卫队安全管理与信息透明机制。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "日美启动冲绳海军陆战队基地归还日期正式磋商",
+              "body": "在敲定新一期驻军经费的同时，日美两国就冲绳美军基地归还时间表开启双边磋商，如何在减轻冲绳地方负担与维持地区威慑力之间取得平衡备受瞩目。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "西日本明日迎警报级大雪预警，年末归省交通面临大考",
+              "body": "气象预报显示26日至27日强寒气覆盖本州至九州，山阴、近畿北部及北陆或现短时强积雪，大阪与福冈平地亦可能降雪，JR与高速路公司呼吁返乡旅客备齐冬季装备。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp",
+              "sourceURL": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特朗普表态将签署对华先进芯片管制法案，称仍允许出售标准芯片",
+              "body": "特朗普12月24日在海湖庄园回应称，将签署国会两院通过的对华先进算力芯片出口管制法案，同时试图安抚市场，表示仍允许美国企业向中国销售非最顶尖的“标准级高质量芯片”。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / WSLS",
+              "sourceURL": "https://www.wsls.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+            },
+            {
+              "title": "欧洲与日本反弹美国芯片新法，荷兰首相直言“不明智”",
+              "body": "美国国会“史上最严出口管制”条款引发盟友强烈不安：荷兰首相耶滕公开批评此举“既无必要也不明智”，欧盟委员会主席冯德莱恩表示遗憾，日本则担忧长臂管辖侵犯本国主权。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "联合早报",
+              "sourceURL": "https://www.zaobao.com.sg/news/china/story20261225-10204946"
+            },
+            {
+              "title": "土耳其防务政策重大转向：推进放弃俄制S-400防空导弹系统",
+              "body": "外媒披露，土耳其正推动放弃此前采购的俄罗斯S-400防空导弹系统，此举被视为安卡拉修补与华盛顿及北约防务关系、重返先进战机合作框架的关键转折点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/25/is-trumps-new-ai-chip-law-about-to-trigger-another-us-china-trade-war/"
+            },
+            {
+              "title": "古巴因担忧美国潜在军事动作进入高度戒备状态",
+              "body": "面对华盛顿近期对拉美地区施压升级，古巴安全部门宣布提高戒备等级，加勒比海地缘局势在年末假期窗口再现紧张氛围。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/25/is-trumps-new-ai-chip-law-about-to-trigger-another-us-china-trade-war/"
+            },
+            {
+              "title": "欧洲热议美方涉乌安全谈判表态，担忧俄罗斯获得变相否决权",
+              "body": "针对美方特使团队近期向欧洲传递的乌克兰安全架构构想，欧洲多国战略界12月25日集中发声，质疑相关方案是否变相赋予莫斯科对欧洲安全安排的否决权。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/25/is-trumps-new-ai-chip-law-about-to-trigger-another-us-china-trade-war/"
+            },
+            {
+              "title": "日美防务费新协议折射亚太同盟分担再平衡",
+              "body": "日本大幅提高未来5年驻日美军经费至年均3,320亿日元，分析指出此举旨在回应美方“盟友分担更多防务成本”的诉求，并为高市早苗政府稳定双边安全同盟争取空间。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "读卖新闻 / Livedoor",
+              "sourceURL": "https://news.livedoor.com/topics/detail/33151739/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "2026年12月25日（金） 第三面",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美股圣诞前夕半日市全线收涨，道指冲上50,539点",
+              "body": "12月24日美股提前于美东下午1时收市，标普500上涨52.49点报7,430.93点（▲ 0.71%），纳指涨0.63%报25,187.15点，道指大涨432.69点报50,539.15点（▲ 0.86%），VIX跌至14.82；25日全天休市。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CEO Economy",
+              "sourceURL": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+            },
+            {
+              "title": "费城半导体指数SOX逆势跌0.90%，拖累亚太圣诞节芯片板块",
+              "body": "尽管美股大盘收红，但受出口管制法案消息冲击，费城半导体指数（SOX）24日下跌0.90%至9,743.25点，Intel、应用材料与Arm领跌，直接传导至25日日经225与A股科创板回调。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CEO Economy",
+              "sourceURL": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+            },
+            {
+              "title": "美债收益率维持高位：10年期报5.04%、30年期报5.43%",
+              "body": "12月24日美债市场波动温和，2年期美债收益率微降1个基点至4.85%，10年期与30年期分别小涨1个基点至5.04%与5.43%，高利率环境仍是2027年全球资产定价核心约束。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CEO Economy",
+              "sourceURL": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+            },
+            {
+              "title": "日元汇率坚守161.86，圣诞假日外汇交投清淡",
+              "body": "受欧美金融中心圣诞休市影响，12月25日外汇市场流动性收敛，USD/JPY报161.862，USD/CNY报6.7060，CNY/JPY报24.1368，市场静待下周最后几个交易日年终结汇潮。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Google Finance",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?&b=n202612251061"
+            },
+            {
+              "title": "日本2027年度预算案落地，市场聚焦防卫与AI产业财政倾斜",
+              "body": "内阁敲定新年度预算案的同时，经产省对Sakana AI的220亿日元投资与1.66万亿日元五年美军经费凸显日本财政向安全与前沿科技倾斜的结构性趋势。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "日股年末展望：下周迎2026年大纳会，6万点关口成多空焦点",
+              "body": "株探周末展望指出，日经225本周微跌237日元但稳守60,245点上方，下周日本股市将迎来2026年最后交易日（大纳会），内需蓝筹与AI主线能否合力守稳6万大关备受关注。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Yahoo!ファイナンス / 株探",
+              "sourceURL": "https://finance.yahoo.co.jp/news/detail/d238994943cf054890b383123b8ee39b70e128a8"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "Anthropic领涨美股大型科技股，CoreWeave与甲骨文跟涨",
+              "body": "在12月24日美股追踪的44只大型科技股中，Anthropic (ANT) 劲升2.71%收报157.05美元领跑，AI云算力商CoreWeave涨2.35%、Oracle涨1.88%，资金向模型与应用层云基础设施倾斜。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CEO Economy",
+              "sourceURL": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+            },
+            {
+              "title": "日本押注“进化算法”路线：政府重金扶持 Sakana AI",
+              "body": "经产省拟最高出资220亿日元支持东京本土明星公司 Sakana AI，旨在打造更低能耗、适配日语与日本产业场景的自主AI模型生态，探索差异化竞争路径。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "智能眼镜隐私争议席卷全球，监管与公共场所禁令讨论升温",
+              "body": "随着AI视觉识别与微型无感录像眼镜出货激增，欧美及亚洲多地近期爆发针对智能眼镜偷拍与生物特征采集的舆论反弹，多国隐私监管机构酝酿更严格的提示灯与标识规范。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Modern Diplomacy",
+              "sourceURL": "https://moderndiplomacy.eu/2026/12/25/is-trumps-new-ai-chip-law-about-to-trigger-another-us-china-trade-war/"
+            },
+            {
+              "title": "全球芯片供应链直面“标准芯片 vs 顶级算力”新合规红线",
+              "body": "尽管特朗普表态仍允许出口非最顶尖标准芯片，但国会两院全票通过的法案条款收紧了算力密度与封装互连门槛，芯片厂商2027年产品分级与合规验证成本势必大增。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / WSLS",
+              "sourceURL": "https://www.wsls.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+            },
+            {
+              "title": "2026影像年末盘点：复古操控与轻量化成年度关键词",
+              "body": "回顾12月下旬登场的富士X-T6、尼康Z70与松下LUMIX SHX1，搭配即将于2027年初亮相的佳能无EVF紧凑全画幅，各大厂商正将重心从单纯堆砌像素转向便携体验与AI对焦效率。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "RedShark News",
+              "sourceURL": "https://www.redsharknews.com/best-new-cameras-2026"
+            },
+            {
+              "title": "A股网络安全与信创板块逆势走强，回应外部算力封锁预期",
+              "body": "12月25日盘面上，在半导体设备短期回调的同时，国内网络安全、数据安全与基础软件板块获避险与政策预期资金加仓，成为年末科技内部轮动亮点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "搜狐财经",
+              "sourceURL": "https://m.sohu.com/a/1119806646_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "2026年12月25日（金） 第四面",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "MSK 2026肺部肿瘤线上研讨会开放点播，聚焦精准分子分型",
+              "body": "纪念斯隆-凯特琳癌症中心（MSKCC）2026肺部肿瘤研讨会于圣诞假期持续开放点播，议程覆盖NSCLC最新分子诊断策略、耐药机制液体活检监测及多学科精准治疗路径。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "MSKCC CME",
+              "sourceURL": "https://mskcc.cloud-cme.com/default.aspx?P=0&EID=62794"
+            },
+            {
+              "title": "NMPA持续推进AI医疗软件与单臂性能评价临床指导原则",
+              "body": "伴随2026年末法规密集落地，国家药监局明确将AI辅助诊断算法与训练数据集纳入等同硬件产线的质控体系，同时为罕见突变伴随诊断提供单臂临床评价路径指引。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "China Med Device",
+              "sourceURL": "https://chinameddevice.com/regulatory-news-december-2026/"
+            },
+            {
+              "title": "医保谈判药进院提速至34万家机构，倒逼基层PCR/NGS检测扩面",
+              "body": "随着今年前11个月460种谈判药医保支付突破1,321亿元且2025年新增品种配备量暴增5倍，区域医疗中心对肺癌、消化道肿瘤快速伴随诊断试剂盒的标准化质控需求水涨船高。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-24/10754114.shtml"
+            },
+            {
+              "title": "“十五五”规划强化原始创新与科研诚信红线，严打数据造假",
+              "body": "年末科技界年度盘点特别强调“科学允许结论被推翻，但绝不允许数据被捏造”，对临床试验原始记录溯源与IVD分析性能验证（LoB/LoD/精密度）的审计合规要求持续趋严。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-25/10754497.shtml"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "《Nature》转化追踪：可切除NSCLC中ctDNA动态清除联合pCR强化预后分层",
+              "body": "NeoCOAST-2研究最新发表数据进一步巩固MRD液体活检在围术期肺癌中的临床价值：术前ctDNA清除状态与病理完全缓解（pCR）互补，为术后辅助治疗“升阶/降阶”个体化决策提供关键生物标志物依据。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Nature / PubMed",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42927884/"
+            },
+            {
+              "title": "《NEJM》HER2突变NSCLC靶向新标准：zongertinib一线mPFS达14.4个月",
+              "body": "Beamion LUNG-1研究证实不可逆HER2选择性TKI在初治HER2（ERBB2）突变晚期NSCLC中展现持久缓解与低级别可控毒性，凸显临床对高灵敏度ERBB2突变检测面板的迫切需求。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NEJM / BI",
+              "sourceURL": "https://www.boehringer-ingelheim.com/us/human-health/cancer/lung-cancer/nejm-publishes-results-patients-her2-mutant-nsclc"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "寒潮雪景扫街指南：福冈与上海本周末低温拍摄防护要点",
+              "body": "本周末上海降至-2°C、日本多地飘雪，建议将相机设为连拍优先防手抖，使用机械快门避免LED灯饰频闪；备用锂电池贴身放于内袋，进出暖气房前务必用密封袋隔离水汽防镜头起雾。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp",
+              "sourceURL": "https://tenki.jp/forecaster/deskpart/2026/12/23/41736.html"
+            },
+            {
+              "title": "2026年末复古相机热：物理拨盘与胶片感直出成旅行新宠",
+              "body": "年末发布的富士X-T6与尼康Z70印证轻量化与直出色彩在城市人文扫街中的持久魅力，减少后期负担、把注意力还给街头光影与瞬间构图正成为越来越多摄影师的共识。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "RedShark News",
+              "sourceURL": "https://www.redsharknews.com/best-new-cameras-2026"
+            },
+            {
+              "title": "冬日夜景测光技巧：应对蓝色灯海（如青之洞窟）白平衡偏移",
+              "body": "拍摄高饱和蓝光灯饰时，自动白平衡极易把画面修正偏暖发灰；建议手动锁定色温在3800K–4200K并欠曝-0.7EV，既保留深邃钴蓝质感，又能防止高光灯珠溢出。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "GLTJP",
+              "sourceURL": "https://www.gltjp.com/en/directory/item/15109/"
+            },
+            {
+              "title": "CES 2027前瞻：无EVF紧凑全画幅能否掀起新一轮轻便浪潮",
+              "body": "随着佳能DS127010完成中美认证，定价下探1,500美元以内的无取景器全画幅机身引发街拍与Vlog群体热议，画质与极致体积的取舍将成为明年春季影像展焦点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The New Camera",
+              "sourceURL": "https://thenewcamera.com/tag/ces-2027/"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本圣诞节收官即切“新年模式”，商业街一夜换装门松",
+              "body": "今晚（12月25日）22时一过，东京与大阪各大商场将连夜撤除圣诞树、换上正月门松与福袋预告，展现出日本岁末极具仪式感的“一夜换季”城市效率。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Matcha",
+              "sourceURL": "https://matcha-jp.com/tw/5262"
+            },
+            {
+              "title": "小熊维尼迎来原著出版100周年，跨世代温暖童话引发热议",
+              "body": "2026年末正值《小熊维尼》绘本问世百年，日本及欧美多地书店与博物馆推出百年纪念主题陈列，慢节奏的百亩森林哲学在快节奏AI时代重新打动都市读者。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "日本政府就涉儿童行业性犯罪筛查机制推出临时邮寄办理方案",
+              "body": "为加快落实用人背景审查制度，日本政府宣布在全面数字化系统上线前先行启用临时邮寄申请通道，以回应家长与教育机构对校园安全的迫切期待。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            },
+            {
+              "title": "美职棒MLB致信国会称连续7季亏损，职业体育商业模式受关注",
+              "body": "MLB在致美国国会的信函中披露已连续七个赛季出现财务亏损，区域转播权萎缩与球员薪资高企引发全球体育产业对流媒体时代盈利模式的重新审视。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261225-365787/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "2026年12月25日（金） 第五面",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本年末强寒潮峰值与归省首波高峰叠加",
+              "body": "明日（12月26日）起日本全国进入年末连休与返乡高峰，同时强寒气覆盖本州至九州，山阴、近畿北部及北海道面临强降雪，新干线与高速路拥堵及限速风险显著升高。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp",
+              "sourceURL": "https://tenki.jp/forecaster/deskpart/2026/12/23/41736.html"
+            },
+            {
+              "title": "上海迎来入冬强降温，中心城区最低跌破冰点",
+              "body": "明日周六上海寒潮蓝色预警持续，晴冷干燥、早间仅-1°C左右，提醒周末户外出行与早起通勤市民添衣防寒，同时注意居家燃气与取暖电器安全。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-CN/cn-east/2026/12/25/weather-0388/"
+            },
+            {
+              "title": "大阪 LaLaport EXPOCITY 第九届全国美食博览会明日开幕",
+              "body": "12月26日至明年1月4日，大阪万博纪念公园旁 LaLaport EXPOCITY 1楼光之广场开启全国美食市集，汇聚博多明太子、北海道与冲绳名产及人气甜点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "LaLaport EXPOCITY",
+              "sourceURL": "https://mitsui-shopping-park.com/tw/lalaport/expocity/event/3722169.html"
+            },
+            {
+              "title": "欧美与亚洲主要市场休市，下周一迎来2026年收官交易周",
+              "body": "明日周六全球主要股市休市，投资者趁周末消化美国芯片管制法案与日美预算动态；下周一起A股、美股与日股将迎来2026年最后收官交易日。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Yahoo!ファイナンス",
+              "sourceURL": "https://finance.yahoo.co.jp/news/detail/d238994943cf054890b383123b8ee39b70e128a8"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "明日寒潮风雪重点盯防：新千岁、福冈及关西机场起降波动风险",
+              "body": "12月26日正值中日年末探亲与滑雪旅游旺季，上海浦东/天津滨海直飞札幌新千岁、福冈及大阪关西航线可能受除冰作业与强侧风影响出现顺延；建议提前完成值机并预留充足机场交通接驳时间。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp",
+              "sourceURL": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京涩谷“青之洞窟”最后周末打卡（至12月27日）",
+              "body": "代代木公园榉木并木道至涩谷公园通的约50万颗钴蓝灯海将于本周日（12月27日）正式落幕。避开平安夜与圣诞夜人潮后，周六晚间17:00—22:00前去拍摄蓝调倒影尤为惬意。",
+              "imageURL": "https://static.gltjp.com/glt/data/directory/16000/15109/20241129_202138_fd27e778_w640.webp",
+              "imageCaption": "东京涩谷“青之洞窟”冬日蓝光大道（GLTJP）",
+              "sourceName": "GLTJP",
+              "sourceURL": "https://www.gltjp.com/en/directory/item/15109/"
+            },
+            {
+              "title": "上海外滩晴冷冬夜漫步与老洋房暖冬食味",
+              "body": "明日上海受冷空气洗礼天空放晴、空气转良，傍晚外滩万国建筑群与陆家嘴天际线能见度极佳，非常适合携带轻便定焦扫街；拍完寒风夜景后拐进洛克·外滩源或巨富长喝杯热红酒或吃顿寿喜烧暖身。",
+              "imageURL": "https://ak-d.tripcdn.com/images/1mi1e224x992chm0k89D0_R_600_400_R5_Q90.jpg?proc=source/trip",
+              "imageCaption": "上海外滩与浦江冬日夜景（Trip.com）",
+              "sourceName": "Trip.com",
+              "sourceURL": "https://sa.trip.com/moments/detail/shanghai-2-144685669?locale=en-SA"
+            },
+            {
+              "title": "大阪阿倍野《来自深淵》特别展（12/19–1/17）",
+              "body": "大阪阿倍野and 3楼Rakubasu Hall正举办《来自深渊》特别展，现场展出大幅复制原画、遗物实景拍照区及作者土筆章人追加亲笔评语，并按入场日期派发限定纪念复刻票，适合周末避寒看展。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Trip.com",
+              "sourceURL": "https://tw.trip.com/moments/detail/osaka-293-158267300/"
+            },
+            {
+              "title": "大阪 LaLaport EXPOCITY 第九届全国美食博览会（12/26开幕）",
+              "body": "本周末正式开市的日本全国美食市集网罗九州明太子、北海道海鲜与甜点、冲绳名产及各地限定蜜瓜包，一次吃遍日本南北风味，室内场地也不怕明日寒风飘雪。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "LaLaport EXPOCITY",
+              "sourceURL": "https://mitsui-shopping-park.com/tw/lalaport/expocity/event/3722169.html"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "年の瀬（としのせ）",
+              "body": "意指“岁末、年关”，原喻江河水流急促的浅滩，形容十二月下旬圣诞一过、距离新年仅剩数日时，街头换装门松、人们奔走收尾的匆忙光景，是日本冬末最具生活气息的季语之一。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "圣诞夜的灯火尚未散尽，年末最强寒潮已悄然压境——上海跌破冰点，福冈一夜骤降十一度，街头从圣诞树切换到正月门松只在一夕之间。这一天的新闻同样冷暖交织：华盛顿芯片法案落地激起欧美日多方波澜，而东京政府正重金押注本土AI新星，寻找自己的突围之路。忙完今天，2026年就真正进入“年の瀬”的最后倒计时。这个周末外面风寒雪急，不妨放慢脚步，去室内看场展、吃顿热乎饭，把身心都调成暖色，静候新年到来。"
+      }
+    }
+  ]
+}
