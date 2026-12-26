@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-26",
+  "editionTitle": "文々。新聞　2026年12月26日（土）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）7天 ｜ 中国：周六双休进行中（本周无调休） ｜ 日本：土曜日年末连休中（无祝日） ｜ 下个法定假期：中国元旦 / 日本元日均剩 6 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 161.862 ｜ USD/CNY 6.7060 ｜ CNY/JPY 24.1368（周末休市，沿用12/24–25收盘基准）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "周末休市 ｜ 周五（12/25）收盘：日经225 60,245.04（▼ 370.35 / ▼ 0.61%）｜ 上证 3,557.74（▼ 0.73%）｜ 深成 ▼ 1.60% ｜ 韩国KOSPI 5,246.43（12/24收，▲ 0.44%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "周末休市 ｜ 12/24半日市收盘：标普500 7,430.93（▲ 0.71%）｜ 纳斯达克 25,187.15（▲ 0.63%）｜ 道琼斯 50,539.15（▲ 0.86%）｜ SOX ▼ 0.90%"
+    },
+    {
+      "label": "头版要点",
+      "value": "日本今冬最强寒潮发威：鸟取6小时狂降40cm、札幌积雪65cm十年新高、多条高速预防性封路；中国寒潮蓝警南压，前11月货物进出口增20.8%；高市早苗指示政府2031年前切换后量子密码（PQC）；欧美AI信任度调查负面占比过半。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2026年12月27日 日曜 · 寒潮持续）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "晴冷 · 约0°C/5°C",
+      "meta": "寒潮余威持续 · 0°C线南压至华南北部 · 空气良",
+      "advice": "早晚依然寒冷刺骨，午间阳光柔和，建议羽绒服叠穿针织并做好皮肤保湿。轨交及长三角高铁运行平稳，适合安排室内博物馆看展。",
+      "url": "http://news.weather.com.cn/2026/12/4910506.shtml"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴间多云 · -5°C/3°C",
+      "meta": "寒潮双预警后风力减弱 · 体感-6°C/2°C · 空气良",
+      "advice": "风力转弱但夜间仍达零下5°C，心脑血管健康风险提示持续生效；出门请做好头部与颈部保暖。京津城际与高速运行逐步恢复常态。",
+      "url": "https://www.163.com/dy/article/LF1OEE4A0545BQ6G.html"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴冷 · 最高约7°C",
+      "meta": "强冷气驻留 · 局部微风 · 太平洋侧空气良",
+      "advice": "虽见晴光但全天气温仅7°C上下，寒风凛冽建议防风厚大衣配围巾手套。首都圈铁路基本正常，部分涉中央线及日本海侧联运车次留意延误。",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "冷风 · 最高约7°C",
+      "meta": "近畿大雪警报余波 · 干燥寒冷 · 空气良",
+      "advice": "严冬体感突出，北风吹拂易觉湿冷，请穿厚羽绒配防滑鞋。JR西日本与京都/北陆线受积雪影响较大，跨市出行务必提前核查运行情报。",
+      "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "严寒 · 最高约6°C",
+      "meta": "东海预测27日傍晚前降雪可达60cm(山区) · 空气良",
+      "advice": "气温较26日进一步走低，务必做好全方位防寒。东海道新干线名古屋—米原区间受关原积雪影响仍存在降速或晚点风险，建议预留宽裕时间。",
+      "url": "https://www.fnn.jp/articles/-/1179468"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "多云寒冷 · 约5–6°C",
+      "meta": "九州北部强寒气持续 · 局部风雪注意 · 空气良",
+      "advice": "海风刺骨，体感维持深冬标准，驾车务必携带防滑链或雪胎。九州高速路网与新干线关注路面结冰及雪情预防性管制提示。",
+      "url": "https://www.fnn.jp/articles/-/1178831"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】防灾追踪：日本今冬最强寒潮引爆暴风雪，鸟取6小时狂降40cm、札幌积雪65cm创十年新高",
+    "body": "本周末（12月26日至27日）强冷空气正面袭击东亚，日本气象厅多地拉响最高警戒级别。截至26日傍晚，日本上空1500米处被-12°C（西日本）至-18°C（北日本）极寒气团笼罩：北海道发布暴风雪警报，札幌积雪达65厘米，为12月近10年来首次突破60厘米；近畿与中国地方发布大雪警报，鸟取县大山町6小时内狂降40厘米新雪并触发“短时间大雪情报”。至27日傍晚前，气象厅预测北陆降雪量高达80厘米，中国地方、近畿与东海亦可达60厘米。道路交通方面，中央道（河口湖IC—东富士五湖道路须走IC）持续封路，圈央道（相模原爱川IC—あきる野IC）实施预防性封闭，九州北部高速与国道亦提示随时可能禁行。中国方面，中央气象台26日10时继续发布寒潮蓝色预警，0°C线于27日晨南压至云南东部、贵州南部至华南北部，天津同步发布低温心脑血管健康风险提示。年末归省与跨城旅行者请务必暂缓非必要雪区自驾，严防车辆滞留与路面暗冰。",
+    "imageURL": "https://static.vecteezy.com/system/resources/previews/024/643/427/non_2x/hakodate-japan-2018-local-train-of-japan-parked-at-hakodate-train-station-for-people-and-tourist-drop-off-on-the-day-of-heavy-snowstorm-free-photo.jpg",
+    "imageCaption": "日本冬季暴雪中的铁路车站与列车（资料图／Vecteezy）",
+    "sources": [
+      {
+        "label": "日本灾情",
+        "name": "FNN 最强寒气与高速封闭速报",
+        "url": "https://www.fnn.jp/articles/-/1179468"
+      },
+      {
+        "label": "气象解析",
+        "name": "tenki.jp 26–27日警报级大雪预测",
+        "url": "https://tenki.jp/forecaster/tanaka_masashi/2026/12/25/41778.html"
+      },
+      {
+        "label": "中国预警",
+        "name": "中国天气网 寒潮蓝色预警南压",
+        "url": "http://news.weather.com.cn/2026/12/4910506.shtml"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "2026年12月26日（土） 第一面",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中央气象台续发寒潮蓝色预警，0°C线明晨南压至华南北部",
+              "body": "12月26日10时中央气象台继续发布寒潮蓝色预警，预计至27日8时江南东部、华南东部气温下降6–8°C，福建东部与广东东北部局地降幅超10°C；27日早晨最低气温0°C线南压至云南东部、贵州南部及华南北部。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国天气网",
+              "sourceURL": "http://news.weather.com.cn/2026/12/4910506.shtml"
+            },
+            {
+              "title": "《人民日报》盘点2026中国经济答卷：前11月货物进出口增20.8%",
+              "body": "人民日报12月26日刊发重磅经济述评披露，今年前11个月我国规上工业增加值同比增长5.2%，社会消费商品和服务零售总额增2.5%，货物进出口总额同比劲增20.8%，新动能对工业增长贡献率稳守五成以上。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "中国海上风电装机超5,000万千瓦，全球占比过半",
+              "body": "岁末广东华电阳江三山岛六海上风电场实现全容量并网，年发电约16亿千瓦时。截至今年10月底，我国海上风电装机规模突破5,000万千瓦，绿色能源转型与保供韧性迈上新台阶。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "中国汽车年出口迎来“千万辆时刻”，新能源占半壁江山",
+              "body": "上海海通国际汽车码头每天超4,000辆国产汽车起航全球。统计显示，今年11月中国汽车年度出口量正式跨越1,000万辆门槛，其中新能源汽车占比达五成，全球竞争力跃升。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "财政金融协同促内需：前3季设备更新与中小微贴息放贷超28万亿",
+              "body": "2026年我国创新设立财政金融协同促内需工具，前三季度累计支持相关领域新发放信贷超28万亿元，惠及836万家企业。2027年财政政策将升级为“更加积极有效”，并连续第三年实施适度宽松货币政策。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "新华社：今年前三季度自“一带一路”共建国家进口增速达17.9%",
+              "body": "新华社12月26日发文阐述全球增长中的“中国方案”，指出中国以持续扩容的内需市场和升级的产业体系为世界提供确定性，IMF测算中国增速每升1个百分点可带动他国升0.3个百分点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "央视网",
+              "sourceURL": "https://news.cctv.com/2026/12/26/ARTIpc3HJwytG4bR1M8QhlaZ261226.shtml"
+            },
+            {
+              "title": "天津发布低温心脑血管健康风险提示，明日微风晴冷-5°C/3°C",
+              "body": "天津市疾控中心与气象科研所联合发布26–27日低温心脑血管风险提示，提醒老年与基础病群体注意防寒保暖；下周起天津以晴到多云为主，30–31日最高气温缓慢回升至6°C左右。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "网易新闻",
+              "sourceURL": "https://www.163.com/dy/article/LF1OEE4A0545BQ6G.html"
+            },
+            {
+              "title": "四川珍稀纯白大熊猫惊艳成年，展现极强野外生存能力",
+              "body": "外媒关注中国大熊猫保护重大进展：全球唯一罕见纯白化野生大熊猫成功跨越成长关键期迈入成年阶段，栖息地生态修复成效获得国际自然保护界高度赞誉。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "2026年12月26日（土） 第二面",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "鸟取大山町6小时降雪40厘米，气象厅发“短时间大雪情报”",
+              "body": "受今冬最强寒气南下影响，日本海侧多地陷入暴风雪。鸟取县大山町在6小时内猛降40厘米新雪，近畿与中国地方发布大雪警报，北陆至明日傍晚预计新增积雪高达80厘米。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "札幌积雪突破65厘米，为12月近十年来首次破60大关",
+              "body": "北海道全境发布暴风雪警报，札幌市区观测积雪高达65厘米，创下近十年12月同期最高纪录；除雪作业负荷剧增，居民出行与机场地面除冰均面临严峻考验。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "中央道与圈央道因降雪实施封路与预防性管制",
+              "body": "日本道路交通信息中心26日通报，中央道河口湖IC—东富士五湖道路须走IC持续封路，圈央道相模原爱川IC—あきる野IC亦启动预防性通行禁止，严防车辆因积雪打滑滞留。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "首相高市早苗指示2031年前政府核心系统全面切换后量子密码（PQC）",
+              "body": "日本政府网络安全战略总部12月25—26日明确路线图，首相高市早苗要求各省厅在2031年前将高优先级信息系统加密技术全面升级为抗量子计算破解的后量子密码（PQC）。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/"
+            },
+            {
+              "title": "NEXCO西日本预测九州高速年末峰值在12/30与1/2–3",
+              "body": "西日本高速公司公布年末年始交通预测，九州地区集中拥堵峰值下行线在12月30日及1月2日，上行线在1月2–3日；但警告本周末强寒气可能引发临时雪灾封路。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN / TNC",
+              "sourceURL": "https://www.fnn.jp/articles/-/1178831"
+            },
+            {
+              "title": "12月26日关东至九州全境骤冷，明日东京与大阪仅7°C",
+              "body": "相比平安夜15–16°C的异常暖意，周末强冷气将带来断崖式降温。27日东京、名古屋与大阪最高气温仅6–7°C，九州北部亦可能出现平地积雪。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp",
+              "sourceURL": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+            },
+            {
+              "title": "京都国立博物馆22日重开推双新展，迎2027羊年特展亮相",
+              "body": "日本四大国立博物馆之一的京都国立博物馆于12月下旬重开，同步推出名器茶具与国宝井户茶碗“喜左卫门”特展及生肖羊年新年专题，成为年末关西文化热点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide",
+              "sourceURL": "https://www.musa.guide/zh-HK/discover/kyoto/exhibitions/december-2026"
+            },
+            {
+              "title": "年末大纳会倒计时：日股6万点拉锯战备受市场关注",
+              "body": "伴随12月25日日经225小幅收跌至60,245点，日本股市下周将迎来2026年最后交易日，投资者密切权衡美国芯片管制立法对东证半导体权重的后续扰动。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "tenki.jp / 市场综合",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "北约强化防空部署：疑似俄罗斯导弹在芬兰上空被击落",
+              "body": "《卫报》12月26日消息称，在芬兰领空击落一枚疑似俄罗斯导弹后，北约紧急宣布加强北欧及东翼防空反导戒备，欧洲地缘安全局势在岁末再度绷紧。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "俄乌圣诞停火传违约争议，俄空袭致乌克兰2人死亡",
+              "body": "尽管外界呼吁圣诞节期间保持克制，但乌克兰方面指责俄军违背节庆停火精神发动袭击并造成2人遇难，双方在节假日前线攻防依然持续。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "伊朗宣布将澳大利亚海军列为“恐怖组织”以作政治报复",
+              "body": "外交摩擦再升级，德黑兰12月26日以政治反制为由将澳大利亚海军列入恐怖组织名单，亚太与中东海上航道外交协调难度进一步加大。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "美国在巴勒斯坦土地兴建新耶路撒冷使馆引发国际警觉",
+              "body": "多国外交界与联合国观察人士对美国在争议土地上推进新建耶路撒冷大使馆表示强烈担忧，认为此举可能加剧巴以和解进程阻力。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "美国法官裁定ICE必须披露最终遣返令在押人员关押地点",
+              "body": "围绕移民执法透明度的诉讼取得新进展，美国联邦法官裁定移民及海关执法局（ICE）必须依法公开面临最终驱逐的被拘留者所在位置，引发美国国内法界热议。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "爱泼斯坦档案风波延烧至2027年：国会推翻特朗普否决",
+              "body": "在国会强行推翻总统否决权后，专家预计围绕爱泼斯坦相关档案的党争将在2027年继续主导华盛顿政治议程，民主党与部分共和党议员持续施压。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "2026年12月26日（土） 第三面",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "《卫报》盘点2027年全球经济五大威胁：AI泡沫与厄尔尼诺居首",
+              "body": "《卫报》经济编辑12月26日撰文警示，2026年全球经济在AI投资热潮支撑下韧性超预期，但2027年面临AI回调风险、油气成本推高通胀、法国疑欧情绪、厄尔尼诺冲击农业以及AI网络威胁等五大隐患。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "国际清算银行（BIS）警示前沿AI模型正重塑全球网络安全风险",
+              "body": "BIS在最新评估中将前沿AI大模型称为金融体系“网络安全格局的游戏规则改变者”，敦促各国央行与大型商业银行在2027年全面升级AI驱动攻击防御演练。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "纽约州长宣布将数据中心建设暂停令延长至2027年底",
+              "body": "面对AI数据中心耗电激增对电网稳定性与居民电价带来的巨大压力，纽约州长宣布将辖区新建数据中心暂停审批令延续至2027年底，引发美股算力基建行业高度关注。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "全球能源成本高企回顾：2026油气冲击持续检验AI商业回报",
+              "body": "分析指出，中东局势推高的油气价格在2026年持续拉升全球通胀并考验重资产AI数据中心的电力成本模型，2027年能源安全与算力资本开支的平衡成关键看点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "中国“两新”“两重”超长期特别国债接棒护航2027内需",
+              "body": "围绕明年宏观政策“更加积极有效”基调，财政部明确继续发行超长期特别国债支持重大战略与设备更新，将财政资金效益精准转化为消费与产业升级动能。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "厄尔尼诺现象预期抬头，巴西等主产国农产品收成面临考验",
+              "body": "气象与大宗商品机构预警，2027年厄尔尼诺回潮恐抑制巴西等南美核心农业产区产量，叠加全球货运波动，食品通胀风险仍不容忽视。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "中国金融机构密集落地民营高科技授信：邮储向昇腾链提供30亿",
+              "body": "岁末全国金融系统工作会议后，平安银行向京蒙绿色算力二期发放首笔超2亿元贷款，邮储银行向华为昇腾生态厂商提供30亿元授信，金融活水精准滴灌新质生产力。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "周末全球主要金融市场休市，投资者备战下周年终收官战",
+              "body": "12月26日全球股汇市场休市，日经225前收60,245点、标普500前收7,430.93点；USD/JPY维持在161.862附近，跨年流动性偏紧环境下市场警惕突发性消息波动。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Google Finance / 综合",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "跨大西洋民调：西方公众对AI持强烈不信任，悲观者达乐观者两倍",
+              "body": "《卫报》12月26日公布六国联合调查显示，39%—53%的欧美受访者对AI社会影响持悲观态度，而乐观者仅17%—24%；丹麦、英国与美国多数民众呼吁放缓推进速度并强化监管。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "日本全面启动后量子密码（PQC）政府迁移工程",
+              "body": "高市早苗亲自部署，要求高敏感级政务信息系统在2031年前完成PQC加密替换，以抵御未来大规模量子计算机对现有RSA/ECC公钥体系的潜在破解风险。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/takaichi-government-postquantum-cryptography/"
+            },
+            {
+              "title": "美国政府拟推进AI芯片对华禁令落地，盟友科技界绷紧神经",
+              "body": "特朗普确认将批准收紧中国获取先进AI算力芯片的新法规，英伟达与全球半导体产业链在年底假期中继续评估出口许可合规影响与欧洲/日本反制风险。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "环保科技：悬浮式无人机利用紫外线清除美国湖泊有害藻华",
+              "body": "美国科研与环保团队投入新型水面悬浮无人机阵列，利用低功耗紫外线（UV）精准抑制水华蓝藻扩散，避免化学药剂造成二次水体污染。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+            },
+            {
+              "title": "NASA 2027年路线图前瞻：从问题舱体转向新一代月球着陆器",
+              "body": "在经历2026年数项载人飞船工程延期后，NASA正将2027年资源重点聚焦新一代月球着陆器测试与深空载人探索关键节点验证。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "12月主流相机固件盘点：富士XF四镜头1.10版优化X-T6对焦环",
+              "body": "本月各大厂商密集释放年末固件：富士为XF 23/2.8、50/1.0、56/1.2及150-600mm推出1.10版优化线性对焦手感；佳能R8 II发1.0.1修复Err70，R6 III/V发1.1.2修复写卡异常；尼康ZR 2.00新增Log3G10内录。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Visual Creative Lab",
+              "sourceURL": "https://visualcreativelab.com/2026/12/17/camera-firmware-updates-december-2026-canon-nikon-sony-fujifilm/"
+            },
+            {
+              "title": "中国年末高技术制造加速：国产大模型与具身机器人并进",
+              "body": "前11月中国高端制造等新动能贡献过半工业增长，伴随银行专项算力授信落地，国产大模型与具身智能在工业装配与巡检领域迈入规模化验证阶段。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国新闻网",
+              "sourceURL": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml"
+            },
+            {
+              "title": "纽约暂停数据中心审批，折射AI能耗与地方基建博弈白热化",
+              "body": "除电力瓶颈外，冷却水资源占用与噪声污染亦促使多地收紧超算中心落地许可，2027年液冷技术与核电/绿色微网直供预计迎来政策加速。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "2026年12月26日（土） 第四面",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "全球伴随诊断（CDx）市场2026年预计达100亿美元规模",
+              "body": "徕卡生物系统（Leica Biosystems）行业报告指出，伴随空间生物学、多重检测与AI辅助病理兴起，全球CDx市场于2026年迈入100亿美元量级，NMPA/FDA/IVDR审评协同持续升温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Leica Biosystems",
+              "sourceURL": "https://www.leicabiosystems.com/educational-resources/articles/companion-diagnostics-precision-medicine-depth-review-and-future-trends/"
+            },
+            {
+              "title": "FDA推动肿瘤核酸伴随诊断从Class III降类至Class II 510(k)框架",
+              "body": "为加快成熟基因型检测上市步伐，FDA此前提出将部分具备充分PMA安全证据的肿瘤核酸类CDx系统归入21 CFR 866.607 Class II管理，显著缩短新靶向药配套试剂审评周期。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Exponent",
+              "sourceURL": "https://www.exponent.com/article/fda-proposes-down-classifying-companion-diagnostics"
+            },
+            {
+              "title": "PD-L1≥50%等经典阈值持续迭代，多重荧光与AI病理成新趋势",
+              "body": "围绕NSCLC免疫检查点抑制剂及ADC药物筛选，行业正由单一IHC评分向空间多组学与AI定量数字病理演进，降低人工判读变异度并提升微环境解析精度。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Leica Biosystems",
+              "sourceURL": "https://www.leicabiosystems.com/educational-resources/articles/companion-diagnostics-precision-medicine-depth-review-and-future-trends/"
+            },
+            {
+              "title": "年末国内IVD合规重点：强化分析性能验证与原始数据可追溯",
+              "body": "面向2027年监管周期，NMPA与欧盟IVDR对伴随诊断试剂的LoB/LoD、精密度及临床一致性数据审计要求进一步接轨国际标准，自动化高通量质控工具加速普及。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Leica Biosystems",
+              "sourceURL": "https://www.leicabiosystems.com/educational-resources/articles/companion-diagnostics-precision-medicine-depth-review-and-future-trends/"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "《Nature》NeoCOAST-2：围术期ctDNA动态清除联合pCR强化肺癌风险分层",
+              "body": "最新转化研究证实，可切除NSCLC患者接受新辅助治疗后的外周血ctDNA清除率与病理完全缓解（pCR）互补，Dato-DXd联合方案展现数值最高的pCR与EFS率。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Nature / PubMed",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42927884/"
+            },
+            {
+              "title": "《NEJM》Beamion LUNG-1：HER2突变NSCLC一线zongertinib中位PFS达14.4个月",
+              "body": "选择性不可逆HER2-TKI zongertinib在初治ERBB2突变晚期NSCLC中取得15.2个月中位缓解持续时间（mDoR），推动临床常规化开展高灵敏度HER2突变检测。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NEJM / BI",
+              "sourceURL": "https://www.boehringer-ingelheim.com/us/human-health/cancer/lung-cancer/nejm-publishes-results-patients-her2-mutant-nsclc"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "索尼 α7R VI（1.02版）与尼康 Z8/Z9（3.12/5.33版）稳定性维护",
+              "body": "岁末出游拍摄雪景前建议预留数天完成固件核查：索尼α7R VI 1.02完善非电动变焦镜头预设对焦；尼康Z8/Z9修复搭配部分镜头偶发死机隐患，切忌拍摄前夜仓促刷机。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Visual Creative Lab",
+              "sourceURL": "https://visualcreativelab.com/2026/12/17/camera-firmware-updates-december-2026-canon-nikon-sony-fujifilm/"
+            },
+            {
+              "title": "佳能 EOS R6 Mark II 1.7.0 仍为现行最新版，提升复杂场馆传输",
+              "body": "支持蓝牙转Wi-Fi时自选5GHz/2.4GHz频段并兼容CCAPI联机控制，修复FTP/SFTP上传Err41/Err49报错，适合展会与活动现场快速出图。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Visual Creative Lab",
+              "sourceURL": "https://visualcreativelab.com/2026/12/17/camera-firmware-updates-december-2026-canon-nikon-sony-fujifilm/"
+            },
+            {
+              "title": "暴风雪题材拍摄安全：低温电池衰减与镜头防结露守则",
+              "body": "面对本周末日本-6°C至5°C风雪与上海0°C晴冷，外出务必使用防风雨罩保护卡口接缝，入室前把相机放入密封袋静置回温，避免机身内部凝结水汽。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN / 气象综合",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "摄影展提示：京都市京瓷美术馆「白隐禅意」与京都文化博物馆",
+              "body": "周末赴京都避寒看展，可关注吉卜力参与制作的《白隐禅意》（12/17开幕）与池大雅逝世250周年文人画展，室内恒温光线克制，极宜感受江户书画墨韵。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide",
+              "sourceURL": "https://www.musa.guide/zh-HK/discover/kyoto/exhibitions/december-2026"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "欧美“AI焦虑”高于预期，监管诉求成2027社会核心议题",
+              "body": "跨大西洋六国民调显示公众对AI失控与就业替代的担忧达乐观者两倍，未来一年各国围绕AI标注、隐私与伦理边界的立法争辩将进一步升温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "日本暴雪周末“宅家看展与备年货”成消费主流",
+              "body": "随着北海道暴风雪与关西大雪警报拉响，不少民众主动取消自驾远行计划，改为在线订购年末生鲜与就近前往百货及美术馆避寒。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "巴西一养老院发生重大火灾，至少14人不幸遇难",
+              "body": "年末全球公共安全警钟长鸣，巴西一家养老设施突发严重火灾导致至少14死，当地已紧急启动全国老年照护机构消防排查。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            },
+            {
+              "title": "美国圣诞强风暴导致大规模断电并打乱假日航空出行",
+              "body": "北美同步遭受强冬季风暴袭击，多个州出现大面积停电与航班取消，显示全球极端冬季天气正对欧美亚交通与电网韧性发起集中考验。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "2026年12月26日（土） 第五面",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本今冬最强寒潮进入次日峰值，北陆预计再降80cm大雪",
+              "body": "12月27日（周日）傍晚前，日本北陆降雪量预测高达80厘米，中国地方、近畿与东海达60厘米；东京、大阪、名古屋最高仅6–7°C，归省与返程务必关注JR及高速管制。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            },
+            {
+              "title": "中国0°C线明晨南压至华南北部，南方多地迎入冬最冷早晨",
+              "body": "中央气象台预报27日早晨最低气温0°C线将抵云南东部、贵州南部与华南北部一带，福建东部及广东东北部防寒防风进入关键窗口。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "中国天气网",
+              "sourceURL": "http://news.weather.com.cn/2026/12/4910506.shtml"
+            },
+            {
+              "title": "东京涩谷“青之洞窟”迎2026年最终闭幕夜",
+              "body": "12月27日（周日）为代代木公园至涩谷公园通约50万颗蓝光灯饰收官之夜，天气晴冷（最高7°C），建议17时刚亮灯时段避开最冷晚风前往。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide / 综合",
+              "sourceURL": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html"
+            },
+            {
+              "title": "京都大学博物馆《野性的目光：自然探索者伊谷纯一郎》明日闭幕",
+              "body": "展示日本灵长类学与自然田野调查先驱伊谷纯一郎手稿与珍贵影像的专题展将于12月27日收官，适合在京都室内避寒收尾。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide",
+              "sourceURL": "https://www.musa.guide/zh-HK/discover/kyoto/exhibitions/december-2026"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "札幌新千岁与日本海侧航班继续受暴风雪除冰影响",
+              "body": "鉴于札幌积雪已达65厘米且暴风雪警报持续，12月26—27日上海浦东/天津滨海往返札幌新千岁、富山及新潟等航线面临延误或备降风险；建议旅客及时开启航司推送并核查最新值机状态。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179468"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京国立博物馆：法隆寺宝物馆与黑田纪念馆年末典藏展",
+              "body": "作为日本四大国立博物馆之首，东京国立博物馆年末持续开放典藏精华与主题展厅，汇集跨越千年的佛教造像、古美术书画与明治洋画名作（出发前请核对年末年始休馆日程）。",
+              "imageURL": "https://www.japan-guide.com/g18/3054_tokyo_01.jpg",
+              "imageCaption": "东京国立博物馆本馆外景（Japan Guide）",
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/modules/r_calender/?lang=zh_cn"
+            },
+            {
+              "title": "上海博物馆东馆：晴冷周末室内赏青铜与陶瓷重器",
+              "body": "寒潮晴冷天气正适合走进上海博物馆东馆，中国古代青铜馆、雕塑馆与历代陶瓷馆以宽敞通透的现代空间呈现中华礼乐文明，兼顾人文深度与舒适避寒体验。",
+              "imageURL": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanghai_Museum_East.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+              "imageCaption": "上海博物馆东馆外景（Wikimedia Commons）",
+              "sourceName": "上海博物馆东馆",
+              "sourceURL": "https://en.wikipedia.org/wiki/Shanghai_Museum_East"
+            },
+            {
+              "title": "京都国立博物馆：《层层历史：名器茶具与其收纳盒》重开新展",
+              "body": "京都国立博物馆12月22日重开，推出国宝级井户茶碗“喜左卫门”与历代名器桐箱丝袋特展，并同步上线迎2027生肖羊年专题《山羊与羔羊》，看点十足。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide",
+              "sourceURL": "https://www.musa.guide/zh-HK/discover/kyoto/exhibitions/december-2026"
+            },
+            {
+              "title": "演展书影精选：吉卜力制作《白隐禅意》与池大雅250周年展",
+              "body": "京都市京瓷美术馆12月17日新启由吉卜力工作室制作的《白隐禅意》特展，结合江户禅僧白隐慧鹤书画与全新影像；京都文化博物馆同步呈献文人画家池大雅逝世250周年纪念展。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Musa Guide",
+              "sourceURL": "https://www.musa.guide/zh-HK/discover/kyoto/exhibitions/december-2026"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "大雪（おおゆき）・深雪（みゆき）",
+              "body": "与节气「大雪」同名，作季语时指漫天飞雪、积雪盈尺的严冬盛景。本日札幌积雪破65厘米、鸟取6小时狂降40厘米，正是日本列岛最为凛冽真实的冬日写照。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "这一年的最后一个周末，老天爷用一场席卷东亚的强寒潮给2026年画下了凛冽的注脚。札幌六十五厘米的厚雪与南压到华南的零度线，让人们不得不放慢脚步、取消远行；而在新闻另一端，西方民众对AI的疑虑超过半数，日本则把后量子密码提上了国家日程。窗外风雪呼啸，东京与上海的博物馆展厅里，千年前的茶碗与青铜器却依然静默温暖。愿你这个周六安然避寒，留点余闲给自己。"
+      }
+    }
+  ]
+}
