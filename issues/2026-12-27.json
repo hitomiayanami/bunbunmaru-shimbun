@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-27",
+  "editionTitle": "文々。新聞　2026年12月27日（日）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）6天 ｜ 中国：周日双休尾声，明启收官工作周（无调休） ｜ 日本：日曜日年末连休中，明日（12/28）迎行政机关「御用納め」 ｜ 下个法定假期：中国元旦 / 日本元日均剩 5 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 161.862 ｜ USD/CNY 6.7060 ｜ CNY/JPY 24.1368（周末休市，沿用12/24–25收盘基准）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "周末休市 ｜ 周五（12/25）收盘：日经225 60,245.04（▼ 370.35 / ▼ 0.61%）｜ 上证 3,557.74（▼ 0.73%）｜ 深成 ▼ 1.60% ｜ 韩国KOSPI 5,246.43（12/24收，▲ 0.44%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "周末休市 ｜ 12/24半日市收盘：标普500 7,430.93（▲ 0.71%）｜ 纳斯达克 25,187.15（▲ 0.63%）｜ 道琼斯 50,539.15（▲ 0.86%）｜ SOX ▼ 0.90%"
+    },
+    {
+      "label": "头版要点",
+      "value": "东京都心今晨迎今季首个冰点冬日（-1.0°C）、北海道陆别町低至-32.1°C；天津解除寒潮蓝警，上海明日转晴但污染加重；中国商务部完成对美两起贸易壁垒调查择机公布；日本拟补贴本土先进药物制造应对特朗普药价政策。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2026年12月28日 月曜 · 御用納め）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "晴 · -1°C/9°C",
+      "meta": "降水概率 10% · 早间9时与晚间18时重度污染、夜间严重污染",
+      "advice": "最高气温较今日回升5°C，但早间冰点寒意十足且静稳天气导致污染物堆积，外出通勤务必佩戴KN95口罩并减少晨练。轨交与高铁运行平稳。",
+      "url": "https://weathernews.com/news/zh-TW/cn-east/2026/12/27/weather-3018/"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴间多云 · -4°C/4°C",
+      "meta": "寒潮蓝色预警已解除 · 体感-6°C/3°C · 明起尾号限行轮换",
+      "advice": "强冷空气基本结束，午后温和不少，但早晚仍低于冰点，建议保暖羽绒配围巾。12/28（周一）限行尾号4和9，京津城际运行正常。",
+      "url": "http://news.enorth.com.cn/system/2026/12/27/060137805.shtml"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴冷 · 晨约0°C",
+      "meta": "今晨首测-1.0°C冬日 · 明日早间路面冻结注意 · 空气良",
+      "advice": "虽白日晴朗，但“御用納め”通勤早晨体感刺骨，务必厚大衣加手套防寒。首都圈电铁正常，涉山间与日本海侧联运线路留意余雪晚点。",
+      "url": "https://tenki.jp/forecaster/s_ono/2026/12/23/41741.html"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "晴冷 · 晨约1–2°C",
+      "meta": "今晨最低1.5°C创今季新低 · 干燥寒风 · 空气良",
+      "advice": "早间湿冷叠加路面暗冰风险，建议穿着保暖防滑鞋靴。JR西日本与近畿北陆线仍需核查岛根/福井一带大雪停运与延误公告。",
+      "url": "https://weathernews.jp/news/202612/270061/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "严寒 · 晨约1°C",
+      "meta": "今晨最低1.0°C · 东海至28日晨仍存大雪残余 · 空气良",
+      "advice": "早间结冰风险显著，内搭发热打底外穿厚羽绒为宜。东海道新干线名古屋—米原区间及岐阜高地路段继续留意降雪积冰限速。",
+      "url": "https://www.fnn.jp/articles/-/1179681"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "多云微冷 · 晨约1°C",
+      "meta": "今晨最低0.7°C · 寒潮余波渐退 · 空气良",
+      "advice": "晨间海风寒意明显，建议备好防风外套与保暖围巾。九州新干线与市内地铁基本恢复平稳，郊区早晨注意桥面霜冻。",
+      "url": "https://weathernews.jp/news/202612/270061/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】防灾追踪：东京都心迎今季首个冰点冬日，日本海侧大雪持续、天津解除寒潮蓝警",
+    "body": "年末强寒潮在12月27日迎来东西冷暖分野的新节点。日本方面，冷空气核心盘踞列岛上空，今晨北海道陆别町气温骤降至惊人的 -32.1°C，札幌低至 -11.3°C，东京都心观测到 -1.0°C 正式迎来2026年入冬首个“冬日”，大阪（1.5°C）、名古屋（1.0°C）与福冈（0.7°C）同步刷新今季最低纪录；日本海侧大雪仍未停歇，福井大野市27日单日积雪达37厘米，岛根松江多趟特急列车停运导致车站大排长龙，气象厅预测至28日晨北陆与东海仍可再增60厘米积雪并伴随雪崩风险。中国方面，天津市气象台已于27日09时48分解除寒潮蓝色预警，明起进入晴冷回升通道，且周一至周四新一轮尾号限行同步启动；上海明日虽放晴升温至9°C，但高压东扩静稳天气将诱发重度至严重空气污染，出行建议佩戴KN95口罩。明日（12月28日）为日本政府机关「御用納め」，通勤与返乡叠加早间结冰，务必预留充足出行时间。",
+    "imageURL": "https://images.selfguidejapan.com/blog/kyoto-in-winter-hero-yasaka-snow.jpg",
+    "imageCaption": "日本冬季雪景与传统街区（Self Guide Japan）",
+    "sources": [
+      {
+        "label": "日本雪情",
+        "name": "FNN 日本海侧大雪与都心首个冬日",
+        "url": "https://www.fnn.jp/articles/-/1179796"
+      },
+      {
+        "label": "全国低温",
+        "name": "Weathernews 东京冰点与全国最低温",
+        "url": "https://weathernews.jp/news/202612/270061/"
+      },
+      {
+        "label": "上海污染",
+        "name": "Weathernews 12月28日上海预报",
+        "url": "https://weathernews.com/news/zh-TW/cn-east/2026/12/27/weather-3018/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "2026年12月27日（日） 第一面",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "商务部对美两起贸易壁垒调查到期完成，将择机公布结论",
+              "body": "12月27日为中方对美两起贸易壁垒调查（反制美方301调查）延期到期日。台媒与市场消息称调查已完成并将择机公布，外界视为中美贸易休战延至2027年7月背景下的重要谈判筹码。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "经济日报 / 联合新闻网",
+              "sourceURL": "https://money.udn.com/money/story/5603/9964863?from=edn_related_storybottom"
+            },
+            {
+              "title": "国家数据局绘就“数据市场+数字社会”路线图，出台词元供给政策",
+              "body": "国家数据局12月27日明确，将研究出台促进大模型词元（Token）高质量生产供给与服务消费政策，加快构建词元计量计费与质量评测标准体系，并于2027年深入实施城市数字更新行动。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "央视网",
+              "sourceURL": "https://news.cctv.com/2026/12/27/ARTIShmOU0bW8Giqaw17iFYH261227.shtml"
+            },
+            {
+              "title": "天津正式解除寒潮蓝色预警，中心城区最低-7°C过渡回升",
+              "body": "天津市气象台12月27日09时48分解除寒潮蓝色预警，强冷空气基本结束。今日北部地区仍低至-13°C，明日周一晴间多云回升至-4°C至4°C。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "北方网",
+              "sourceURL": "http://news.enorth.com.cn/system/2026/12/27/060137805.shtml"
+            },
+            {
+              "title": "天津公布新一轮尾号限行轮换：元旦假期1/1–1/3不限行",
+              "body": "天津交管部门提示，2026年12月28日至31日机动车尾号限行分别轮换为4和9、5和0、1和6、2和7；2027年1月1日至3日元旦假期全市及外埠小客车均不限行。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.thepaper.cn/newsDetail_forward_34796328"
+            },
+            {
+              "title": "上海明日放晴升温至9°C，但大气静稳将现重度至严重污染",
+              "body": "受高压东扩影响，上海12月28日以晴天为主、午间较今日回暖5°C，但早间9时及傍晚18时达重度污染、夜间21时或触严重污染，市民须做好呼吸道防护。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-TW/cn-east/2026/12/27/weather-3018/"
+            },
+            {
+              "title": "中国“贸易休战+科技博弈”双线并行，半导体应对引发市场关注",
+              "body": "面对美国国会通过《出口管制现代化法案》及特朗普表态将签字，中方一方面维持贸易磋商通道，另一方面储备贸易壁垒调查工具并加速本土芯片与应用生态迭代。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "经济日报 / 联合新闻网",
+              "sourceURL": "https://money.udn.com/money/story/5603/9964863?from=edn_related_storybottom"
+            },
+            {
+              "title": "国内进入2026年最后一个工作周，元旦3天小长假倒计时5天",
+              "body": "明日（12月28日）起中国迎来年内收官的4个工作日（12/28–12/31），无周末调休补班；紧接2027年1月1日（周五）至3日（周日）元旦假期。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "澎湃新闻",
+              "sourceURL": "https://m.thepaper.cn/newsDetail_forward_34796328"
+            },
+            {
+              "title": "全国城市数字更新行动明年提速，赋能数字消费与算力治理",
+              "body": "围绕数据要素市场化改革，国家数据局2027年将统筹推进公共数据授权运营与城市智能化升级，以规范合规的词元流通体系助力AI产业高质量发展。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "央视网",
+              "sourceURL": "https://news.cctv.com/2026/12/27/ARTIShmOU0bW8Giqaw17iFYH261227.shtml"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "2026年12月27日（日） 第二面",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本拟设立新机制补贴本土先进药物制造，应对美药价政策冲击",
+              "body": "《读卖新闻》12月27日披露，鉴于特朗普政府药价政策对全球医药市场构成威胁，日本经济产业省将创立专项补贴制度，扶持再生医疗与生物药等先进药物本土研发生产并强化供应链。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "日本主要车企2027财年起密集推出AI驱动驾驶辅助系统",
+              "body": "时事通信12月27日报道，日本各大汽车制造商将在2027财年陆续发布搭载新一代AI高级驾驶辅助系统（如Wayve等端到端AI技术）的量产车型，力图追赶中美智驾梯队。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/"
+            },
+            {
+              "title": "东京都心今晨首测 -1.0°C 冰点冬日，北海道陆别町骤降至 -32.1°C",
+              "body": "最强寒气令日本多地刷新今季最低温：东京都心迎首个冬日，札幌 -11.3°C、仙台 -5.0°C、大阪 1.5°C、名古屋 1.0°C、福冈 0.7°C，明日晨路面结冰风险高。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/270061/"
+            },
+            {
+              "title": "日本海侧大雪警报不断：福井大野单日37cm、松江特急停运排长龙",
+              "body": "FNN报道，受冬型气压配置持续影响，岐阜等地发布大雪警报，福井县大野市27日新增37厘米积雪；岛根县松江市因大雪停运特急列车，车站退改票窗口大排长队。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179796"
+            },
+            {
+              "title": "日本脑死亡器官捐献人数创历史新高",
+              "body": "《日本时报》12月27日消息称，日本今年来自脑死亡捐献者的器官移植捐献案例刷新历史纪录，社会对器官捐献制度的认知与医疗协调体系效率持续提升。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/"
+            },
+            {
+              "title": "日本政府机关明日（12/28）迎“御用納め”，开启6天年末年始假期",
+              "body": "依据《行政机关休假法》，日本中央及地方官公厅将于明日完成2026年最后一天办公，12月29日至1月3日连休6天，2027年1月4日（周一）开工。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "共同社PRWire",
+              "sourceURL": "https://kyodonewsprwire.jp/corp/shioj/13630/"
+            },
+            {
+              "title": "下周日本股市迎“大纳会”收官：6万点关口与日银纪要成焦点",
+              "body": "在12月28—30日年内最后三个交易日中，日本央行会议“主要意见”披露与美国芯片管制落地动态，将决定日经225能否稳守60,000点上方收官。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "外为どっとコム",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+            },
+            {
+              "title": "MynaPortal数据泄露引发关注，日本推进AI自杀预防与外国代理人登记",
+              "body": "日本内政近期围绕Mynaportal信息泄露加强审查，同时政府着手推进AI辅助自杀预防研究及强化外部渗透透明度的“外国代理人登记”制度。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "以军打击黎巴嫩贝鲁特附近目标，成6月停火以来最严重违约",
+              "body": "《卫报》12月27日消息称，以色列对贝鲁特周边所谓“军事目标”发动打击，被视为今年6月达成停火协议以来最严重的破坏停火事件，中东局势再度陡升。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "美国国会议员拉响警报：特朗普暗示可能对古巴采取军事行动",
+              "body": "随着华盛顿对拉美施压加剧，多名美国议员对总统公开暗示对古巴军事行动“可能迫在眉睫”表示高度忧虑，敦促白宫遵循国会战争授权程序。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "荷兰法院以个人隐私侵权为由下令禁售 Meta 智能眼镜",
+              "body": "在欧洲对穿戴式摄像头监管收紧之际，荷兰一家法院正式裁定禁止在当地销售Meta智能眼镜，开创了司法层面全面禁售主流AI视觉穿戴设备的先例。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "以色列爆发反对新政府大规模抗议并演变为严重冲突",
+              "body": "以色列多地爆发针对新内阁施政方案的大规模示威，部分抗议活动升级为严重暴力冲突，国内政治撕裂在岁末进一步显现。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "美国移民局ICE 12月在押人员死亡3人，创下严峻纪录",
+              "body": "美国移民执法体系人道争议升温，12月单月已有3名被拘留者在ICE关押期间身亡，叠加联邦法官此前要求公开最终遣返令在押者位置的裁定，监督压力剧增。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "澳洲迎本季首个热带气旋，另两州拉响灾难级山火警报",
+              "body": "南半球盛夏极端天气并发：澳大利亚一州严阵以待本季首场气旋登陆，另外两州则因高温干燥面临“灾难级”森林大火威胁。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "2026年12月27日（日） 第三面",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "OECD经济观察：AI模型成本降五倍，但仅20%员工在核心任务中使用",
+              "body": "《卫报》12月27日专栏指出，尽管达2025年初顶尖水准的模型成本已骤降80%，但全球不到四分之一企业启用AI，OECD 38国仅20%员工将AI用于核心业务，实际宏观拉动仍有限。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "美国734名高管调查：超80%计划投AI，仅14%大企业愿砸逾500万美元",
+              "body": "数据揭示企业端对AI投入保持审慎：隐私泄露、数据偏见及网络攻击风险抑制了大规模核心部署，如何跨过ROI验证门槛成为2027年全球SaaS与大模型行业最大考验。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "中美贸易壁垒调查悬念待解，休战延至2027年7月成市场定心丸",
+              "body": "虽然半导体管制立法引发局部摩擦，但中美贸易整体休战框架已延至2027年7月10日，中方对美两项调查结论的发布时机与力度将成元旦前后市场情绪风向标。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "经济日报 / 联合新闻网",
+              "sourceURL": "https://money.udn.com/money/story/5603/9964863?from=edn_related_storybottom"
+            },
+            {
+              "title": "日本2027年度政府宣传预算拟飙升至300亿日元",
+              "body": "随着日本新年度预算案细节陆续浮出水面，政府公关宣传经费大幅扩容至300亿日元引发在野党与纳税人对财政效率的热议。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "日本医药供应链补贴新政启动，力保再生医疗与生物药产能留驻",
+              "body": "面对美国药价政策改革可能引发的跨国药企投资转移，日本通过财税激励与人才扩容举措稳固国内先进制药制造基地，相关生物医药设备股受到关注。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "日本威士忌有望获“地理标志（GI）”正式认定，明确生产标准",
+              "body": "日本相关部门正推进“日本威士忌”GI认证落地并厘清酿造与陈年标准，有望进一步提升高溢价酒类在欧美及亚洲高端烈酒市场的品牌保护力。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "东京明日迎年末最后完整交易周，聚焦日银意见摘要与美股动向",
+              "body": "12月28日（周一）全球股市重启交易，市场将重点消化假日积累的欧美地缘风险、日本寒潮物流成本影响以及日本央行最新货币政策沟通。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "外为どっとコム",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+            },
+            {
+              "title": "特朗普称美国人口萎缩为“重大胜利”，经济学界担忧就业供给",
+              "body": "围绕移民收紧带来的劳动力总量变化，经济学家警告人口放缓将推升服务业薪资通胀并削弱长期增长潜力，美国政策取向争议持续发酵。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "AI态度东西分化显著：日本68%受访者对AI感到兴奋",
+              "body": "对比西方民众普遍疑虑，《卫报》引用调查指出日本仅32%受访者表示担忧，高达68%对AI前景感到兴奋；发展中经济体同样有约三分之二保持乐观。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "荷兰禁售Meta智能眼镜，引发全球AI穿戴隐私合规多米诺效应",
+              "body": "继多国掀起针对无感摄像智能眼镜的抵制潮后，荷兰司法禁令为欧盟《AI法案》与GDPR执行树立严格标杆，厂商被迫加快研究硬件物理遮蔽与强制提示方案。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "中国加速构建Token（词元）计量计费与评测国家标准",
+              "body": "国家数据局布局词元生产与消费流通市场，意味着大模型推理服务正由早期“野蛮算力补贴”转向标准化、可审计、可定价的新型数字公共基础设施。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "央视网",
+              "sourceURL": "https://news.cctv.com/2026/12/27/ARTIShmOU0bW8Giqaw17iFYH261227.shtml"
+            },
+            {
+              "title": "日本车企联手Wayve等初创推进端到端AI智驾量产",
+              "body": "经过2026年11月在东京道路实测后，日本主流车企敲定2027财年量产规划，力求用纯视觉/多模态AI算法弥补传统规则式ADAS在复杂城区路况下的短板。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/"
+            },
+            {
+              "title": "极端厄尔尼诺“哥斯拉”风险升温，专家预测将重启美国气候关注",
+              "body": "气候科学界警告强厄尔尼诺特征在年末加速凝聚，2027年全球极端高温、暴雨与农业歉收波动恐促使各国重新加码气候预警与电网韧性投入。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "年末影像固件与稳定维护：拍摄前切忌临场升级",
+              "body": "面向2027元旦与春节出游拍摄，多家影像媒体提醒提前完成相机与镜头固件验证（如富士XF 1.10版、尼康ZR 2.00版及佳能R8 II 1.0.1版），并保留旧版操作笔记防兼容故障。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Visual Creative Lab",
+              "sourceURL": "https://visualcreativelab.com/2026/12/17/camera-firmware-updates-december-2026-canon-nikon-sony-fujifilm/"
+            },
+            {
+              "title": "AI网络安全风险预警抬升企业IT防御预算",
+              "body": "在自动化渗透与深度伪造攻击激增的警示下，欧美日大型机构正将2027年科技支出重心由纯粹生成式应用转向零信任身份验证与AI威胁检测。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "日本京成押上线脱轨事故持续影响线路检修与运营安全评估",
+              "body": "东京都内京成押上线近期发生脱轨后部分区间仍暂停运营，铁路系统在年末大客流叠加寒潮结冰背景下的监测与应急响应引发广泛关注。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "2026年12月27日（日） 第四面",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "FDA批准FoundationOne CDx成Augtyro治疗ROS1+晚期NSCLC首个伴随诊断",
+              "body": "Foundation Medicine于12月下旬宣布，FoundationOne CDx获美国FDA批准作为BMS Augtyro (repotrectinib)的伴随诊断，成为全美首个覆盖该药ROS1阳性晚期非小细胞肺癌适应症的CDx。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "Guardant360 CDx获欧盟IVDR批准，用于乳腺癌camizestrant伴随诊断",
+              "body": "Guardant Health液体活检平台获得欧盟IVDR CE认证，用于筛选可能受益于阿斯利康ER+/HER2-晚期乳腺癌新药camizestrant的患者，推动动态监测常规化。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "Natera Signatera获日本PMDA批准作为肌层浸润性膀胱癌（MIBC）CDx",
+              "body": "肿瘤定制化ctDNA MRD检测Signatera在日本获PMDA伴随诊断批准，标志液体活检复发监测在亚太临床准入与医保衔接上取得里程碑式突破。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "FDA批准罗氏oral SERD新药Wilserdly用于ESR1突变晚期乳腺癌",
+              "body": "FDA批准罗氏新一代口服SERD药物giredestrant联合依维莫司治疗ER+/HER2-且携带ESR1突变的晚期乳腺癌成人患者，进一步扩大外周血ESR1突变检测需求。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "CellCarta携手沃特世（Waters）深化CDx与新一代流式细胞术合作",
+              "body": "全球CRO机构CellCarta与仪器巨头Waters达成战略伙伴关系，联合推进复杂生物标志物伴随诊断及高维流式检测开发，加速药企临床转化。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "《Nature》NeoCOAST-2：围术期ctDNA动态清除与pCR互补指导NSCLC分层",
+              "body": "可切除NSCLC患者接受新辅助治疗后，外周血ctDNA清除状态联合病理完全缓解（pCR）显著增强复发风险分层能力，为个体化辅助升/降阶治疗提供依据。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Nature / PubMed",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42927884/"
+            },
+            {
+              "title": "《NEJM》Beamion LUNG-1：HER2突变NSCLC一线zongertinib中位PFS 14.4个月",
+              "body": "高选择性不可逆HER2-TKI在一线初治ERBB2突变晚期NSCLC中展现持久缓解与可控耐受性，进一步强化临床对高灵敏度HER2检测面板的刚需。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NEJM / BI",
+              "sourceURL": "https://www.boehringer-ingelheim.com/us/human-health/cancer/lung-cancer/nejm-publishes-results-patients-her2-mutant-nsclc"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "零下低温扫街防护：东京都心-1°C与北方严寒下的器材保养",
+              "body": "日本全国刷新今季低温，户外拍晨霜与箱根驿传预热车站横幅时，务必随身备两块贴身保温电池；进室内暖气房前先将相机装入密封袋防镜头结露。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/270061/"
+            },
+            {
+              "title": "富士静冈/京都古建静物与传统面具展拍摄建议",
+              "body": "静嘉堂文库美术馆正在举办传统面具主题特展，馆内暗调展柜拍摄应留意禁止闪光规定，建议使用大光圈定焦配合机身防抖并手动抑制ISO噪点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "高海拔与雾霾日上海晴冷拍摄：偏振镜与防尘建议",
+              "body": "明日上海早晚重度污染、午间放晴，外拍城市建筑轮廓时空气通透度受限，建议减少超长焦远眺，改用35mm/50mm中焦段记录街角冷暖光影与人文细节。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-TW/cn-east/2026/12/27/weather-3018/"
+            },
+            {
+              "title": "箱根驿传2027预热横幅现身东京各大车站",
+              "body": "随着新年临近，东京站及沿线主要枢纽已挂出2027年箱根驿传应援横幅，构成极具日本岁末年味与城市人文气息的抓拍题材。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本多地政府放弃设定生育率具体目标，转向务实育儿减负",
+              "body": "《读卖新闻》指出越来越多日本地方自治体不再机械设定生育率数字KPI，而改为评估政策对家庭实际经济与照护负担的缓解效果。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "日本柚子产业面临劳动力短缺，年末冬至与正月供货承压",
+              "body": "伴随农村老龄化加剧，传统柚子采摘人手不足引发产量下滑担忧，日本岁末调味与传统泡澡风俗面临成本上行压力。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "全美数百万人庆祝宽扎节（Kwanzaa）诞生60周年",
+              "body": "12月26—27日起美国各地迎来第60届宽扎节庆典，聚焦社区团结、文化传承与非裔家庭年底团聚。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+            },
+            {
+              "title": "日本传统大扫除与“すす払い”拉开正月序幕",
+              "body": "千叶县成田山新胜寺等传统名刹近日完成岁末拂尘清扫，配合各地商超门松就位，日本列岛正式迈入迎新模式。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "2026年12月27日（日） 第五面",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本政府行政机关2026年“御用納め”（12月28日）",
+              "body": "明日为日本国家及地方行政机关今年最后工作日，政务窗口随后休假至2027年1月3日；需办理住民票或印章证明者务必抓紧明日白天办理。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "共同社PRWire",
+              "sourceURL": "https://kyodonewsprwire.jp/corp/shioj/13630/"
+            },
+            {
+              "title": "全球主要股市周一重启，关注日股收官战与欧美地缘波动",
+              "body": "经历圣诞与周末休市后，A股、日股与美股明日恢复交易；日股本周仅剩3个交易日（12/28–30），紧盯日经6万点攻防。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "外为どっとコム",
+              "sourceURL": "https://www.gaitame.com/media/entry/2026/12/25/163956"
+            },
+            {
+              "title": "天津新一轮机动车尾号限行开启，上海防重度空气污染",
+              "body": "12月28日天津限行尾号4和9，晴冷微风；上海明日晴天升温至9°C但早晚重度污染，出行建议戴好口罩。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "澎湃新闻 / Weathernews",
+              "sourceURL": "https://m.thepaper.cn/newsDetail_forward_34796328"
+            },
+            {
+              "title": "奈良国立博物馆开启年末年始休馆（12/28–1/1）",
+              "body": "奈良国立博物馆公告将于明日（12月28日）起闭馆至2027年1月1日，计划关西新年看展的读者请提前调整路线至京都国博或1月2日后再访。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "奈良国立博物馆",
+              "sourceURL": "https://www.narahaku.go.jp/"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "明日日本海侧及北海道除雪压力犹存，跨城接驳须留余量",
+              "body": "28日晨日本海侧与东海部分地区仍有积雪结冰风险，往返札幌、新潟、小松及山阴方向旅客请提前核实航班与特急接驳状态；上海与天津机场起降整体平稳。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1179796"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "奈良国立博物馆：《春日若宫御祭的信仰与美术》（至1/17）",
+              "body": "日本四大国立博物馆之一的奈良国立博物馆西新馆正呈现《春日若宫御祭》特别陈列，并同步开放中国古代青铜器坂本收藏与佛像名品展（12/28–1/1休馆，新年1/2起恢复）。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "奈良国立博物馆",
+              "sourceURL": "https://www.narahaku.go.jp/"
+            },
+            {
+              "title": "九州国立博物馆：《卑弥呼之镜》与国宝《初音调度》预告",
+              "body": "九州国立博物馆正展出重磅特展《卑弥呼之镜：三角缘神兽镜与大和王权》（至1/11），并将于2027年1月1日起新春特别公开德川美术馆藏国宝《初音调度》。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "国立文化财机构",
+              "sourceURL": "https://www.nich.go.jp/exhibition/"
+            },
+            {
+              "title": "北京故宫博物院：晴冷冬日角楼倒影与常设珍宝馆漫游",
+              "body": "岁末京城晴冷空气通透，护城河畔故宫角楼与冬季常设珍宝、陶瓷展厅错峰体验佳，堪称年末感受东方宫廷美学与古建光影的经典去处。",
+              "imageURL": "https://www.ourchinastory.com/images/content/travel-leisure/2023/12/%E6%95%85%E5%AE%AE%E8%B3%9E%E9%9B%AA-%E8%A7%92%E6%A8%93_x1.jpg",
+              "imageCaption": "北京故宫冬日角楼与护城河倒影（Our China Story）",
+              "sourceName": "Our China Story",
+              "sourceURL": "https://www.ourchinastory.com/en/10914/Travel-in-winter%EF%BD%9CBest-way-to-enjoy-snow-in-the-Forbidden-City"
+            },
+            {
+              "title": "京都国立博物馆迎羊年特展 & 东京国立博物馆新春预告",
+              "body": "京都国博正举行新春专题《ひつじづくし—干支を愛でる—》（至2/7）；东京国博则将于2027年1月19日迎来开年大展《源氏物语：王朝的辉煌》。",
+              "imageURL": "https://roamtokyo.com/images/places/tokyo-station.jpg",
+              "imageCaption": "东京站与丸之内冬日清冷晨曦（Roam Tokyo）",
+              "sourceName": "国立文化财机构",
+              "sourceURL": "https://www.nich.go.jp/exhibition/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "冬日（ふゆび）・寒波（かんぱ）",
+              "body": "气象与季语中，全天最低气温低于 0°C 的日子称为「冬日」。本日（12月27日）东京都心观测到 -1.0°C，正式迎来2026年入冬首个冬日，宣告列岛进入最深寒的岁末时光。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "今晨推开窗，东京迎来了入冬第一个冰点冬日，远在北海道的陆别町更是冷到了零下三十二度。同一天，大洋彼岸的报告揭示全球仅两成职场人把AI真正用进了核心工作，而日本却有近七成受访者对AI满怀期待。世界总在冷与热、疑与信之间摇摆前行。明天就是日本官公厅的「御用納め」，中国也将踏入2026年最后四个工作日。不妨在年末收官前，给紧绷一年的自己倒杯热茶，静待新年阳光。"
+      }
+    }
+  ]
+}
