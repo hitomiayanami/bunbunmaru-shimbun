@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-28",
+  "editionTitle": "文々。新聞　2026年12月28日（月）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）5天 ｜ 中国：2026收官工作周推进中（无调休，剩3个工作日迎元旦3连休） ｜ 日本：今日「御用納め」已收官，明起官公厅进入6连休（12/29–1/3） ｜ 下个法定假期：中国元旦 / 日本元日均剩 4 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 162.894（今日急升约1日元） ｜ USD/CNY 6.7060 ｜ CNY/JPY 24.1368（12/24–25基准）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "周一交易重开：周五（12/25）收盘基准 日经225 60,245.04（▼ 0.61%）｜ 上证 3,557.74（▼ 0.73%）｜ 深成 ▼ 1.60% ｜ 韩国KOSPI 5,246.43（▲ 0.44%）｜ 东京股市仅剩12/29–30两日迎大纳会"
+    },
+    {
+      "label": "欧美股市",
+      "value": "12/24半日市收盘基准：标普500 7,430.93（▲ 0.71%）｜ 纳斯达克 25,187.15（▲ 0.63%）｜ 道琼斯 50,539.15（▲ 0.86%）｜ SOX ▼ 0.90%"
+    },
+    {
+      "label": "头版要点",
+      "value": "美国打击古巴无人机与导弹项目；特朗普批芯片管制法案涉台言论引反弹；新加坡正式起诉Megaspeed非法转移英伟达AI芯片；中国日均词元调用量破1,200万亿、吉利星座一期72星组网完成；USD/JPY逼近163。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2026年12月29日 火曜 · 年末休暇开始）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "晴 · 3°C/11°C",
+      "meta": "降水概率 10% · 早晨严重污染、上午重度、下午转轻、傍晚中度",
+      "advice": "午间晴暖回升至11°C，但早晨严重污染务必佩戴KN95口罩并将户外锻炼移至午后。长袖毛衣叠穿外套，轨交与高铁运行平稳。",
+      "url": "https://weathernews.com/news/zh-CN/china/2026/12/28/weather-8075/"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴 · -4°C/6°C",
+      "meta": "微风晴冷 · 体感温和回升 · 明日周二尾号限行5和0",
+      "advice": "白天最高气温回升至6°C，较周末明显缓和，但早晚仍低于冰点需注意头颈保暖。12/29限行尾号5和0，京津城际运行正常。",
+      "url": "https://www.163.com/dy/article/LF46CH5V0545BQ6G.html"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴朗 · 最高约10°C+",
+      "meta": "晨间冷意较28日减弱 · 全日晴空 · 空气良",
+      "advice": "阳光充足、午间回暖至10°C以上，适合年底大扫除或晚间丸之内灯光漫步。早晚仍冷建议大衣配围巾，首都圈铁道运行平稳。",
+      "url": "https://weathernews.jp/news/202612/280231/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "多云间晴 · 约10°C+",
+      "meta": "云量稍增但无明显降水 · 空气良",
+      "advice": "白天寒意有所缓和，外出备防风外套即可。跨年归省客流逐步升温，JR西日本与关西私铁运行基本恢复常态。",
+      "url": "https://weathernews.jp/news/202612/280231/"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "多云见日 · 约10°C",
+      "meta": "东海云量略多但天气总体平稳 · 空气良",
+      "advice": "早晨结冰压力下降，内搭针织外穿羽绒或呢大衣较为舒适。东海道新干线名古屋—米原区间运行正常。",
+      "url": "https://weathernews.jp/news/202612/280231/"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "晴间多云 · 约10°C+",
+      "meta": "西日本日照可及 · 无明显降雨 · 空气良",
+      "advice": "午后体感舒适，海风稍凉备围巾。九州新干线与福冈机场起降运行平稳，适合安排年末采买。",
+      "url": "https://weathernews.jp/news/202612/280231/"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】岁末冬季点灯与科技地缘风暴：丸之内暖灯映东京、豫园筹备灯会，全球芯片暗战骤然升级",
+    "body": "随着日本官公厅今日（12月28日）完成“御用納め”，东京以晴朗回暖姿态迎来年末休暇——明日关东至西日本白天普遍升至10°C以上，丸之内仲通香槟金冬日点灯正值赏拍佳期，上海豫园商城亦渐次亮起迎新彩灯。然而在全球政经舞台，岁末风浪远未停歇：过去24小时内，美国对古巴无人机与导弹项目发动打击引发国际震惊；特朗普在社交平台猛烈抨击国会《2026出口管制现代化法案》时提及“几乎所有芯片都产自中国（台湾）”，引发台湾方面强烈反弹；与此同时，新加坡司法部门正式起诉Megaspeed International涉嫌非法转移英伟达AI芯片，强调绝不容许本国沦为绕开出口管制的通道。在太平洋另一侧，中国日均大模型词元（Token）调用量已突破1,200万亿，吉利星座一期72颗卫星完成全球组网，2027年全球科技与地缘格局正在岁末灯火中加速重塑。",
+    "imageURL": "https://www.gotokyo.org/en/spot/ev002/images/ev002_main_gd10143.webp",
+    "imageCaption": "东京丸之内冬季点灯夜景（GO TOKYO 官方）",
+    "sources": [
+      {
+        "label": "东京点灯",
+        "name": "GO TOKYO 丸之内冬季点灯指南",
+        "url": "https://www.gotokyo.org/en/spot/ev002/index.html"
+      },
+      {
+        "label": "芯片暗战",
+        "name": "Al Jazeera 特朗普芯片法案言论与古巴空袭",
+        "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+      },
+      {
+        "label": "新加坡起诉",
+        "name": "AP / NPR 新加坡起诉非法转移英伟达芯片案",
+        "url": "https://www.kgou.org/politics-and-government/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "tabLabel": "第一面",
+      "fullLabel": "2026年12月28日（月） 第一面",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中国日均词元（Token）调用量突破1,200万亿，2027定为“数智驱动提升年”",
+              "body": "国家数据局披露，截至2026年11月底我国日均词元调用量已超1,200万亿，较2024年初的1,000亿实现几何级跨越。全国数据工作会议正式将2027年定为“数智驱动数据要素价值释放提升年”。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b31c44ee4b0a99eedc71e53.html"
+            },
+            {
+              "title": "捷龙三号一箭12星成功发射，吉利星座一期72颗卫星全部部署完成",
+              "body": "12月27日太原卫星发射中心在山东海阳附近海域发射捷龙三号运载火箭，将吉利星座07组12颗卫星送入预定轨道，标志中国商业航天低轨物联网星座一期72星全面组网，具备全球通信服务能力。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "香港新闻网 / 天下杂志",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "全国工信工作会议明确2027路线：推进6G创新、建设超大规模智算集群",
+              "body": "12月25—26日在京召开的全国工业和信息化工作会议部署明年任务，强调加快新一代通信网与6G研发，建设超大规模智算集群，并制定“人工智能+平台经济健康发展”政策措施。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b31c44ee4b0a99eedc71e53.html"
+            },
+            {
+              "title": "《人民日报》岁末盘点：“九章四号”与长征十号乙一子级回收成年度亮点",
+              "body": "12月28日《人民日报》撰文回顾“十五五”开局科技创新成果，点名“九章四号”量子计算原型机、长征十号乙运载火箭一子级可回收突破以及BESⅢ首次证明胶球新物质形态。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "人民网",
+              "sourceURL": "http://cpc.people.com.cn/n1/2026/1228/c64387-40858888.html"
+            },
+            {
+              "title": "央视总台发布“人工智能+传媒”底座，“央智传”将视频带宽压至1/10",
+              "body": "12月28日中央广播电视总台集中展示自主可控AI传媒技术：“央智传”将视频编码为“词元流”使传输带宽降至十分之一以内，同步推出主流价值语料底座“央智闻”与“央智枢”。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 央视",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            },
+            {
+              "title": "江苏交控开放150GB真实路网数据，低空巡检迈向“现场验证”阶段",
+              "body": "首届江苏“创青春”AI+交通创新大赛12月28日收官，将考场设于真实桥隧与改扩建现场；同时中国联通为2027长春大冬会建成5G-A低空巡线体系，雪道巡检缩短至分钟级。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 新华每日电讯",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            },
+            {
+              "title": "中国多家中企与播客平台反制Anthropic，抵制AI版权“双重标准”",
+              "body": "围绕全球范围内对AI公司销毁纸书及版权不公的批评，中国播客基础设施平台Wavpub等多家中企宣布限制Claude及其AI智能体访问自身语料与作品。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "天下杂志 / 环球时报",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "上海明日晴暖11°C但早间严重污染，天津周二限行尾号5和0",
+              "body": "12月29日上海以晴为主、早间严重污染上午重度、下午转轻；天津晴冷微风回升至6°C，但跨年冷空气将在12月31日带来新一轮降温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-CN/china/2026/12/28/weather-8075/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p2",
+      "tabLabel": "第二面",
+      "fullLabel": "2026年12月28日（月） 第二面",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本中央及地方官公厅今日“御用納め”，明起迎6天年末年始休假",
+              "body": "12月28日广岛县厅、冲绳县厅及福岛县川俣町等全国官公厅举行岁末大扫除与收官训示，冲绳首里城复兴课回顾了2026年11月正殿重建完成的重要里程碑，1月4日正式开工。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN / 冲绳电视",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180058"
+            },
+            {
+              "title": "USD/JPY 今日急升约 1 日元至 162.894，逼近 163 关口",
+              "body": "12月28日东京及全球汇市交易重启后，美元兑日元从161.918一路攀升至162.894（日内涨约0.6%），再度引发市场对日本财务省汇率口头干预与进口通胀的警惕。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Google Finance",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "明日关东至西日本天气明显转暖至10°C+，北日本与北陆仍防暴风雪雷电",
+              "body": "Weathernews预测12月29日北海道及东北日本海侧断续降雪，北陆沿岸伴随雷雨及霰；但东京、大阪、福冈将放晴回暖至10°C以上，利好年底返乡。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/280231/"
+            },
+            {
+              "title": "日本执行两名死刑犯处决，引发人权团体关注",
+              "body": "据半岛电视台等国际媒体12月28日报道，日本法务部门于年末执行两名死刑犯处决，死刑制度存废再度成为日本国内与国际舆论热点。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "东京国立博物馆预告2027开年阵容：国宝《松林图屏风》与FF40周年展",
+              "body": "东博1月1日至17日将在本馆国宝室展出长谷川等伯《松林图屏风》，1月19日起于平成馆举办《最终幻想40周年纪念展》，并设迎羊年特展与能登文化节。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "东京都台东区 / 东博",
+              "sourceURL": "https://www.culture.city.taito.lg.jp/zh-tw/news/43669"
+            },
+            {
+              "title": "本周三（12/30）东京证交所迎“大纳会”，日经6万点成多空分水岭",
+              "body": "伴随年末仅剩12月29日与30日两个交易日，市场高度关注日经225能否在美方芯片法案争议及日元逼近163背景下稳守60,000点上方迎新年。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Diamond ZAi",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            },
+            {
+              "title": "日本工薪族关注1/9–1/11“成人之日”三连休，开工一周即再休",
+              "body": "依据2027年历法，1月4日开工后仅隔一个工作周便将迎来1月9日（土）至11日（月・成人の日）三连休，滑雪与温泉预订需求稳步走高。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180155"
+            },
+            {
+              "title": "4,100亿美元日本防卫预算重构引发亚太安全观察",
+              "body": "外媒聚焦日本规模达4,100亿美元的防卫体系全面升级计划，评估其在东亚地缘紧张与美国驻军费用协议新框架下的战略外溢效应。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美军对古巴发动打击，特朗普称目标为“无人机与导弹项目”",
+              "body": "半岛电视台12月28日急报，古巴上空传出爆炸声并升起浓烟；特朗普随后证实美军对古巴无人机及导弹计划实施打击，拉美地缘危机骤然升温。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "特朗普抨击芯片管制法案称“芯片产自中国（台湾）”，台方激烈反驳",
+              "body": "特朗普在Truth Social发文反对国会《2026出口管制现代化法案》时称几乎所有芯片均产自“中国（台湾！）”，台湾方面斥为“错误言论”并重申两岸互不隶属。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "新加坡正式起诉Megaspeed International，涉非法转移英伟达AI芯片",
+              "body": "12月28日新加坡国家法院开庭审理Megaspeed案，国务资政尚穆根强硬表态，绝不容许新加坡被利用为规避外国出口管制的中转通道。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / NPR",
+              "sourceURL": "https://www.kgou.org/politics-and-government/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
+            },
+            {
+              "title": "塞尔维亚政治地震：获学生力挺的教授当选总统",
+              "body": "半岛电视台报道，塞尔维亚大选爆出重大冷门，获得全国学生运动广泛支持的教授候选人成功当选总统，巴尔干政治版图迎来转折。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "伊朗称霍尔木兹海峡3艘油轮起火，贝鲁特工厂爆炸加剧恐慌",
+              "body": "中东航道与城市安全双重承压，伊朗通报霍尔木兹海峡发生3艘油轮起火事故，同日贝鲁特一座工厂发生剧烈爆炸引发当地民众忧虑。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "孟加拉国前总理哈西娜称遭禁入境，表示下月将再度尝试回国",
+              "body": "南亚政局波澜再起，流亡在外的孟加拉国前总理哈西娜表示其返国申请遭阻挠，并放话将在2027年1月再度尝试入境。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p3",
+      "tabLabel": "第三面",
+      "fullLabel": "2026年12月28日（月） 第三面",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "SK海力士正式启动HBM4E量产，三星电子紧随追赶",
+              "body": "伴随下一代AI加速卡对高带宽内存需求爆发，韩国SK海力士12月28日传出正式开启HBM4E量产消息，三星电子亦加快良率爬坡争夺2027订单。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "天下杂志 / 新华社",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "新加坡铁腕监管AI芯片转口贸易，亚洲半导体供应链合规承压",
+              "body": "随着Megaspeed案进入司法起诉程序，东南亚云服务商与数据中心进口高端GPU的终端用户核查与虚假申报审计料将全面收紧。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / NPR",
+              "sourceURL": "https://www.kgou.org/politics-and-government/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
+            },
+            {
+              "title": "外媒析中国2027经济：出口强劲但提振居民消费仍是头号课题",
+              "body": "分析指出中国作为全球第二大经济体迈入2027年时面临出口依赖度高与外部保护主义升温风险，如何释放内需消费潜力备受国际投资界关注。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "2027年临近：亚洲股市在AI热潮重燃与泡沫担忧间拉锯",
+              "body": "尽管市场对AI资本开支回报的忧虑有所缓解，但在霍尔木兹油轮起火与特朗普拒签芯片法案等多空消息交织下，年末交投波动显著放大。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "日元逼近163心理关口，亚洲外汇套息交易再度活跃",
+              "body": "受美联储高利率预期与岁末美元需求推动，USD/JPY单日跳涨约1日元至162.894，2027年初美日央行利差预期成汇市核心变量。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Google Finance",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            },
+            {
+              "title": "Diamond ZAi展望日经2027三大主线：物理AI、宇宙商业与稀土",
+              "body": "日本财经媒体预测年末年始（12/28–1/8）日经225波动区间为59,000至62,000点，并点名物理AI、商业航天及稀土供应链为明年核心成长主题。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Diamond ZAi",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            },
+            {
+              "title": "特朗普拒签国会出口管制法案，称将损害中美经贸关系",
+              "body": "在美中芯片博弈关键节点，白宫与国会围绕《2026出口管制现代化法案》爆发公开分歧，科技股投资者紧盯后续行政命令替代方案。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "本周宏观重磅预告：美FOMC纪要与中国12月制造业PMI压轴登场",
+              "body": "12月29日美国公布Case-Shiller房价指数，30日迎来FOMC会议纪要与东京大纳会，31日压轴发布中国12月制造业PMI。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Diamond ZAi / 株探",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "吉利低轨卫星物联网星座一期72星全面组网，中国商业航天创新高",
+              "body": "火箭发射追踪数据显示，中国2026年轨道发射纪录已超越2025年全年；吉利星座一期完成部署后将面向全球车联网与应急通信提供服务。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "天下杂志 / Spaceflight",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "“九章四号”量子原型机与长征十号乙可回收火箭入列中国年度突破",
+              "body": "《人民日报》总结2026科技强国答卷，强调企业日益成为创新主体，实验室成果向生产线转化周期显著压缩。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "人民网",
+              "sourceURL": "http://cpc.people.com.cn/n1/2026/1228/c64387-40858888.html"
+            },
+            {
+              "title": "SK海力士率先启动HBM4E量产，争夺下一代GPU配套高地",
+              "body": "HBM4E在能效比与传输带宽上再度跃升，直接影响2027年旗舰AI服务器出货节奏与定价权。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "天下杂志",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "央视总台推出“词元流”视频编码，传输带宽降至十分之一以下",
+              "body": "“央智传”依托语义与多模态压缩重构超高清回传链路，为大型体育赛事与低空无人机航拍回传开辟新路径。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 央视",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            },
+            {
+              "title": "中国加速6G研发与超大规模智算集群建设，清理规范电信资费",
+              "body": "全国工信工作会议同步提出深化骚扰电话与电诈治理，在推进算力基建扩张的同时严守网络与电磁空间安全底线。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b31c44ee4b0a99eedc71e53.html"
+            },
+            {
+              "title": "播客平台Wavpub封禁Claude爬虫，全球AI版权博弈蔓延",
+              "body": "内容平台对未授权抓取与模型训练的抵制正由欧美出版界向中文音视频生态扩展，AI语料授权交易有望加速规范。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "天下杂志",
+              "sourceURL": "https://english.cw.com.tw/article/article.action?id=5225"
+            },
+            {
+              "title": "5G-A通感一体基站落地2027长春大冬会低空巡线",
+              "body": "在300米以下空域实现连续通信与目标感知，极端高寒雪场环境下仍能稳定回传高清巡检视频。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 科技日报",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            },
+            {
+              "title": "新加坡Megaspeed起诉案警示全球云厂加强AI芯片流向溯源",
+              "body": "出口合规审计从硬件原厂延伸至第三方托管与跨境算力租赁环节，2027年企业级AI集群部署面临更严格地理围栏审查。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "AP / NPR",
+              "sourceURL": "https://www.kgou.org/politics-and-government/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p4",
+      "tabLabel": "第四面",
+      "fullLabel": "2026年12月28日（月） 第四面",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "FoundationOne CDx 获FDA批作ROS1+晚期NSCLC伴随诊断",
+              "body": "作为BMS Augtyro (repotrectinib) 在美国的首个获批伴随诊断，FoundationOne CDx进一步巩固NGS广谱伴随诊断在肺癌靶向用药中的地位。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "Guardant360 CDx 获欧盟IVDR批准，覆盖camizestrant乳腺癌适应症",
+              "body": "液体活检平台在欧洲IVDR框架下再度扩容伴随诊断边界，推动外周血动态监测由科研探索迈入日常肿瘤处方决策。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            },
+            {
+              "title": "日本拟补贴本土生物药与再生医疗制造，强化供应链韧性",
+              "body": "应对美国药价政策变化引发的资本外流风险，日本经产省设立专项补贴扩容生物医药研发与生产人才，利好本土CDMO及IVD配套产业。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "The Japan News",
+              "sourceURL": "https://japannews.yomiuri.co.jp/politics/politics-government/20261227-366079/"
+            },
+            {
+              "title": "Signatera ctDNA MRD 获日本PMDA批准作为MIBC伴随诊断",
+              "body": "Natera肿瘤定制化MRD检测在日落地，为亚太实体瘤微小残留病灶监测与免疫辅助治疗精准筛选树立新标杆。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "CACLP / Newsroom",
+              "sourceURL": "https://en.caclp.com/industry-news.html?label=399"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "《Nature》NeoCOAST-2：围术期ctDNA动态清除与pCR互补指导NSCLC风险分层",
+              "body": "可切除NSCLC患者新辅助治疗后ctDNA清除率联合病理完全缓解（pCR）显著强化预后评估精度，Dato-DXd联合方案表现亮眼。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Nature / PubMed",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42927884/"
+            },
+            {
+              "title": "《NEJM》Beamion LUNG-1：HER2突变NSCLC一线zongertinib中位PFS 14.4个月",
+              "body": "高选择性不可逆HER2-TKI展现持久缓解（mDoR 15.2个月），推动临床将高灵敏度ERBB2检测纳入常规一线分子分型。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "NEJM / BI",
+              "sourceURL": "https://www.boehringer-ingelheim.com/us/human-health/cancer/lung-cancer/nejm-publishes-results-patients-her2-mutant-nsclc"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "丸之内冬季点灯拍摄参数建议：晴冷10°C夜晚手持扫街佳期",
+              "body": "明日东京晴朗回暖且风力柔和，拍香槟金灯树建议使用35mm/50mm大光圈定焦、快门不低于1/60s并适度欠曝-0.3至-0.7EV保留暖光层次。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "GO TOKYO",
+              "sourceURL": "https://www.gotokyo.org/en/spot/ev002/index.html"
+            },
+            {
+              "title": "上海明日午后转轻度污染：室内光影与豫园灯会夜拍避霾攻略",
+              "body": "12月29日早晨上海严重污染、下午改善至轻度，外拍建筑与民俗灯饰建议集中在14:00之后，同时留意高对比灯光下的高光溢出控制。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-CN/china/2026/12/28/weather-8075/"
+            },
+            {
+              "title": "威海九龙湾低空经济光影秀今晚启幕，无人机编队成岁末热点",
+              "body": "随着低空文旅快速落地，夜间长曝光拍摄无人机编队时建议使用三脚架与ISO 100—200，缩短快门至1–2秒以防光点拖影重叠。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 威海市政府",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            },
+            {
+              "title": "新年出行固件自查提醒：备齐备用电池与高速存储卡",
+              "body": "元旦假期临近，出游前请完成机身镜头固件稳定性测试（如佳能R8 II 1.0.1、尼康ZR 2.00及富士XF 1.10），切勿在出发前夜仓促刷机。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Visual Creative Lab",
+              "sourceURL": "https://visualcreativelab.com/2026/12/17/camera-firmware-updates-december-2026-canon-nikon-sony-fujifilm/"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "冲绳官公厅岁末回顾：首里城正殿2026年11月成功重开成精神地标",
+              "body": "经历数年精心修复，首里城正殿已于11月恢复公众参观，成为2026年日本地方文化复兴最具象征意义的里程碑。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN / 冲绳电视",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180058"
+            },
+            {
+              "title": "中国将开展电信资费方案清理规范专项，整治骚扰电话",
+              "body": "工信部“信息通信暖心服务十件实事”直击民生痛点，2027年将在资费透明化与防诈拦截方面出台更严格举措。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "香港新闻网",
+              "sourceURL": "https://www.hkcna.hk/hk/content/s6b31c44ee4b0a99eedc71e53.html"
+            },
+            {
+              "title": "日本行政窗口12/29—1/3全面休假，年末办证赶末班车",
+              "body": "明日（周二）起日本多数市区役所、银行与邮局进入年末年始排班模式，住民票与印章证明等便利店交付亦须提前确认。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180155"
+            },
+            {
+              "title": "无人机竞速联赛成都站收官，“空中F1”受年轻玩家追捧",
+              "body": "300余名飞手齐聚成都角逐FPV竞速，低空科技与大众潮流娱乐融合加速拓展。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "温都 / 人民日报",
+              "sourceURL": "https://www.66wz.com/wendu/system/2026/12/28/105896237.shtml"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "p5",
+      "tabLabel": "第五面",
+      "fullLabel": "2026年12月28日（月） 第五面",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本官公厅与部分企业开启年末年始6连休（12/29–1/3）",
+              "body": "明天（周二）为日本新年休假首日，全国返乡与旅游交通迎来出行高峰；政务窗口将关闭至1月4日。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180155"
+            },
+            {
+              "title": "美国公布10月Case-Shiller房价指数与FHFA房价数据",
+              "body": "在美联储2027年降息节奏仍存分歧之际，12月29日发布的美国核心地产数据将折射高利率下的居民资产负债表韧性。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Diamond ZAi",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            },
+            {
+              "title": "上海明日早晨迎严重污染，天津周二限行尾号5和0",
+              "body": "上海12月29日晴暖11°C但早间空气污染严峻，务必戴好口罩；天津晴冷微风、限行5和0。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.com/news/zh-CN/china/2026/12/28/weather-8075/"
+            },
+            {
+              "title": "日本东京股市迎年内倒数第二个交易日（周三大纳会）",
+              "body": "伴随USD/JPY逼近163以及美方芯片法案争议，明天（12/29）东京市场交投料偏谨慎，静待后日大纳会收官。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Diamond ZAi",
+              "sourceURL": "https://diamond.jp/zai/articles/-/1077490"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "年末出入境客流迎小高峰，北日本/北陆降雪航班留意余雪延误",
+              "body": "12月29日关东、关西与九州航路晴朗平稳，上海/天津往返东京/大阪/福冈运行顺畅；但北海道与北陆地区仍持续降雪伴雷暴，建议预留充足接驳缓冲时间。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "Weathernews",
+              "sourceURL": "https://weathernews.jp/news/202612/280231/"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京国立博物馆：元旦起《博物馆初诣》展出国宝《松林图屏风》",
+              "body": "1月1日至17日东博本馆12室国宝室限时展出长谷川等伯《松林图屏风》，1月1日—3日同期举办太鼓舞狮新春表演，1/19迎《最终幻想40周年纪念展》。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "东京都台东区",
+              "sourceURL": "https://www.culture.city.taito.lg.jp/zh-tw/news/43669"
+            },
+            {
+              "title": "上海豫园：迎新民俗灯会渐次点亮，成岁末年味地标",
+              "body": "伴随2027元旦与春节临近，上海豫园商城传统彩灯与市集陆续就绪，建议趁晴冷傍晚避开高峰赏拍飞檐与花灯交辉。",
+              "imageURL": "https://obj.shine.cn/files/2026/02/11/e4fb3538-3c84-4666-91c7-bb822f068702_0.jpg?x-image-process=style/style-watermark",
+              "imageCaption": "上海豫园传统灯会夜景（Meet in Shanghai / 资料图）",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/en/news/a-season-of-lanterns-and-lively-markets-245283/"
+            },
+            {
+              "title": "东京国立博物馆表庆馆与东洋馆：宋代美术与《雏人偶》新春档",
+              "body": "东洋馆1月1日起呈现《对宋代的怀念—连接中日的古典之美》与清朝金星玻璃龟形香炉，适合元旦期间深度感受东亚工艺对话。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=12&lang=zh_cn"
+            },
+            {
+              "title": "《人民日报》岁末科技人文视角：从实验室走向日常的2026",
+              "body": "年度收官之际，不妨重温“九章四号”量子突破与首里城重建落成等跨领域纪事，在科技疾驰与古迹重生之间体会时代纵深。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": "人民网 / FNN",
+              "sourceURL": "http://cpc.people.com.cn/n1/2026/1228/c64387-40858888.html"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "御用納め（ごようおさめ）・仕事納め（しごとおさめ）",
+              "body": "指日本官公厅及企业在年末的最后一个工作日（2026年为12月28日），标志着一年公私事务暂告段落，人们清扫案头、互致谢意，转入迎春模式。",
+              "imageURL": null,
+              "imageCaption": null,
+              "sourceName": null,
+              "sourceURL": null
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "今天是日本的“御用納め”，写字楼与官公厅陆续关灯锁门，丸之内的冬日灯饰在十度将至的夜色里越显温和。同一天，世界新闻却滚烫刺耳：古巴上空的爆炸声、特朗普涉台芯片言论与新加坡起诉非法转移英伟达芯片的案卷，把2026年的最后几天推上地缘与科技的风口浪尖。一边是日均1,200万亿词元的算力洪流，一边是逼近163关口的日元汇价。越是喧嚣岁末，越要守住自己的节奏，安心收官。"
+      }
+    }
+  ]
+}
