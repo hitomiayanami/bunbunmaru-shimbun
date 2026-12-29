@@ -1,0 +1,821 @@
+{
+  "date": "2026-12-29",
+  "editionTitle": "2026年12月29日（火）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）4天 ｜ 中国：正常工作日推进（无调休，剩2个工作日迎元旦3连休） ｜ 日本：官公厅与部分企业开启年末年始6连休（12/29–1/3），东证明日大纳会 ｜ 下个法定假期：中国元旦 / 日本元日均剩 3 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 162.732 ｜ USD/CNY 6.6750 ｜ CNY/JPY 24.1368（12/24基准）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "日经225 60,755.81（▲ 808.54 / 1.35%，重返6万点） ｜ 上证 3,562.50（▲ 0.25%） ｜ 深成 10,317.81（▲ 0.42%） ｜ 韩国KOSPI 5,219.35（▲ 1.56%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "12/28收盘：标普500 7,418.97（▼ 0.16%） ｜ 纳斯达克 25,090.63（▼ 0.38%） ｜ 道琼斯 50,481.92（▼ 0.11%） ｜ 原油涨至80.61美元/桶"
+    },
+    {
+      "label": "头版要点",
+      "value": "日经225强势反弹808点重返6万关口；中国财政部定调2027年“更加积极有为”扩支出；美空袭古巴引发安理会紧急会议与日本外相表态；特朗普拟默许芯片出口管制法案生效。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气 · US EPA AQI 与生活指数（2026年12月30日 水曜 · 年末返乡高峰）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "阴 · 6°C/13°C",
+      "meta": "降水概率 62% · US AQI 101（对敏感人群不健康，PM2.5）",
+      "advice": "湿冷微温、云层厚且有飘雨可能，外出备折叠伞与防风外套。早晚体感潮冷注意护颈，地铁与沪杭高铁运行平稳。",
+      "url": "https://weather5days.com/en/w/shanghai,china/5day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴 · -4°C/3°C",
+      "meta": "降水概率 35% · US AQI 158（不健康，PM2.5）",
+      "advice": "晴冷伴轻度霾，空气扩散偏弱建议佩戴KN95口罩。羽绒服搭配围巾手套防风寒，京津城际运行正常。",
+      "url": "https://www.iqair.com/air-quality/china/tianjin/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴 · 3°C/9°C",
+      "meta": "降水概率 10% · US AQI 65（中等，PM2.5）",
+      "advice": "全日晴朗但晨间寒意明显，空气干燥注意保湿与防静电。适宜出席东证大纳会或丸之内冬日点灯漫步，首都圈铁道平稳。",
+      "url": "https://weather5days.com/en/w/tokyo,japan"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "多云晴 · 1°C/9°C",
+      "meta": "降水概率 20% · US AQI 59（中等，PM2.5）",
+      "advice": "上午间晴、午后云量渐增，温差较大建议洋葱式穿搭。年末归省客流高峰开启，JR西日本与关西私铁运行基本顺畅。",
+      "url": "https://weather5days.com/en/w/osaka,japan/4day"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "多云晴 · 1°C/10°C",
+      "meta": "降水概率 15% · US AQI 34（良，PM2.5）",
+      "advice": "空气清新、白天温和舒适，适合年末采买与返乡出行。东海道新干线运行平稳，夜间气温骤降留意保暖。",
+      "url": "https://www.accuweather.com/en/jp/nagoya-shi/221855/december-weather/221855"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "多云转雨 · 6°C/12°C",
+      "meta": "白天降水3%/夜间58% · US AQI 34（良，PM2.5）",
+      "advice": "白天云量偏多但体感舒适，午夜后转为小雨，晚归请随身带伞。九州新干线与福冈机场起降基本正常。",
+      "url": "https://www.wunderground.com/hourly/jp/fukuoka-airport/date/2026-12-30"
+    }
+  ],
+  "specialReport": {
+    "title": "【特輯】岁末点灯与资本收官交织：丸之内香槟金夜色映衬大纳会前夕，豫园筹灯迎元旦",
+    "body": "随着日本官公厅与部分企业于今日（12月29日）正式步入年末年始6连休，东京丸之内的冬季香槟金点灯迎来全年最旺的夜间漫步人潮。明日（12月30日），东京证券交易所将在东证Arrows举行2026年「大纳会」，前速滑奥运冠军高木美帆将受邀敲钟收官；今日日经225率先劲升808.54点重返6万大关，市场情绪明显回暖。在海另一端，上海豫园商城的迎新主题彩灯与民俗市集已进入最后点亮调试阶段，而沪指亦收涨0.25%稳步迈向跨年。尽管加勒比海地缘风波与美国芯片出口管制法案令全球科技股承压，但中日两地在岁末点灯、博物馆初诣与市场收官的节奏里，仍展现出稳健而温热的年末图景。",
+    "imageURL": "https://www.gotokyo.org/en/spot/ev002/images/ev002_main_gd10143.webp",
+    "imageCaption": "东京丸之内冬季点灯（Marunouchi Illumination）",
+    "sources": [
+      {
+        "label": "东京观光官方",
+        "name": "GO TOKYO",
+        "url": "https://www.gotokyo.org/en/spot/ev002/index.html"
+      },
+      {
+        "label": "JPX大纳会公告",
+        "name": "JPX",
+        "url": "https://www.jpx.co.jp/corporate/learning/seminar-events/d13/20261230-01.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面",
+      "fullLabel": "第一面 · 要闻与中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "财政部部长蓝佛安署名文章：破解“钱从哪里来、怎么用更好”",
+              "body": "12月29日，中国财政部部长蓝佛安撰文指出，当前财政紧平衡状态仍将持续，“十五五”时期需强化科学管理与“收入一个盘子”统筹，严禁超预算或无预算安排支出，集中财力保障重大战略与基本民生。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中新网",
+              "sourceURL": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml"
+            },
+            {
+              "title": "财政工作会议定调2027：实施更加积极有为财政政策扩支出",
+              "body": "为期两天的全国财政工作会议闭幕后发布声明，明确2027年将扩大财政支出规模为经济增长提供有力支撑，重点加大对地方转移支付，并将资金向促就业、育儿补贴及合理提高基本养老金等民生领域倾斜。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Daily Star / 路透",
+              "sourceURL": "https://www.thedailystar.net/business/global-economy/news/china-plans-boost-spending-next-year-prop-economy-4372336"
+            },
+            {
+              "title": "外交部回应美对古巴动武：敦促立即停止一切胁迫施压",
+              "body": "针对美国近日对古巴发动精确军事打击，中国外交部发言人毛宁在12月29日例行记者会上严正表态，强调许多拉美国家已公开谴责美方动武，敦促美方立即停止军事行动与胁迫施压，维护拉美和平区地位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中国日报",
+              "sourceURL": "https://china.chinadaily.com.cn/a/202612/29/WS6b336c05e4b0e14252fd3eff.html"
+            },
+            {
+              "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
+              "body": "12月29日，中共中央政治局委员、外交部长王毅出席年度外交研讨会，全面回顾2026年中国在周边稳定、能源安全合作及多边斡旋领域的进展，阐述面向2027年“十五五”推进期的中国外交布局。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中国经济网 / 新华网",
+              "sourceURL": "http://www.ce.cn/xwzx/gnsz/szyw/"
+            },
+            {
+              "title": "李强在桂林密集会见缅甸总统敏昂莱与柬埔寨首相洪玛奈",
+              "body": "继前日主持中柬泰三方领导人会晤后，国务院总理李强29日在广西桂林继续会见来华出席澜湄合作会议的缅、柬领导人，重点推进互联互通、边境稳定、经贸投资与人工智能领域务实合作。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中国经济网 / 新华网",
+              "sourceURL": "http://www.ce.cn/xwzx/gnsz/szyw/"
+            },
+            {
+              "title": "A股三大指数高开高走：沪指收涨0.25%，软件与旅游领涨",
+              "body": "12月29日A股全天震荡上行，上证综指收报3,562.50点（▲ 0.25%），深证成指收报10,317.81点（▲ 0.42%），创业板指涨0.23%。软件开发、计算机设备及元旦旅游酒店板块领涨，光伏与电池承压。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中国经济网 / 海峡网",
+              "sourceURL": "http://www.hxnews.com/news/jrpd/jrzx/202612/29/2284175.shtml"
+            },
+            {
+              "title": "《人民日报》刊文聚焦2027经济工作：加快新旧动能转换",
+              "body": "12月29日《人民日报》第6版发表深度报道，剖析2026年“十五五”开局以来高端制造、大模型与商业航天等新动能培育成效，强调2027年要以科技创新引领产业升级，推动经济高质量发展。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "人民日报",
+              "sourceURL": "http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200506.html"
+            },
+            {
+              "title": "央行近期警示债市交易风险：10年期国债收益率一度跌破1.5%",
+              "body": "面对年末长端债券持续走强、10年期国债收益率上周历史性跌破1.5%关口，中国央行近期多次提示关注主要机构“非理性交易行为”，强调在保持较低融资成本的同时兼顾汇率与金融市场稳定。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Business Times / 路透",
+              "sourceURL": "https://www.businesstimes.com.sg/international/chinas-central-bank-flags-bond-market-risks-after-yields-slide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面",
+      "fullLabel": "第二面 · 日本与全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日经225劲升808点收报60,755点，强势重返六万大关",
+              "body": "12月29日东京股市迎来年末大幅反弹，日经225指数收盘大涨808.54点（▲ 1.35%）报60,755.81点，时隔三个交易日重返6万点整数关口。此前受美芯片管制法案打压的AI及半导体权重股领涨大盘。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00202/"
+            },
+            {
+              "title": "茂木外相就美军空袭古巴发表谈话：呼吁外交降温避免升级",
+              "body": "针对美军打击古巴事件，日本外务省29日下午发布外相茂木敏充谈话，重申重视自由、民主与法治等基本价值及国际法原则，呼吁双方克制避免事态进一步升级，通过外交途径尽早实现局势缓和。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "FNN",
+              "sourceURL": "https://www.fnn.jp/articles/-/1180678"
+            },
+            {
+              "title": "大阪美国总领事馆前约120名市民集会抗议美军空袭古巴",
+              "body": "12月29日，受美军空袭古巴消息影响，约120名日本市民聚集在JR大阪駅前及美国驻大阪・神户总领事馆门前，手持古巴国旗与反战标语牌高呼反对违反国际法的军事行动，在日古巴裔亦呼吁对话解决争端。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "每日新闻",
+              "sourceURL": "https://mainichi.jp/articles/20261229/k00/00m/040/185000c"
+            },
+            {
+              "title": "日本2026年度“基干三税”创历史新高，总额预计达94.1万亿日元",
+              "body": "日本政府最新税收预测显示，受薪资上涨、通胀及企业盈利坚挺带动，2026年度所得税（29.2万亿）、消费税（27.2万亿）与法人税（26.4万亿）三税全面刷新纪录，所得税首次超越泡沫时期水平。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00106/"
+            },
+            {
+              "title": "东京官公厅今日开启年末年始6连休，东证Arrows备战明日大纳会",
+              "body": "继12月28日完成“御用纳め”后，日本中央省厅与地方行政窗口29日起正式关闭至1月3日。东京与大阪证券交易所则于明日（12月30日）下午举行2026年大纳会，圆满结束本年度证券交易。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "JPX",
+              "sourceURL": "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html"
+            },
+            {
+              "title": "朝日理研（Asaka Riken）涨停，受半导体出口限制预期带动",
+              "body": "12月29日东京市场稀有金属回收概念股朝日理研（5724）封板涨停，涨500日元至2,889日元（▲ 20.9%）。市场评估美方收紧先进半导体对华出口管制法案后，稀土与贵金属本土回收战略价值凸显。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Kabutan",
+              "sourceURL": "https://kabutan.jp/news/marketnews/?b=n202612290045"
+            },
+            {
+              "title": "东京铁路博物馆宣布2027年4月起上调门票与年票价格",
+              "body": "位于埼玉市大宫区的知名文化设施“铁道博物馆”12月29日宣布，受能源与维护成本上升影响，自2027年4月起将同步上调普通入馆门票及年度通行证定价，具体阶梯标准将于春季前正式公布。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "ニッキンONLINE",
+              "sourceURL": "https://www.nikkinonline.com/category/kinyuukikan?page=3"
+            },
+            {
+              "title": "日元汇率高位窄幅震荡：USD/JPY徘徊162.73附近",
+              "body": "12月29日东京外汇市场交投趋向年末清淡，美元兑日元稳定在162.73上下，欧元兑日元报173日元后半段。市场密切关注美联储2027年利率路径及日本央行年末表态对利差的进一步指引。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00182/"
+            },
+            {
+              "title": "日本多地民众仍留意北日本与北陆余雪对年末返乡交通影响",
+              "body": "继12月26日北海道大雪导致JR千岁线逾500班次停运及新千岁机场大量航班取消后，铁道与航空部门持续清理积雪并加强设备检修，提醒12月29日至30日赴北日本返乡旅客实时核对运行情报。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Yahoo!ニュース",
+              "sourceURL": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10333756910"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特朗普拒绝排除对古巴进一步动武，古巴总统强硬回应拒绝胁迫",
+              "body": "美军空袭古巴无人机与导弹设施后，特朗普12月29日表态“若外交无果不排除进一步行动”，令加勒比海局势高度紧绷。古巴总统回击称绝不会在武力恐吓下屈服于美方谈判要求，国际社会普遍呼吁克制。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "联合国安理会应古巴请求将就美国空袭召开紧急会议",
+              "body": "在哈瓦那船厂等多处设施遭美军精确打击后，古巴驻联合国大使正式提交请求，要求联合国安理会尽快召开紧急会议审议美方动武合法性，多国代表正围绕停火与谴责措辞展开密集外交磋商。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻 / 共同社",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00182/"
+            },
+            {
+              "title": "伊朗驳斥美国泄露版谈判提案：斥为再次发动攻击前的舆论烟幕",
+              "body": "12月29日，伊朗方面正式否定近期外泄的所谓美方重启谈判方案，直指该消息系美以在潜在新一轮军事行动前释放的政治操弄。中东油气运输线与霍尔木兹海峡周边安全风险依然居高不下。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "哥伦比亚宣布与古巴、尼加拉瓜断交，拉美外交阵营进一步撕裂",
+              "body": "在加勒比海危机发酵之际，哥伦比亚政府突发宣布与古巴及尼加拉瓜断绝外交关系，引发区域内左翼与右翼政府之间的剧烈外交反弹，进一步加深了美洲国家在地区安全与对美关系上的裂痕。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中新网",
+              "sourceURL": "https://www.chinanews.com.cn/gj/2026/12-29/10756383.shtml"
+            },
+            {
+              "title": "特朗普签署新法案，全面提升作战致残退伍军人退休福利",
+              "body": "12月29日，美国总统特朗普在白宫正式签署跨党派法案，提高在服役及作战中受伤致残的退伍军人退休金与医疗保障标准，旨在巩固其在军人与退伍军人选民群体中的基本盘支持。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "特朗普拟不签署任由《2026出口管制现代化法案》自动生效",
+              "body": "针对美国国会一致通过的对华半导体出口管制加码法案，特朗普虽公开批评其恐伤及美中经贸并触发农业反制，但最新迹象显示其将采取“不签署默许生效”策略，全球芯片供应链2027年面临更大不确定性。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Serrari Group",
+              "sourceURL": "https://serrarigroup.com/trump-to-let-china-ai-chip-bill-become-law-unsigned/"
+            },
+            {
+              "title": "以色列法院维持对巴勒斯坦和平活动人士6个月行政拘留令",
+              "body": "以色列法官29日驳回上诉，允许当局继续在无正式指控和庭审的情况下对巴勒斯坦学生和平活动人士马赫迪·图恩西实施长达6个月的行政拘留，人权组织再度批评该制度缺乏基本司法透明。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "OECD最新报告：伦敦居全球主要首都居民外迁规模之首",
+              "body": "经合组织（OECD）12月29日发布报告指出，受生活成本高企、房价飙升与税负变化叠加影响，伦敦在主要发达国家首都中录得最大规模的居民净外迁趋势，折射欧洲超大城市宜居性压力。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "美军中央司令部通报：自7月以来已拦截引导175艘闯封锁商船",
+              "body": "美军CENTCOM公开数据显示，自今年7月强化海上封锁执法以来，已累计改道引导175艘企图突破封锁的商业船只，并使8艘拒不配合船只失去航行能力，警告所有途经海域商船严格服从管控指令。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "GoLocalProv",
+              "sourceURL": "https://www.golocalprov.com/news/big-news-stories-overnight-tuesday-december-29-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面",
+      "fullLabel": "第三面 · 全球经济与科技",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "亚太股市全线上扬：韩国KOSPI涨1.56%，港股恒指走高约1%",
+              "body": "尽管隔夜美股科技板块回调，但12月29日亚洲市场对古巴未立刻采取军事报复感到安心。韩国KOSPI收盘涨1.56%报5,219.35点，香港恒生指数走高约1%，澳大利亚ASX 200上涨0.6%报9,077.10点。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Trading Economics / AA",
+              "sourceURL": "https://aa.com.tr/en/economy/global-markets-trade-mixed-amid-us-strike-on-cuba-renewed-chip-trade-concerns/4174361"
+            },
+            {
+              "title": "美股12/28全线小幅收跌，地缘风险与AI贸易摩擦压制成长股",
+              "body": "圣诞假期后首个交易日（12月28日），华尔街三大指数微幅回落：纳斯达克跌0.38%至25,090.63点，标普500跌0.16%至7,418.97点，道指微跌0.11%至50,481.92点。能源板块跑赢大盘，公用事业垫底。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "AP / KVUE",
+              "sourceURL": "https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-monday-12282026/616-bf0364df-fbd1-4e0d-acad-fd63995496d4"
+            },
+            {
+              "title": "国际油价走升至80.61美元/桶，黄金回调至3,607美元附近",
+              "body": "12月29日，受美古冲突及中东局势余波影响，美国基准原油价格上涨0.9%至80.61美元/桶；美债10年期收益率微升至5.04%高位，强势美元令现货黄金价格小幅回落1.06%至约3,607.90美元/盎司。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "KSAT / AP",
+              "sourceURL": "https://www.ksat.com/business/2026/12/29/asian-shares-mostly-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+            },
+            {
+              "title": "欧洲股市年末稳步走高，伦敦证交所节后复市受关注",
+              "body": "周一欧洲主要股指延续涨势，德国DAX 40收升0.57%，意大利富时MIB涨0.4%，法国CAC 40涨0.23%。周二欧股开盘继续偏强，投资者在年末低流动性窗口关注能源价格波动与美欧贸易动向。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Agency",
+              "sourceURL": "https://aa.com.tr/en/economy/global-markets-trade-mixed-amid-us-strike-on-cuba-renewed-chip-trade-concerns/4174361"
+            },
+            {
+              "title": "标普道琼斯指数调整：Axiom将于2027年1月4日纳入标普500",
+              "body": "标普道琼斯指数公司公告，将于2027年1月4日开盘前对核心成分股进行调整，Axiom Solutions International将取代Aptiv plc纳入标普500；量子计算企业IonQ亦将进入中盘股调整名单。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Morningstar / PR Newswire",
+              "sourceURL": "https://www.morningstar.com/news/pr-newswire/20261228ny27208/c-o-r-r-e-c-t-i-o-n-sp-dow-jones-indices"
+            },
+            {
+              "title": "日本三井住友金融集团（SMFG）拟谋求印度YES Bank控股权",
+              "body": "据29日商业媒体报道，日本三大巨型银行之一SMFG正评估进一步增持印度YES Bank股份以寻求多数控股权，标志着日资银行业加速向高增长南亚市场布局跨境零售与企业金融网络。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CXO Digital Pulse",
+              "sourceURL": "https://www.cxodigitalpulse.com/google-strengthens-gemini-security-safeguards-to-prevent-ai-assisted-encryption-attack/"
+            },
+            {
+              "title": "比特币剧烈震荡：一度回落至48,604美元后反弹至49,045美元",
+              "body": "在地缘避险情绪冲击下，比特币周一急跌2.2%至48,604美元附近，但随着市场评估加勒比海冲突暂未扩大，周二亚欧时段回升0.9%至约49,045美元，加密市场年末波动率明显放大。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Agency",
+              "sourceURL": "https://aa.com.tr/en/economy/global-markets-trade-mixed-amid-us-strike-on-cuba-renewed-chip-trade-concerns/4174361"
+            },
+            {
+              "title": "印度对孟加拉国黄麻制品加征反补贴税，南亚贸易摩擦升温",
+              "body": "12月29日印度商务部门宣布对自孟加拉国进口的黄麻制品开征反补贴关税，引发孟方纺织与农产品出口商担忧。分析指此举将推高区域供应链成本并加剧南亚双边贸易博弈。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Daily Star",
+              "sourceURL": "https://www.thedailystar.net/business/global-economy/news/china-plans-boost-spending-next-year-prop-economy-4372336"
+            },
+            {
+              "title": "新加坡司法重拳打击绕道贸易，起诉涉嫌非法转运1.6亿美元芯片企业",
+              "body": "新加坡检方正式起诉Megaspeed International，指控其涉嫌违反法规非法转移价值约1.618亿美元的受管控AI芯片。此案凸显东南亚枢纽在全球科技出口合规执法中的关键节点地位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CXO Digital Pulse",
+              "sourceURL": "https://www.cxodigitalpulse.com/google-strengthens-gemini-security-safeguards-to-prevent-ai-assisted-encryption-attack/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本Resonac砸资1亿美元扩建新加坡硬盘介质厂，迎战AI存储热潮",
+              "body": "12月29日，日本材料巨头Resonac宣布向新加坡主力工厂追加1亿美元投资，将AI数据中心用硬盘介质年产能大幅提升44%至2.3亿片。CEO高桥秀仁强调即使美国科技支出放缓，核心存储需求仍紧缺。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Straits Times",
+              "sourceURL": "https://www.straitstimes.com/asia/east-asia/japans-resonac-expands-flagship-singapore-plant-to-ride-ai-data-centre-boom"
+            },
+            {
+              "title": "Google升级Gemini安全防护体系，严防AI辅助加密勒索攻击",
+              "body": "12月29日，Google宣布进一步强化旗下大模型Gemini的安全护栏与滥用检测机制，重点封堵不法分子利用AI模型自动生成恶意加密代码与规避安全审计的攻击链条，提升企业云端AI合规等级。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CXO Digital Pulse",
+              "sourceURL": "https://www.cxodigitalpulse.com/google-strengthens-gemini-security-safeguards-to-prevent-ai-assisted-encryption-attack/"
+            },
+            {
+              "title": "报道称OpenAI季度现金消耗达135亿美元，业绩略逊内部目标",
+              "body": "据28—29日多家科技媒体援引消息称，随着万亿级算力集群建设与模型训练支出急剧膨胀，OpenAI近三个月现金消耗高达135亿美元，实际商业化收入进度略低于公司此前设定的内部激进目标。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Note / AI News Digest",
+              "sourceURL": "https://note.com/hirokimiyano/n/nee0578a2bc8a"
+            },
+            {
+              "title": "华尔街激辩2027年AI股估值与“循环融资”泡沫风险",
+              "body": "12月29日财经深度分析指出，当前北美科技巨头围绕GPU算力租赁、云服务与初创投资的“循环融资”网络规模已接近历史周期高位，2027年市场将严苛考验AI基础设施投资能否转化为真实自由现金流。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Daily Upside",
+              "sourceURL": "https://www.thedailyupside.com/technology/artificial-intelligence/boom-or-gloom-the-best-and-worst-case-for-ai-stock-valuations-and-circular-financing-in-2027/"
+            },
+            {
+              "title": "印度L&T携手英伟达推出吉瓦级AI工厂计算平台",
+              "body": "印度工程巨头Larsen & Toubro（L&T）宣布基于英伟达算力架构打造全新企业级AI平台，瞄准吉瓦级超大规模主权AI数据中心部署，反映新兴市场正加速补齐本地算力基础设施短板。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CXO Digital Pulse",
+              "sourceURL": "https://www.cxodigitalpulse.com/google-strengthens-gemini-security-safeguards-to-prevent-ai-assisted-encryption-attack/"
+            },
+            {
+              "title": "空客启动十年期ERP数字化重构，整合逾百套SAP系统",
+              "body": "航空巨头空中客车（Airbus）宣布展开横跨十年的核心企业软件转型工程，计划将旗下分布在全球制造基地的100余套遗留SAP系统逐步整合为统一云端架构，以提高供应链响应与交付效率。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CXO Digital Pulse",
+              "sourceURL": "https://www.cxodigitalpulse.com/google-strengthens-gemini-security-safeguards-to-prevent-ai-assisted-encryption-attack/"
+            },
+            {
+              "title": "强大气象“大气河流”将连续袭击美国加州，气象部门发布警示",
+              "body": "12月29日气象机构预警，多波高湿“大气河流”系统将在年末连续登陆美国加利福尼亚州，带来持续强降雨、山地暴雪与局部泥石流风险，硅谷至洛杉矶的交通与电力巡检正严阵以待。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "网络零工经济被指加速有组织跨境犯罪招募链条",
+              "body": "欧洲多国执法与安全研究警告，加密通信软件叠加零工平台匿名化派单机制，正被跨国犯罪集团用于低成本招募年轻执行人，推动欧盟监管部门强化线上平台实名风控与跨境情资共享。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "GoLocalProv",
+              "sourceURL": "https://www.golocalprov.com/news/big-news-stories-overnight-tuesday-december-29-2026"
+            },
+            {
+              "title": "【影像器材提醒】富士冬季返现今日截止，大疆1月7日将发神秘新品",
+              "body": "富士日本冬季返现活动（覆盖X-T50及多款GFX中画幅机身/镜头）今日（12月29日）迎来购买窗口最后一天，X-T6新机不在列；另外大疆已预告1月7日19:00发布疑似“Osmo Nano 2”的穿戴相机新品。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Note / Camera Summary",
+              "sourceURL": "https://note.com/ayuki1222/n/ne257c56c418a?hl=en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面",
+      "fullLabel": "第四面 · 精准医疗与光影社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "NCCN指南拓宽血液检测适用范围：覆盖淋巴瘤与胰腺癌MRD追踪",
+              "body": "最新更新的NCCN肿瘤临床实践指南进一步放宽基于ctDNA的血液残留病灶（MRD）检测推荐范围，正式延伸至弥漫大B细胞淋巴瘤与胰腺癌患者，加速液体活检从研究向常规临床决策落地。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CURE Today",
+              "sourceURL": "https://www.curetoday.com/view/lung-cancer-clinical-trials-now-enrolling-patients-in-2026"
+            },
+            {
+              "title": "FoundationOne CDx获批用于瑞普替尼ROS1+晚期NSCLC伴随诊断",
+              "body": "美国FDA批准罗氏FoundationOne CDx作为首个伴随诊断试剂盒，用于精准筛选可从瑞普替尼（Repotrectinib）靶向治疗中获益的ROS1阳性晚期非小细胞肺癌患者，完善肺癌NGS检测矩阵。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/view/ctdna-clearance-predicts-event-free-survival-in-resectable-nsclc"
+            },
+            {
+              "title": "Sevabertinib在HER2突变NSCLC一线治疗展示持久抗肿瘤活性",
+              "body": "最新临床报告显示，靶向药Sevabertinib在HER2突变非小细胞肺癌一线治疗中表现出持久缓解效果，研究者指出动态追踪耐药分子变异对于制定下一代精准序贯方案至关重要。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/view/ctdna-clearance-predicts-event-free-survival-in-resectable-nsclc"
+            },
+            {
+              "title": "新型简化ctDNA清除率检测预测可切除NSCLC无事件生存期",
+              "body": "无需依赖昂贵个体化原发灶全外显子测序的新型通用ctDNA检测，在早期NSCLC新辅助治疗队列中证实与24个月EFS（70.5%–77.9%）高度相关，显著降低围手术期MRD动态监测成本与门槛。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CancerNetwork",
+              "sourceURL": "https://www.cancernetwork.com/view/ctdna-clearance-predicts-event-free-survival-in-resectable-nsclc"
+            },
+            {
+              "title": "2026肿瘤观察：区分ctDNA“预后价值”与“指导治疗决策”仍存挑战",
+              "body": "Prime Therapeutics 12月综述结合DYNAMIC与DYNAMIC-III试验指出，虽然术后ctDNA阳性显著预示复发风险，但III期结直肠癌中基于ctDNA的化疗降级/升级尚未证实额外RFS获益，临床应用仍需审慎。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Prime Therapeutics",
+              "sourceURL": "https://www.primetherapeutics.com/oncology-insights-december-2026"
+            },
+            {
+              "title": "新研究提示GLP-1类减重药物或具有延缓生理衰老进程潜力",
+              "body": "12月29日英国媒体报道最新医学观察研究，指出部分GLP-1减重药物除控制血糖与体重外，可能通过降低系统性炎症水平展现出延缓细胞衰老指标的积极信号，仍待大样本随机对照试验验证。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "全基因组测序（WGS）液体活检大幅提前肺癌影像学复发预警窗口",
+              "body": "由C2i Genomics联合胸科肿瘤团队开展的研究表明，超高灵敏度WGS血浆检测可在传统CT扫描发现病灶前数月精准捕获微量残留肺癌DNA，为高危术后患者抢占早期治愈性干预时机。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Elsevier / Press Release",
+              "sourceURL": "https://www.elsevier.com/about/press-releases/novel-blood-test-detects-lung-cancer-traces-long-before-scans"
+            },
+            {
+              "title": "LUNGCA-1与TRACERx队列荟萃：纵向ctDNA监测重塑早期肺癌分层",
+              "body": "综述汇总指出，术后MRD阳性患者的复发风险显著高于传统TNM分期预测（HR=11.1, P<0.001），且仅在MRD阳性群体中辅助治疗显著改善无复发生存（HR=0.3, P=0.008），凸显精准免化疗潜力。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "ResearchGate",
+              "sourceURL": "https://www.researchgate.net/publication/394677709_Liquid_biopsy_for_minimal_residual_disease_and_monitoring_in_early-stage_non-small_cell_lung_cancer_current_clinical_utility_and_implementation_challenges"
+            },
+            {
+              "title": "多组学整合与AI算法成NSCLC免疫治疗液体活检破局关键",
+              "body": "Frontiers in Immunology 2026专题综述分析，融合突变谱、片段组学与表观甲基化特征的多组学液体活检结合AI建模，有望克服单一标志物灵敏度瓶颈，实现对免疫检查点抑制剂疗效的动态预测。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "PubMed",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42582172/"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "尼康Z70与富士X-T6年末上市热度高企，官方提示部分订单延迟发货",
+              "body": "12月下旬先后发售的尼康Z70（机身34.98万日元）与富士X-T6（搭载新胶片模拟FORTE CHROME，机身约31.9万日元）市场反响热烈，尼康直营店已发布预约订单交付顺延提示。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Note / Camera Summary",
+              "sourceURL": "https://note.com/ayuki1222/n/ne257c56c418a?hl=en"
+            },
+            {
+              "title": "东京都写真美术馆“Duet——Asian Contemporary”中日摄影联展",
+              "body": "由三影堂厦门摄影艺术中心总监与该馆联合策划，汇集村越敏也等6位中日艺术家作品，其中4位中国摄影师为首次在日本公立美术馆公开展出，展期延续至2027年1月17日（元旦后1/2–3免费）。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "东京都写真美术馆",
+              "sourceURL": "https://topmuseum.jp/"
+            },
+            {
+              "title": "东京都写真美术馆B1F新展：冈田敦《幻之马 Yururi Island》",
+              "body": "自12月1日至2027年1月17日展出摄影师冈田敦记录北海道根室无人岛野生马群的横跨1950–2026长周期纪实档案，冷冽胶片影调与年末静谧冬日气息尤为契合。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "东京都写真美术馆",
+              "sourceURL": "https://topmuseum.jp/"
+            },
+            {
+              "title": "青森县立美术馆：志贺理江子迄今最大规模个展《Nanumokanumo》",
+              "body": "第33回木村伊兵卫摄影奖得主志贺理江子在青森展出涵盖东北六县新作与装置的宏大影像叙事，展期至2027年3月14日，18岁以下及高中生免费，值得冬季北上赏雪兼观展。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/zh-hant/article/photography-exhibitions-2026-2027"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本2026年“基干三税”创高引发民生热议：2027食品减税受期待",
+              "body": "面对税收总量奔向近百万亿日元，日本民众在社交媒体热议“物价涨、税负重”体感，同时密切关注2027年4月即将实施的食品消费税减税政策与“年收之壁”上调至178万日元的实惠兑现进度。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261224-GYT1T00106/"
+            },
+            {
+              "title": "岁末中国“向东看”与硬科技盘点刷屏，年轻人热衷年终城市漫步",
+              "body": "伴随元旦3连休临近，财联社等机构推出2026年度财经盘点，“火箭回收突破、国产大模型、硬科技上市”成为热词；上海、南京等地年轻群体则流行趁冬日晴好打卡灯会与博物馆特展跨年。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "网易 / 财联社",
+              "sourceURL": "https://c.m.163.com/news/a/LFB6LFG405198CJN.html"
+            },
+            {
+              "title": "Bing Crosby经典圣诞专辑时隔69年首度登顶美国公告牌冠军",
+              "body": "全球流行文化迎来怀旧奇观：传奇歌手Bing Crosby凭借跨世代流媒体回流效应，在发行69年后首次拿下美国Billboard专辑榜冠军，打破乐坛尘封已久的历史间隔纪录。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "弗吉尼亚动物园迎来倭河马宝宝诞生，年末暖闻抚慰国际紧绷氛围",
+              "body": "在岁末地缘消息频传的背景下，美国弗吉尼亚一家动物园发布新生珍稀倭河马幼崽萌照，迅速跃升欧美社交平台热门话题，为紧绷的年底新闻流注入难得的治愈气息。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面",
+      "fullLabel": "第五面 · 明日关注与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京与大阪证券交易所举行2026年“大纳会”收官敲钟仪式",
+              "body": "12月30日（周三）15:30–15:50 JST，JPX在东证Arrows举行年度收官大纳会，前速滑奥运冠军高木美帆受邀敲钟；大证一楼同步举行关西场闭市仪式。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "JPX",
+              "sourceURL": "https://www.jpx.co.jp/corporate/learning/seminar-events/d13/20261230-01.html"
+            },
+            {
+              "title": "联合国安理会审议美军空袭古巴紧急议程动态",
+              "body": "在古巴常驻代表提出紧急会议请求后，明日国际外交焦点将集中在安理会成员国围绕国际法原则、主权问题与停火呼吁的表态与投票博弈。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "读卖新闻",
+              "sourceURL": "https://www.yomiuri.co.jp/economy/20261229-GYT1T00182/"
+            },
+            {
+              "title": "日本迎来年末归省交通峰值，新干线与羽田/成田机场满负荷运行",
+              "body": "随着官公厅与大批企业全面休假，12月30日预计迎来东海道/东北新干线及主要机场出境与国内返乡最密集时段，建议预留充足候车与安检缓冲。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "JPX / 交通",
+              "sourceURL": "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html"
+            },
+            {
+              "title": "上海迎来湿冷阴雨、天津重度PM2.5霾冷天气",
+              "body": "12月30日上海降水概率升至62%且最高13°C湿冷明显；天津US AQI预报升至158且最低-4°C，提醒沪津两地通勤及出行民众分别备好雨具与KN95口罩。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "IQAir / Weather5Days",
+              "sourceURL": "https://www.iqair.com/air-quality/china/tianjin/tianjin"
+            },
+            {
+              "title": "加州迎战年末新一波“大气河流”强降雨系统",
+              "body": "北美西海岸明日进入恶劣天气窗口，旧金山湾区至南加州需严防持续降雨带来的道路积水、航班延误与山区泥石流风险。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            },
+            {
+              "title": "中国A股距2026年收官仅剩倒数第二个交易日（12/30–12/31）",
+              "body": "上证综指今日稳步站上3,562点，明日机构跨年调仓、国债逆回购跨节计息操作及旅游消费板块表现将成为盘面关注重点。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "海峡网 / 中国经济网",
+              "sourceURL": "http://www.hxnews.com/news/jrpd/jrzx/202612/29/2284175.shtml"
+            },
+            {
+              "title": "关注特朗普政府对《2026出口管制现代化法案》后续执行细则表态",
+              "body": "市场密切追踪白宫是否会在跨年前夕针对不签署默许生效的芯片管制法案发布补充解释或豁免指引，直接牵动全球半导体板块估值。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Serrari Group",
+              "sourceURL": "https://serrarigroup.com/trump-to-let-china-ai-chip-bill-become-law-unsigned/"
+            },
+            {
+              "title": "日本国内多地进入“除夜前夕”采买高峰与年越しそば备货期",
+              "body": "东京、大阪等地百货地下食品层与传统荞麦面老店明日将迎来年度最繁忙采购潮，丸之内与银座灯饰持续点亮至深夜。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "GO TOKYO",
+              "sourceURL": "https://www.gotokyo.org/en/spot/ev002/index.html"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "中国对日本等49国30天单方面免签政策已正式延期至2028年底",
+              "body": "据中国外交部与国家移民管理局公告，涵盖日本在内的49个国家持普通护照人员来华经商、旅游、探亲及过境30天免签政策已顺延至2028年12月31日。明日上海/天津往返东京/大阪/名古屋/福冈航线整体运行平稳，但赴北日本旅客请留意余雪调度延误。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "KPMG",
+              "sourceURL": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-330.html"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京国立博物馆：元旦正午开启《博物館に初もうで》生肖羊特展",
+              "body": "2027年1月1日（金・祝）12:00–20:00特别开馆，举办新年传统“初诣”活动，于本馆与东洋馆限时呈现以2027年生肖“羊”为主题的中日古典文物及新春太鼓表演。",
+              "imageURL": "https://www.tnm.jp/images/common/img_ogp.png",
+              "imageCaption": "东京国立博物馆新年初诣特展",
+              "sourceName": "东京国立博物馆",
+              "sourceURL": "https://www.tnm.jp/New-Years-Celebration"
+            },
+            {
+              "title": "上海交响音乐博物馆：沉浸式聆听中国交响先驱原声与手稿",
+              "body": "坐落于徐汇区的上海交响音乐博物馆常设“乐之华”“乐之传”等展厅，系统陈列萧友梅、黄自、朱践耳等大师手稿，并以全息影像拆解交响乐团编制，是跨年静心赏乐佳处。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Trip Moments",
+              "sourceURL": "https://tw.trip.com/moments/poi-shanghai-symphony-museum-44212154/"
+            },
+            {
+              "title": "东京京桥Artizon美术馆：藤井光《WHOSE LIGHT — 谁的光》",
+              "body": "展期至2027年1月31日，展出石桥财团藏品22件及藤井光十余件影像装置新作，以档案照片探讨光影与历史记忆的当代对话，大学生与高中生提前预约可享免费入场。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/zh-hant/article/photography-exhibitions-2026-2027"
+            },
+            {
+              "title": "影迷岁末片单：《The Guardian》盘点2026年被低估的年度佳片",
+              "body": "英国《卫报》今日上线年度遗珠电影推荐榜单，聚焦全年在全球影展口碑出色却未大规模院线宣发的人文与悬疑小众佳作，适合元旦连休期间宅家温茶补片。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "年の瀬（としのせ）",
+              "body": "指一年将尽的岁末之际（12月下旬）。“瀬”原指河水湍急浅滩，古人以此比喻年底账目结清、诸事催逼如过急流。熬过这片岁末急滩，便是开阔崭新的新年。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "季节典故",
+              "sourceURL": "https://www.gotokyo.org/en/spot/ev002/index.html"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "官公厅闭门次日，丸之内的冬夜灯火如常亮起，日经指数也借半导体回暖一举重返六万点，静候明日大纳会钟声。可遥远的加勒比海硝烟与芯片法案风声，仍提醒着这个世界从未真正歇息。所谓“年の瀬”，正是急流与静夜并存的时刻：既看清远方波澜，也安然度过眼前的最后两日。"
+      }
+    }
+  ]
+}
