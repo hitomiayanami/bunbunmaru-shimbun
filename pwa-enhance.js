@@ -1,7 +1,5 @@
 /**
- * Bunbunmaru Shimbun PWA Enhancement Module (drop-in, non-destructive)
- * 部署方式：上传至 GitHub 仓库根目录，在 index.html 的 </body> 前加入：
- * <script src="pwa-enhance.js" defer></script>
+ * Bunbunmaru Shimbun PWA Enhancement Module (v1.1 - fixed AQI dedup & city flags)
  */
 (function () {
   'use strict';
@@ -41,7 +39,6 @@
     '头版要点': '📰'
   };
 
-  // 自有常驻图库路径映射（按需向仓库 assets/ 目录放入同名 WebP 即可生效）
   const LOCAL_ASSET_MAP = [
     { match: /丸之内|Marunouchi/i, src: './assets/city-tokyo-marunouchi.webp' },
     { match: /豫园|Yuyuan/i, src: './assets/city-shanghai-yuyuan.webp' },
@@ -103,7 +100,6 @@
       };
 
       img.addEventListener('error', handleFail, { once: true });
-
       if (img.complete && img.naturalWidth === 0) {
         handleFail();
       }
@@ -111,7 +107,9 @@
   }
 
   function enhanceTextNodes(root) {
-    root.querySelectorAll('h1, h2, h3, h4, .section-title, .summary-label, th, dt').forEach((el) => {
+    const selector = 'h1, h2, h3, h4, strong, .section-title, .summary-label, .weather-city, .city-name, .weather-card-title, .weather-header span, th, dt';
+    root.querySelectorAll(selector).forEach((el) => {
+      if (el.children.length > 0) return;
       const txt = (el.textContent || '').trim();
       if (SECTION_ICONS[txt]) {
         prependOnce(el, SECTION_ICONS[txt]);
@@ -135,7 +133,8 @@
         if (!p || ['SCRIPT', 'STYLE', 'TEXTAREA', 'CODE'].includes(p.tagName)) {
           return NodeFilter.FILTER_REJECT;
         }
-        if (/AQI\s*(\d{1,3})/.test(node.nodeValue || '') && !/[🟢🟡🟠🔴🟣🟤]\s*AQI/.test(node.nodeValue || '')) {
+        const v = node.nodeValue || '';
+        if (/(?:US\s*(?:EPA\s*)?)?AQI\s*\d{1,3}/.test(v)) {
           return NodeFilter.FILTER_ACCEPT;
         }
         return NodeFilter.FILTER_SKIP;
@@ -145,18 +144,33 @@
     const targets = [];
     while (walker.nextNode()) targets.push(walker.currentNode);
     targets.forEach((node) => {
-      node.nodeValue = node.nodeValue.replace(/((?:US\s*(?:EPA\s*)?)?AQI\s*(\d{1,3}))/g, (full, _whole, num) => {
-        const dot = getAqiDot(num);
-        return dot ? `${dot} ${full}` : full;
-      });
+      const next = (node.nodeValue || '').replace(
+        /(?:[🟢🟡🟠🔴🟣🟤]\s*)*((?:US\s*(?:EPA\s*)?)?AQI\s*(\d{1,3}))/g,
+        (full, label, num) => {
+          const dot = getAqiDot(num);
+          return dot ? `${dot} ${label}` : label;
+        }
+      );
+      if (next !== node.nodeValue) {
+        node.nodeValue = next;
+      }
     });
   }
 
+  let observer = null;
+  let running = false;
+
   function enhanceBunbunDOM() {
-    const root = document.body;
-    if (!root) return;
-    enhanceTextNodes(root);
-    enhanceImages(root);
+    if (running || !document.body) return;
+    running = true;
+    if (observer) observer.disconnect();
+    try {
+      enhanceTextNodes(document.body);
+      enhanceImages(document.body);
+    } finally {
+      if (observer) observer.observe(document.documentElement, { childList: true, subtree: true });
+      running = false;
+    }
   }
 
   window.BunbunEnhance = {
@@ -171,15 +185,15 @@
   let timer = null;
   const schedule = () => {
     clearTimeout(timer);
-    timer = setTimeout(enhanceBunbunDOM, 60);
+    timer = setTimeout(enhanceBunbunDOM, 80);
   };
+
+  observer = new MutationObserver(schedule);
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', schedule);
   } else {
     schedule();
   }
-
-  const observer = new MutationObserver(schedule);
   observer.observe(document.documentElement, { childList: true, subtree: true });
 })();
