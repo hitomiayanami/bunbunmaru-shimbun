@@ -1,0 +1,741 @@
+{
+  "date": "2026-12-31",
+  "editionTitle": "2026年12月31日（木）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）2天 ｜ 中国：2026年收官工作日，明天迎元旦3连休（1/1–1/3，无调休） ｜ 日本：年末年始休假中，今日大晦日 ｜ 下个法定假期：中国元旦 / 日本元日均剩 1 天（2027/01/01）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 162.30 ｜ USD/CNY 6.69 ｜ CNY/JPY 24.26（美元指数107.07创22个月新高，年涨近9%）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "上证 3,603.58（▲ 0.55%） ｜ 深成 10,438.51（▲ 1.10%） ｜ 恒生 22,708.00（▲ 0.22%） ｜ 澳ASX200 8,994.50（▼ 0.90%） ｜ 日股与韩股休市（日经昨收61,060.46）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "12/30收盘：标普500 7,331.44（▼ 0.84%） ｜ 纳斯达克 24,729.82（▼ 0.83%） ｜ 道琼斯 49,962.51（▼ 0.98%） ｜ 布伦特原油 87.03美元/桶（▼ 2.6%） ｜ 比特币 50,973.83美元（▲ 4%）"
+    },
+    {
+      "label": "头版要点",
+      "value": "特朗普宣布对精炼铜征收15%关税引发伦铜沪铜涨停潮；日本气象厅急发元旦特大暴风雪预警；英伟达向三星电机投资68亿美元扩产AI基板；美联储纪要释放加息鹰派信号压制美股三连跌。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2027年1月1日 金曜・元日/元旦）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "多云 · -1°C/8°C",
+      "meta": "降水概率 3% · US AQI 65（中等，PM2.5）",
+      "advice": "元旦清晨跌破冰点、干冷风大，外出跨年返程或参观博物馆建议厚羽绒服加围巾手套。日照温和无明显降水，沪杭高铁与轨交运行平稳。",
+      "url": "https://www.wunderground.com/hourly/cn/shanghai/date/2027-1-1"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴 · -8°C/2°C",
+      "meta": "降水概率 0% · US AQI 117（对敏感人群不健康，PM2.5）",
+      "advice": "晴冷空气干燥，早晚寒意逼人，敏感人群户外活动建议佩戴KN95口罩并做好皮肤保湿。无雨雪影响，京津城际运行正常。",
+      "url": "https://www.iqair.com/ca/air-quality/china/tianjin/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴 · 3°C/14°C",
+      "meta": "降水概率 15% · US AQI 45（良，PM2.5）",
+      "advice": "关东迎来难得元日晴空、午后气温明显回升，适宜明治神宫等初诣出行；但早晚温差超10度注意防风保暖。首都圈铁道按假日时刻表平稳运行。",
+      "url": "https://weather5days.com/en/w/tokyo,japan/4day"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "多云 · 2°C/9°C",
+      "meta": "降水概率 25% · US AQI 40（良，PM2.5）",
+      "advice": "元旦体感偏凉、午后偶有弱冷空气云层，建议洋葱式穿搭备防风外套。受日本海侧大雪外溢影响，北陆方向特急列车请留意延误通知。",
+      "url": "https://www.wunderground.com/hourly/jp/osaka/date/2026-12-31"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "阵雨 · 2°C/12°C",
+      "meta": "降水概率 51% · US AQI 34（良，PM2.5）",
+      "advice": "早间有阵雨、午后转多云并伴西北强风，热田神宫初诣建议随身带伞与防风外衣。东海道新干线受关原降雪风险影响请预留余量。",
+      "url": "https://www.wunderground.com/hourly/jp/nagaya/date/2027-1-1"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "小雨 · 3°C/14°C",
+      "meta": "降水概率 40% · US AQI 42（良，PM10）",
+      "advice": "午后渐转小雨、气温先高后低，2日起将有强降温甚至微雪，建议早作防寒准备并带伞。九州新干线与福冈机场基本平稳。",
+      "url": "https://www.easeweather.com/asia/japan/fukuoka/january"
+    }
+  ],
+  "specialReport": {
+    "title": "防灾特辑：日本气象厅急发元旦特大暴风雪预警，北海道机场已现大规模延误取消",
+    "body": "岁末除夕夜（12月31日），日本气象厅召开紧急记者会警告，强寒流将在2027年元旦（1月1日）前后席卷日本海沿岸、东北及北海道地区，带来持续强降雪、暴风雪与雪崩风险。截至31日白天，北海道多座机场已出现显著航班延误与取消，新干线与高速道路亦面临除雪降速与预防性封闭压力。气象厅呼吁民众在元旦返乡与初诣出行前密切跟踪实时天气与铁道运行公告，切勿盲目驾车闯入暴雪区间；上海与天津等国内枢纽元旦首日虽以晴冷干爽为主，但赴日北部雪场与北陆旅游的旅客须提前确认改签预案。",
+    "imageURL": "",
+    "imageCaption": "",
+    "sources": [
+      {
+        "label": "暴风雪预警",
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+      },
+      {
+        "label": "气象厅通报",
+        "name": "新华社",
+        "url": "https://english.news.cn/asiapacific/20261231/0cd42f65d5784b059054cbf5ebcccd4b/c.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面・要闻与中国",
+      "fullLabel": "第一面・要闻与天气",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "沪铜直冲9%涨停板，回应特朗普15%精炼铜关税冲击",
+              "body": "受美国总统特朗普宣布对精炼铜进口征收15%关税消息刺激，12月31日上海期铜价格强势触及9%涨停板，伦敦LME铜价盘中亦飙涨9.02%。此前全年面临下跌压力的铜价瞬间扭转走势，引发有色金属供应链高度关注。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            },
+            {
+              "title": "中国2026年PMI企稳回升，A股收官战沪深双双飘红",
+              "body": "在岁末官方PMI数据企稳信号提振下，中国内地股市于2026年最后交易日走高：上证指数涨0.55%报3,603.58点，深成指涨1.10%报10,438.51点，香港恒生指数亦涨0.22%收于22,708.00点，为全年交易画上稳健句号。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Seeking Alpha / TradingView",
+              "sourceURL": "https://www.tradingview.com/news/seekingalpha:ae3cd14cd094b:0-asian-markets-trade-mixed-on-final-day-of-2026-as-china-pmi-stabilizes-trump-sets-15-copper-tariff/"
+            },
+            {
+              "title": "SCMP盘点2026年中国经济：前三季GDP增4.6%，车企出海冲刺1200万辆",
+              "body": "南华早报年度综述显示，2026年前三季度中国GDP增长4.6%，“十五五”开局之年呈现消费温和与外贸强劲的K型分化；国内固定资产投资承压之际，中国汽车出口有望创下1,200万辆历史新高，成为最大增长引擎。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories"
+            },
+            {
+              "title": "中国正推进地方附加税立法合并三项费用",
+              "body": "财政部此前发布草案公开征求意见后，中国立法层面正稳步推进新地方附加税合并进程，拟将城市维护建设税、教育费附加与地方教育附加三项整合，并允许各省在11%至13%区间内自主核定税率，优化中央与地方财权分配。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories"
+            },
+            {
+              "title": "2026年中国人形机器人产量突破10万台大关",
+              "body": "TechNode年终科技盘点指出，中国制造业在具身智能赛道实现跨越式放量，2026年全国人形机器人产量预计达到10万台里程碑，同步带动减速器、灵巧手与端侧大模型国产供应链加速成熟。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "TechNode",
+              "sourceURL": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/"
+            },
+            {
+              "title": "长鑫存储（CXMT）正式登陆资本市场迈出国产存储里程碑",
+              "body": "国产DRAM龙头长鑫存储于2026年顺利实现上市，成为中国半导体自主化进程中的标志性事件，结合美国防部近期将其移出受限名单，业界预期其2027年产能扩张与全球份额有望再上台阶。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "TechNode",
+              "sourceURL": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/"
+            },
+            {
+              "title": "国产动作游戏《影之刃零》斩获TGA最佳动作游戏大奖",
+              "body": "继国产3A浪潮持续破圈后，武侠暗黑动作大作《影之刃零》（Phantom Blade Zero）在2026年TGA颁奖典礼荣膺最佳动作游戏奖项，彰显中国主机与PC原创研发实力已稳步跻身全球第一梯队。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "TechNode",
+              "sourceURL": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/"
+            },
+            {
+              "title": "中国将AI对就业市场影响纳入2027年宏观监测重点",
+              "body": "高层经济工作部署明确提出，在全行业加速拥抱AI浪潮的同时，2027年将系统监测人工智能对劳动力结构与就业岗位带来的冲击，并强化职业技能转型培训与社会保障托底。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面・日本与全球政治",
+      "fullLabel": "第二面・日本与全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本气象厅除夕召开紧急记者会预警元旦特大暴雪",
+              "body": "日本气象厅12月31日紧急警告强寒流将在2027年元旦袭击日本海侧及北部地区，带来持续强降雪与暴风雪，呼吁返乡及赴雪场游客高度关注公路封闭与铁道停运公告，尽早调整行程。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+            },
+            {
+              "title": "北海道多座机场受暴雪影响已现显著延误与取消",
+              "body": "截至31日白天，受强冷空气先遣云系影响，北海道地区机场已出现大量航班延误和取消，新千岁等枢纽滞留旅客增多；航空公司建议乘客在元旦假期出行前实时查询最新起降动态。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+            },
+            {
+              "title": "美元兑日元守在162.30附近，全年累跌近4%",
+              "body": "受美联储鹰派立场及美元指数飙升至107.07高位驱动，日元全年对美元仍下跌近4%，徘徊于五个月低位附近。尽管日本央行已加息，市场依然高度戒备日本政府随时可能发动的外汇干预。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "日本股市与韩国股市今起进入元旦连休停盘",
+              "body": "继昨日大纳会收官后，东京与大阪证券交易所自12月31日起至2027年1月3日全面休市，韩国交易所亦同步关闭；亚太汇市流动性明显趋薄，日股将于1月4日（周一）大发会重启。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "宫崎县当选知事拟探讨引入外籍居民生活监督机制",
+              "body": "据日本媒体报道，宫崎县当选知事东国原英夫正研究设立生活监督人员协助确认外籍居民守法与社区融合情况，相关动向引发日本社会关于多元共生与地方自治边界的热议。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            },
+            {
+              "title": "东京多所美术馆公布2027新年开馆时间，1月2日起迎首波观展",
+              "body": "国立科学博物馆、三得利美术馆、东京国立近代美术馆及三菱一号馆美术馆等将于1月2日率先开馆迎新；东京都现代美术馆1月2日、3日更是免费开放常设馆藏展，吸引市民新年文化打卡。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            },
+            {
+              "title": "新华社关注日本北东部及关东山地暴雪对新年交通冲击",
+              "body": "新华社发自东京报道指出，元旦当天强降雪波及范围可能延伸至日本东部山地及主要新干线走廊，提醒旅日游客与在日华人密切关注气象厅及JR集团发布的即时运行信息。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "新华社",
+              "sourceURL": "https://english.news.cn/asiapacific/20261231/0cd42f65d5784b059054cbf5ebcccd4b/c.html"
+            },
+            {
+              "title": "2026年日本气候灾害频繁，中日韩达成深化气候合作共识",
+              "body": "在回顾2026年热浪与滑坡等极端天气影响之际，日本环境观察指出中日韩三国正就低碳减排与区域气候灾害联合预警强化沟通机制，应对2027年更趋极端的气候挑战。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特朗普正式致函国会通报美军打击古巴海军造船厂",
+              "body": "白宫已就美军对古巴海军造船设施发动空袭向美国国会提交正式通报；古巴总统则谴责袭击损坏了哈瓦那民用厨具与炉具工厂，加勒比地区紧张态势在跨年之际持续升温。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "联合国秘书长古特雷斯告别纽约总部，任期进入尾声",
+              "body": "联合国秘书长古特雷斯12月31日在纽约总部挥别全体职员，结束其十年掌舵生涯。外界高度关注2027年新任秘书长接棒后，联合国在多边维和与气候议题上的改革方向。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "特朗普称普京有意结束俄乌冲突，宣布大规模换俘协议",
+              "body": "美国总统特朗普公开表示俄罗斯总统普京希望终结俄乌战事，并宣布双方已达成一项大规模在押人员交换协议，成为新年伊始国际外交界最为瞩目的和平信号之一。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "伊朗宣布此前遭美以打击受损的全部机场已恢复运营",
+              "body": "伊朗民航部门通报称，此前在冲突中受损的所有境内机场均已完成抢修并重新开放起降，同时波斯湾地区航运安全仍受各界紧盯，国际社会呼吁保持克制避免冲突外溢。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "也门胡塞武装升级攻势已致超50万人流离失所",
+              "body": "也门总统领导委员会主席通报称，胡塞武装近期军事升级已在国内造成逾50万民众被迫迁徙，塔伊兹市居民区遭遇炮击致2死60伤，人道救援形势严峻。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "加沙停火期间再传袭击事件，造成3名巴勒斯坦人丧生",
+              "body": "尽管加沙地区名义上处于停火状态，12月31日仍传出以军行动导致3名巴勒斯坦人死亡、11人受伤的消息，凸显脆弱停火协议在执行与监督层面仍存巨大隐患。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "国际舆论聚焦美古冲突法理边界与单边干预风险",
+              "body": "多位国际法与经济评论家在跨年之际指出，美方仅以“不可接受军事能力”为由对他国实施打击缺乏法理约束，担忧2027年全球安全格局面临更多规则侵蚀风险。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            },
+            {
+              "title": "2026年中美元首多次互动，双边能源合作受关注",
+              "body": "回望2026年，中美在迈阿密G20峰会期间探讨了美原油对华出口炼化意向，并延长贸易休战窗口期至2027年7月10日，为新年双边经贸谈判保留缓冲空间。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面・全球经济与科技",
+      "fullLabel": "第三面・全球经济与科技",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "特朗普宣布对精炼铜征收15%关税，全球铜价暴涨9%",
+              "body": "美方意外祭出15%精炼铜进口关税措施，直接点燃大宗商品多头情绪：伦敦铜价飙升至多9.02%，上海铜价触及9%涨停，彻底扭转铜市全年颓势并转为年内累涨逾3%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            },
+            {
+              "title": "美联储纪要释放加息鹰派倾向，美股连续第三日收跌",
+              "body": "美联储12月会议纪要显示通胀担忧升温且倾向进一步加息，打压华尔街年末情绪：12月30日标普500跌61.96点至7,331.44，道指跌493.43点至49,962.51，纳指跌206.51点至24,729.82，10年期美债收益率稳守5.07%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Business Journal",
+              "sourceURL": "https://thebusinessjournal.com/wall-street-stocks-fed-rate-hikes/"
+            },
+            {
+              "title": "英国富时100迈向年涨10%并有望追平连续6年上涨纪录",
+              "body": "伦敦股市12月31日高开33点报10,981点，有望录得至少10%的年度涨幅，并追平1984至1989年间创下的连续六年年度上涨历史纪录，展现欧洲老牌蓝筹股韧性。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            },
+            {
+              "title": "美元指数冲上107.07创22个月新高，年涨近9%为2015年来最强",
+              "body": "在鹰派美联储与避险需求双重推动下，衡量美元兑六大货币强弱的美元指数升至107.07，2026年全年累计涨幅逼近9%，创下自2015年以来最大年度涨幅纪录。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "韩国12月CPI同比上涨2.9%，高于全年2.7%均值",
+              "body": "韩国最新统计数据显示年末消费者物价涨幅升至2.9%，高于2026年全年2.7%的平均水平，能源与输入型成本居高不下，令韩国央行2027年货币政策空间进一步受限。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Edge",
+              "sourceURL": "https://edgeconsultancykw.com/asia-market-wrap-31-december-2026/"
+            },
+            {
+              "title": "比特币亚洲时段反弹逾4%至50,973美元，全年仍重挫42%",
+              "body": "加密货币龙头比特币在2026年收官日反弹逾4%至50,973.83美元，但受高利率环境与监管收紧冲击，全年累计跌幅仍高达42%，创下2022年以来最差年度表现。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "国际油价回落布伦特跌2.6%至87.03美元，黄金早盘反弹1.4%",
+              "body": "布伦特原油3月期货12月30日结算大跌2.6%—3.3%至87.03美元/桶；COMEX黄金前一日收跌0.9%后，于31日亚洲早盘迅速反弹1.4%，避险情绪在新年来临前仍维持高位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Business Journal / The Edge",
+              "sourceURL": "https://edgeconsultancykw.com/asia-market-wrap-31-december-2026/"
+            },
+            {
+              "title": "投资者对债务驱动型AI资本支出保持警惕，2027开局趋谨慎",
+              "body": "路透分析指出，尽管AI行情推动主要股指在2026年收获稳健回报，但随着融资成本抬升与芯片出口限制趋严，市场正从盲目乐观转向审视巨额AI基础设施投资的真实回报周期。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "英伟达宣布投资68亿美元助力三星电机扩产AI芯片基板",
+              "body": "据韩国经济日报12月31日报道，英伟达决定向三星电机注资68亿美元用于扩充高性能AI芯片载板（FC-BGA）产能，进一步锁定先进封装核心材料供应，刺激三星电机股价跳涨逾7%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "KED Global",
+              "sourceURL": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010"
+            },
+            {
+              "title": "三星电机同步斥资6亿美元在釜山扩建AI服务器MLCC产线",
+              "body": "在AI服务器需求爆发带动订单创新高（年度盈利预期达17亿美元）之际，三星电机同步加码6亿美元扩建釜山多层陶瓷电容器（MLCC）工厂，全方位抢占算力基础设施红利。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "KED Global",
+              "sourceURL": "https://www.kedglobal.com/corporate-investment/newsView/ked202612310010"
+            },
+            {
+              "title": "2026年中国科技盘点：AI重塑办公、人形机器人放量与存储IPO",
+              "body": "从AI Agent全面嵌入日常生产力工具，到国产人形机器人产量破十万台及长鑫存储上市，2026年中国科技生态在底层硬件与消费应用两端同步迈入商业化深水区。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "TechNode",
+              "sourceURL": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/"
+            },
+            {
+              "title": "路透指出2027年全球科技股核心命题转向AI融资成本与盈利兑现",
+              "body": "伴随美联储偏鹰利率路径与云厂商债务扩张，市场将在2027年对英伟达、超大规模数据中心及AI初创企业执行更严苛的现金流与投资回报考核。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "纽交所等美股将于元旦休市，科技巨头跨年关注反垄断与出口管制",
+              "body": "跨年之际科技行业持续消化芯片出口限制与数据安全事件余波，行业分析师预期2027年1月中旬财报季将成为检验全球半导体与大模型商业化韧性的首场大考。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            },
+            {
+              "title": "美高利率环境下芯片供应链再平衡，韩国出口制造业保持弹性",
+              "body": "尽管消费零售疲软，韩国半导体与精密电子元件出口仍为2026年工业产出贡献关键支撑，显示全球算力硬件投资周期具备强于传统消费周期的独立韧性。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Edge",
+              "sourceURL": "https://edgeconsultancykw.com/asia-market-wrap-31-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面・精准医疗与光影社会",
+      "fullLabel": "第四面・精准医疗与光影社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2027年NSCLC展望：新一代ROS1/ALK/KRAS抑制剂加速重塑检测格局",
+              "body": "Oncology News Central展望2027年指出，针对难治性患者的zidesamtinib（ROS1）、neladalkib（ALK）及divarasib（KRAS G12C，PFS HR=0.58）正成为下一代靶向主力，驱动重复分子检测与组织/液体互补方案普及。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            },
+            {
+              "title": "HER2/ERBB2突变与IHC过表达命名差异提示精准伴随诊断报告规范化需求",
+              "body": "临床专家强调乳腺癌与胃癌多关注HER2 IHC蛋白过表达，而肺癌领域同时涵盖ERBB2外显子20插入突变与过表达，清晰区分检测靶标与报告命名对基层肿瘤医师精准用药至关重要。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            },
+            {
+              "title": "双抗ADC izalontamab brengitecan（EGFR/HER3）展现耐药后潜力",
+              "body": "针对EGFR靶向治疗耐药的难治性NSCLC人群，双特异性抗体偶联药物izalontamab brengitecan近期临床数据亮眼，预示2027年伴随诊断将向多靶点联合评估拓展。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            },
+            {
+              "title": "c-MET高表达ADC（Teliso-V）与PD-1/VEGF双抗（依沃西单抗）巩固临床定位",
+              "body": "2026年全球肺癌药物谱系更新显示，首个c-MET高表达ADC药物Teliso-V与在中国获批的PD-1/VEGF双抗依沃西单抗（AK112）均显著丰富了EGFR-TKI耐药及高表达人群的后线武器库。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "DengYueMed",
+              "sourceURL": "https://dengyuemed.com/blog/complete-lung-cancer-drugs-list-2026-update/"
+            },
+            {
+              "title": "奥希替尼耐药后MET扩增检测：专家重申组织活检与FISH/NGS金标准价值",
+              "body": "尽管液体活检在常规驱动基因筛查中日益普及，但针对奥希替尼耐药常见的MET扩增变异，专家指出cfDNA检出率仍偏低，推荐优先通过组织活检结合FISH或高深度NGS确认。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "pan-RAS抑制剂daraxonrasib在多重RAS变异难治性肺癌取得约16个月OS",
+              "body": "单臂临床研究发表数据显示，广谱RAS抑制剂daraxonrasib不仅为胰腺癌带来首个KRAS靶向突破，在携带多种RAS变异的难治性肺癌患者中也实现了约16个月的总生存期（OS），拓展了RAS突变伴随诊断的应用前景。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            },
+            {
+              "title": "ARROS-1研究：新一代ROS1 TKI zidesamtinib突破既往治疗耐药瓶颈",
+              "body": "面向难治性ROS1融合阳性NSCLC患者，ARROS-1临床研究证实更高选择性与强中枢穿透力的zidesamtinib具备显著控瘤潜力，推动ROS1继发耐药突变检测标准化。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Oncology News Central",
+              "sourceURL": "https://www.oncologynewscentral.com/nsclc/how-nsclc-treatment-advanced-in-2026"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京都写真美术馆1月2日起开馆，2至3日三层及二层展区免费入场",
+              "body": "东京都写真美术馆宣布新年开馆时间为2027年1月2日，其中1月2日至3日二、三层展览《Reassembling: Contemporary Japanese Photography》对公众免费开放，是摄影爱好者元旦假期打卡首选。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            },
+            {
+              "title": "21_21 DESIGN SIGHT《向方丈记学习》建筑展延续至1月11日成人节",
+              "body": "位于东京中城的21_21 DESIGN SIGHT将于1月4日新年启馆，展期延续至1月11日（成人の日），通过微建筑与空间构图启发都市日常光影与人文摄影视角。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            },
+            {
+              "title": "冬日夜间点灯拍摄小贴士：跨年低温谨防电池掉电与镜头起雾",
+              "body": "明日元旦上海晨间跌破冰点、天津零下8度且东京午后晴冷昼夜温差超10度；拍摄初诣或夜景灯光时建议随身多备贴身保暖备用电池，进出暖气室内时提前装袋缓温防结露。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Weather Underground",
+              "sourceURL": "https://www.wunderground.com/hourly/cn/shanghai/date/2027-1-1"
+            },
+            {
+              "title": "三菱一号馆美术馆安东尼奥·丰塔内西风景艺术展1月2日启幕新年观展",
+              "body": "丸之内三菱一号馆美术馆元旦次日（1月2日）即恢复开馆，持续展出《安东尼奥·丰塔内西：超越风景》（至1月24日），红砖建筑外观与丸之内仲通灯饰非常适合连线夜拍。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "跨年“红黑战”与初诣迎来巅峰，日本海侧旅客提前改签防暴雪",
+              "body": "12月31日大晦日日本各地开启除夕跨年活动，随着气象厅发布元旦暴风雪预警，不少原定赴东北与北海道的年轻家庭提前调整行程至晴好的关东或九州南线。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+            },
+            {
+              "title": "中国年轻玩家力挺国产单机，《影之刃零》获奖点燃文化自信",
+              "body": "随着《影之刃零》在国际舞台摘得最佳动作游戏，社交平台涌现大量围绕武侠美学与动作设计的二次创作讨论，中国原创数字内容出海进入新阶段。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "TechNode",
+              "sourceURL": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/"
+            },
+            {
+              "title": "2026年全球市场大起大落：股市稳健而比特币与日产成失意者",
+              "body": "年末资产盘点引发中日个人投资者热烈反思，英伟达AI链与英国富时蓝筹稳健跑赢，而高波动加密货币与转型艰难的传统车企则提醒投资者新年注重资产分散配置。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Global Banking & Finance",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "东京多家公立美术馆推出新年两日免费入场惠民举措",
+              "body": "东京都现代美术馆与东京都写真美术馆延续传统，在2027年1月2日与3日对指定馆藏展免费开放，吸引大量年轻群体以低门槛艺术体验开启新的一年。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面・明日关注与小言",
+      "fullLabel": "第五面・明日关注与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2027年元旦 / 元日正式到来，中日双双迎来新年法定假日",
+              "body": "中国开启无需调休的3天元旦小长假（1月1日至3日）；日本迎来国民祝日「元日」，各地神社迎来规模最大的初诣（新年初次参拜）人潮。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            },
+            {
+              "title": "全球主要金融市场（纽交所、东证、A股等）元旦全面休市",
+              "body": "1月1日美股纽交所、纳斯达克以及中日韩等亚太主要股市均因新年假日关闭，外汇市场流动性极低，需留意假日点差扩大风险。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            },
+            {
+              "title": "日本海侧特大暴风雪进入高峰期，警惕干线交通与航班停运",
+              "body": "气象厅预计元旦当日北海道、东北与北陆日本海沿岸风雪达到顶峰，雪崩与能见度极低风险剧增，请出行旅客紧盯铁路与航司即时通告。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+            },
+            {
+              "title": "联合国进入新任秘书长交接窗口期",
+              "body": "在古特雷斯挥别纽约总部后，联合国于2027年元旦正式迈入新领导周期，多边外交与全球气候融资、维和议题改革备受瞩目。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Anadolu Ajansı",
+              "sourceURL": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            },
+            {
+              "title": "精炼铜15%美国关税落地首日牵动全球金属期货与制造业",
+              "body": "随着全球铜市节前暴涨9%，节后首个交易日产业链上下游将全面消化关税成本传导与套利资金流向变化。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            },
+            {
+              "title": "1月美国重磅经济数据密集发布倒计时开启",
+              "body": "新年伊始市场焦点将迅速转向1月5日至15日的美国非农就业、CPI与PPI数据窗口，以此判断美联储是否会在2027年初启动新一轮加息。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "元旦暴雪波及北海道机场起降，赴日北线游客留意航班改签通知",
+              "body": "受元旦特大冬暴影响，北海道多座机场12月31日起已出现航班大面积延误与取消；沪津往返东京、大阪、名古屋及福冈干线目前总体平稳，但建议赴日旅客随时通过航司官方App核查动态并预留充足中转时间。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京新年文化路线：1月2日三得利《法华经的艺术》与国立近代馆竹久梦二展",
+              "body": "避开元旦闭馆日，1月2日（周六）起六本木三得利美术馆《法华经的艺术》（至2/7）与北之丸公园东京国立近代美术馆《竹久梦二展》（至1/11）同步迎新开馆；顺路还可去东京都现代美术馆享两天免费观展，搭配冬日晴空漫步。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            },
+            {
+              "title": "上海元旦周末推荐：上博东馆八大山人400周年与大都会珠宝展",
+              "body": "元旦假期（1/1–1/3）上海天气干冷晴好，最适宜泡馆看展。上海博物馆东馆《大音希声：八大山人诞辰400周年大展》与192件《大都会艺术博物馆珠宝珍藏展》重磅同期呈现，出馆后可赴陆家嘴或前滩享暖冬本帮美食。",
+              "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Shanghai_Museum_East.jpg/1280px-Shanghai_Museum_East.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+              "imageCaption": "上海博物馆东馆外景（来源：Wikimedia Commons）",
+              "sourceName": "上海博物馆东馆",
+              "sourceURL": "https://en.wikipedia.org/wiki/Shanghai_Museum_East"
+            },
+            {
+              "title": "大阪跨年与周末推荐：御堂筋收官灯海与难波冬夜拉面",
+              "body": "今夜（12/31）是大阪御堂筋全长4公里冬季点灯收官之夜（亮至次日凌晨1点），周末（1/2–1/3）仍可沿道顿堀与中之岛漫步，选一碗热腾腾的豚骨拉面或关西风寿喜烧驱散寒意。",
+              "imageURL": "https://travelcontentsapp.com/wp-content/uploads/2026osaka_illumination-1-1.webp",
+              "imageCaption": "大阪御堂筋冬季灯海夜景（来源：Travel Contents）",
+              "sourceName": "Travel Contents",
+              "sourceURL": "https://travelcontentsapp.com/en/guide/osaka/b650/"
+            },
+            {
+              "title": "东京丸之内新春漫步：静嘉堂文库国宝与三菱一号馆红砖夜景",
+              "body": "1月2日恢复开放的三菱一号馆美术馆搭配丸之内仲通香槟金点灯（持续至2027年2月14日，免费），是元旦周末最惬意的“白昼看展+夜赏灯饰”组合，附近咖啡馆与小酒馆新年陆续恢复营业。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "初日の出（はつひので）",
+              "body": "新年元旦（1月1日）之季语，指新一年清晨迎来的第一缕日出。日本各地民众习惯于寒风中登高或赴海边祈愿新年平安顺遂，明日关东晴朗适宜观赏，日本海侧则因暴雪难见。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "",
+              "sourceURL": ""
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "翻过2026年最后一张日历，窗外是岁末紧缩的寒风与远方呼啸的暴风雪警报。这一年我们目睹了铜价骤腾、美元飙升、AI投资从狂热转向审慎，也见证了国产机器人与独立游戏的破壁前行。除夕夜从不需要宏大答案，只要除夜钟声如期落尽、初日晴空如约而至，把这一年的琐碎得失妥善安放，明天早晨就能轻装踏进2027年。"
+      }
+    }
+  ]
+}
