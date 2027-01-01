@@ -1,0 +1,645 @@
+{
+  "date": "2027-01-01",
+  "editionTitle": "2027年1月1日（金）",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/02 土）1天 ｜ 中国：元旦3连休第1天（1/1–1/3，无调休） ｜ 日本：元日国民祝日＆年末年始休假中 ｜ 下个法定假期：中国春节（2/5除夕，剩35天） / 日本成人の日（1/11，剩10天）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 162.28 ｜ USD/CNY 6.69 ｜ CNY/JPY 24.26（全球元旦休市，按12/31前最新基准）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "元旦全面休市（参考昨收：上证 3,603.58 ▲ 0.55% ｜ 深成 10,438.51 ▲ 1.10% ｜ 恒生 22,708.00 ▲ 0.22% ｜ 日经225 61,060.46 ▲ 0.50%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "元旦全面休市（参考12/30美股收盘：标普500 7,331.44 ▼ 0.84% ｜ 纳斯达克 24,729.82 ▼ 0.83% ｜ 道琼斯 49,962.51 ▼ 0.98%）"
+    },
+    {
+      "label": "头版要点",
+      "value": "习近平发表2027年新年贺词聚焦AI与民生；全球喜迎2027跨年而比利时爆骚乱；俄乌完成700名战俘交换；第103回箱根驿传与皇居一般参贺明日启幕；CES 2027预热“物理AI”与机器人芯片。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气・US EPA AQI 与生活指数（2027年1月2日 土曜・新春初周末）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "雾霾 · -1°C/6°C",
+      "meta": "降水概率 20% · US AQI 140（对敏感人群不健康，PM2.5）",
+      "advice": "早间零下1度且伴轻度烟霾（PM2.5偏高），户外出行建议厚羽绒服加KN95口罩。午后干燥注意补水，沪杭高铁与轨交按周末图正常运行。",
+      "url": "https://weather5days.com/en/w/shanghai,china/3day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴 · -6°C/5°C",
+      "meta": "降水概率 5% · US AQI 78（中等，PM2.5）",
+      "advice": "晴冷舒适、空气质量较前两日明显改善，适宜元旦假期午后短途漫步；但早晚依然寒冷注意防风保暖。京津城际运行平稳。",
+      "url": "https://www.iqair.com/ca/air-quality/china/tianjin/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴 · 2°C/11°C",
+      "meta": "降水概率 10% · US AQI 40（良，PM2.5）",
+      "advice": "关东晴朗干爽，非常适合前往皇居一般参贺、观看箱根驿传往路起点及美术馆新年开馆。早晚寒意重注意防风；大手町周边明早有交通管制。",
+      "url": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "多云 · 1°C/9°C",
+      "meta": "降水概率 25% · US AQI 38（良，PM2.5）",
+      "advice": "阴冷间晴、体感寒凉，建议毛衣叠穿厚呢大衣与围巾。元旦返程与逛街人流密集，关西私铁与JR西日本总体运行平稳。",
+      "url": "https://www.wunderground.com/hourly/jp/osaka/date/2026-12-31"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "小雪 · 1°C/6°C",
+      "meta": "降水概率 45% · US AQI 32（良，PM2.5）",
+      "advice": "受强冷空气南下影响，2日名古屋或迎今冬初雪/雨夹雪，气温骤降务必防寒防滑。东海道新干线关原段请留意除雪降速通知。",
+      "url": "https://www.easeweather.com/asia/japan/aichi/nagoya-shi/nagoya/january"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "小雪 · 2°C/5°C",
+      "meta": "降水概率 50% · US AQI 35（良，PM10）",
+      "advice": "寒潮抵九州，2日福冈气温骤降至5度左右并可能出现零星降雪，外出请穿防水防滑鞋与厚羽绒服。留意机场及新干线寒潮延误提示。",
+      "url": "https://www.easeweather.com/asia/japan/fukuoka/january"
+    }
+  ],
+  "specialReport": {
+    "title": "新年特辑：2027年元日启新章，东京明日迎皇居参贺与第103回箱根驿传双重盛事",
+    "body": "挥别波诡云谲的2026年，中日两地同迎2027年元日晴寒开局。东京将于明日（1月2日，周六）清晨同时迎来两大新年标志性盛事：上午8时，第103回箱根驿传往路自大手町读卖新闻大楼前鸣枪起跑，各高校健儿向芦之湖发起冲击；9时30分至14时10分，皇居开放正门二重桥举办新年一般参贺，天皇与皇室成员预计五次亮相挥手致意。同时，包括东京都现代美术馆、三得利美术馆及东近美在内的多家文博场馆将于2日启馆迎新。国内方面，元旦3连休进入第二天，上海与天津天气干冷，民众纷纷选择泡馆看展或短途微度假开启2027新程。",
+    "imageURL": "https://cms.runrepublic.com/assets/uploads/images/_1600xAUTO_crop_center-center_none_ns/40608/ekiden.webp",
+    "imageCaption": "箱根驿传接力盛况（来源：Run Republic）",
+    "sources": [
+      {
+        "label": "东京1月盛事",
+        "name": "Japan Event",
+        "url": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+      },
+      {
+        "label": "箱根驿传攻略",
+        "name": "JapanGO",
+        "url": "https://japango.ufirst.jp/hakone/en/event/hakone-ekiden-2027-261025beb8"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面・要闻与中国",
+      "fullLabel": "第一面・要闻与天气",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "国家主席习近平发表2027年新年贺词，聚焦“十五五”开局与AI发展",
+              "body": "习近平在除夕发表2027年新年贺词，回顾2026年“十五五”规划实现良好开局、粮食再获丰收，并重点点赞国内自主智能算力集群与大模型快速迭代赋能百姓生活，强调就业、教育、医疗与一老一小保障始终是牵挂。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "中国外交部",
+              "sourceURL": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261231_12089513.html"
+            },
+            {
+              "title": "香港举行史上最大规模跨年无人机灯光秀喜迎2027",
+              "body": "维多利亚港跨年夜上演历来规模最大的无人机矩阵表演，以璀璨光影勾勒新年祝愿与东方之珠天际线，吸引大量本地市民与内地、海外游客沿湾观赏，带动元旦文旅消费升温。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "中国2027年元旦3连休今日开启，全程无需调休补班",
+              "body": "依据国务院办公厅发布的《2027年部分节假日安排的通知》（国办发明电〔2026〕10号），元旦假期为1月1日至3日自然相连共3天。下一个法定长假春节（2月5日除夕至13日，共9天）距今仅剩35天，1月31日与2月14日两个周日调休上班。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8xoUh48Z2Io"
+            },
+            {
+              "title": "2027年新年贺词重申推进祖国统一大业",
+              "body": "习近平在2027年新年贺词中呼吁海峡两岸同胞携手推进和平发展与统一大业，国际媒体对此予以高度关注，认为新年对台表态延续了稳固战略定力与历史主线。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "中国2027全年假日方案获赞“调休最少”，节后最长连上6天",
+              "body": "2027年元旦、清明均与周末自然相连不调休，端午、中秋适逢周三单休不调休，春节连休9天与2026年并列最长假期，全年仅安排春节、劳动节及国庆相关调休补班。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8yjjdo4yGEs"
+            },
+            {
+              "title": "沪津元旦晴冷开启假期模式，沪城明日迎轻度烟霾提示",
+              "body": "元旦首日上海与天津天气干冷平稳，但气象监测提示1月2日上海PM2.5或升至轻度烟霾水平，天津则由前日的空气污染逐步好转至中等（US AQI 78），适宜午后阳光下散步。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "weather5days",
+              "sourceURL": "https://weather5days.com/en/w/shanghai,china/3day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面・日本与全球政治",
+      "fullLabel": "第二面・日本与全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "第71届全日本实业团驿传（New Year Ekiden）群马元日开跑",
+              "body": "2027年1月1日上午8时30分，汇聚37支强队、全长100公里共7个区间的第71届全日本实业团男子接力赛在群马县鸣枪开赛；本田车队森凪也以34分29秒夺得第一区间（12.3公里）区赏。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Running News",
+              "sourceURL": "http://japanrunningnews.blogspot.com/"
+            },
+            {
+              "title": "东京国立博物馆元日开馆迎“博物馆初诣”新春活动",
+              "body": "东京国立博物馆（上野）打破多馆元旦闭馆惯例，于1月1日12:00至20:00率先开馆，启动贯穿整个1月的《Hatsumode at the Museum》新年特别展演，成人门票1,000日元。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            },
+            {
+              "title": "第103回箱根驿传明日清晨大手町启程，沿线实施交通管制",
+              "body": "备受瞩目的大学长跑盛事第103回箱根驿传将于1月2日往路、3日复路举行。明日早8时选手从大手町读卖新闻大楼出发奔赴箱根芦之湖，主办方提示箱根登山巴士及周边道路将有临时封控。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Hakone Day Trips",
+              "sourceURL": "https://hakonedaytripsfromtokyo.com/guides/hakone-new-year-2026-2027/"
+            },
+            {
+              "title": "皇居明日举行2027年新年一般参贺，预计五次亮相",
+              "body": "日本宫内厅公告，2027年1月2日（周六）9:30至14:10开放皇居正门（二重桥）入场供民众一般参贺，天皇与皇室成员预计在10:10、11:00、11:50、13:30及14:20五度现身；大件行李须提前寄存。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            },
+            {
+              "title": "寒潮南下影响日本中西部，名古屋与福冈明日或迎初雪",
+              "body": "最新气象预报显示强冷空气持续渗透，2027年1月2日名古屋与福冈气温将大幅骤降至5至6度左右，局部可能出现零星降雪或雨夹雪，提醒九州及东海新干线旅客关注除雪公告。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "EaseWeather",
+              "sourceURL": "https://www.easeweather.com/asia/japan/fukuoka/january"
+            },
+            {
+              "title": "日本下个国民祝日“成人の日”距今仅10天（1月9–11日三连休）",
+              "body": "在1月1日元日之后，日本将于1月11日（周一）迎来第二个法定国民祝日「成人の日」，与周末组成2027年首个三连休（1月9日至11日）；大相扑初场所亦于1月10日开赛且门票已售罄。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "俄乌完成2026年最后一次大型换俘，两天内共释放700名战俘",
+              "body": "半岛电视台报道称，俄罗斯与乌克兰在跨年之际顺利完成大规模战俘交换，两天内合计释放700名双方军人，为长期陷入僵局的东欧战事注入一抹难得的人道主义缓和微光。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "全球跨年喜忧参半：烟花点亮各大洲，比利时多城爆发骚乱",
+              "body": "从基里巴斯、悉尼港到里约科帕卡巴纳海滩与纽约时报广场，全球多地盛大迎新；但比利时布鲁塞尔与列日跨年夜爆发暴力骚乱，多辆汽车遭纵火，烟花一度被用于袭击执法人员。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "特朗普动用冷战时期反共法案打击对古巴联系",
+              "body": "继美军打击古巴海军设施后，美国总统特朗普进一步激活冷战时期反共法律框架针对与古巴的外部联系，同时尼日利亚因古巴相关言论召回其驻联合国大使，多边外交风波扩大。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "朝鲜领导人金正恩呼吁古巴“捍卫国家主权”",
+              "body": "在美军空袭古巴引发国际震荡后，朝鲜最高领导人金正恩公开表态敦促古巴坚定捍卫自身主权与独立，展现出美方强硬单边行动正加速刺激相关国家抱团声援。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "特朗普称对伊朗行动“暂无迫在眉睫计划”",
+              "body": "尽管波斯湾航运风险高企，美国总统特朗普最新表态称在评估冲突下一步走向之际，目前“没有任何迫在眉睫的”对伊朗军事行动，略微缓解市场对中东战事立刻失控的恐慌。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "危地马拉接收2026年最后一批美国遣返人员，全年达7.3万人",
+              "body": "随着美国收紧边境与移民遣返力度，危地马拉迎来2026年最后一批返乡者，全年累计接收自美遣返公民约7.3万人，中美洲移民安置与就业压力延续至2027年。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面・全球经济与科技",
+      "fullLabel": "第三面・全球经济与科技",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "2027年首个交易窗口将临，全球聚焦1月5–15日美国数据潮",
+              "body": "元旦当日全球主要股市全面休市，外汇点差偏宽；市场已将目光锁定下周起密集出炉的美国非农就业、CPI与PPI通胀数据，以此校验鹰派美联储是否会在年初再度加息。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            },
+            {
+              "title": "美元兑日元锚定162.28高位，新年汇率波动与干预风险犹存",
+              "body": "受美元指数站上107.07的22个月高点影响，新年开市前美元兑日元仍居于162.28附近，分析人士提醒假日流动性稀薄时期一旦出现剧烈波动易放大央行干预预期。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Currency Snapshot",
+              "sourceURL": "https://www.globalbankingandfinance.com/stocks-dip-dollar-stands-tall-ai-worries-loom-over-2027/"
+            },
+            {
+              "title": "2027年医疗科技行业展望：“AI试点泡沫破裂”后的商业化大考",
+              "body": "MD+DI开年深度观察指出，经历了数年的概念验证热潮后，2027年医疗器械与IVD企业必须直面医保支付与真实临床降本增效考验，仅有具备扎实循证回报的AI工具才能胜出。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "MD+DI",
+              "sourceURL": "https://www.mddionline.com/ivd/thermo-fisher-astrazenca-to-develop-cdx-for-lung-cancer"
+            },
+            {
+              "title": "1月28–29日美股将迎PCE通胀与雇佣成本指数（ECI）压轴考验",
+              "body": "除月初就业与CPI外，美国12月个人消费支出物价指数（PCE）与四季度ECI数据将于1月底公布，直接影响市场对一季度美联储利率路径的重新定价。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CMS Prime",
+              "sourceURL": "https://cmsprime.com/blogs/economic-calendar-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "CES 2027开幕在即：全球前十芯片巨头八家齐聚拉斯维加斯",
+              "body": "2027年国际消费电子展（CES）即将揭幕，全球十大半导体厂商中的八家悉数到场。随着生成式AI迈向端侧与具身智能，今年AI战局焦点正全面转向“物理AI（Physical AI）”与机器人专用芯片。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "BigGo Finance",
+              "sourceURL": "https://finance.biggo.com/news/dfd4ce54-b285-40bc-970b-4293968209e9"
+            },
+            {
+              "title": "IDC预测机器人芯片打开传感器与微控制器百亿增量市场",
+              "body": "伴随越来越多半导体企业布局机器人主控平台，IDC研究总监指出除算力加速器外，传感器、MCU与低延迟连接芯片正成为2027年硬件供应链最具成长性的新蓝海。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "BigGo Finance",
+              "sourceURL": "https://finance.biggo.com/news/dfd4ce54-b285-40bc-970b-4293968209e9"
+            },
+            {
+              "title": "特斯拉展示人形机器人最新进展，引发AI替代就业新一轮担忧",
+              "body": "跨年之际特斯拉再度公开展示人形机器人原型机应用场景，在资本市场追捧“物理AI”的同时，全球公众对自动化与AI大规模替代蓝领及白领岗位的焦虑情绪升温。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            },
+            {
+              "title": "加州最高法院驳回州长将全部死刑减刑申请",
+              "body": "美国加州司法系统于新年伊始做出重大裁决，加州最高法院阻止了州长纽森试图统一减免州内全部死刑判决的举措，引发关于司法权限边界的广泛讨论。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Al Jazeera",
+              "sourceURL": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面・精准医疗与光影社会",
+      "fullLabel": "第四面・精准医疗与光影社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "FDA批准Galleri：全球首款获批用于50岁以上人群的多癌种早筛血检",
+              "body": "基于两项大型临床研究数据支撑，FDA正式批准多癌早筛血液检测产品Galleri面向50岁及以上成人应用，标志着液体活检正式从伴随诊断与MRD迈向大规模人群癌症早筛商业化新纪元。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Targeted Oncology",
+              "sourceURL": "https://www.targetedonc.com/view/what-s-driving-and-blocking-the-liquid-biopsy-evolution-in-non-small-cell-lung-cancer"
+            },
+            {
+              "title": "2027版NCCN指南扩大ctDNA MRD检测推荐，涵盖DLBCL与胰腺癌",
+              "body": "最新发布的2027年NCCN指南拓展了肿瘤个体化（tumor-informed）ctDNA MRD检测在弥漫大B细胞淋巴瘤（DLBCL）中的指导地位，并新增为CA 19-9正常胰腺癌患者的监测选项。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Targeted Oncology",
+              "sourceURL": "https://www.targetedonc.com/view/what-s-driving-and-blocking-the-liquid-biopsy-evolution-in-non-small-cell-lung-cancer"
+            },
+            {
+              "title": "FDA批准FoundationOne CDx作为taletrectinib治疗ROS1+ NSCLC伴随诊断",
+              "body": "FoundationOne CDx获批成为美国首个用于筛选局部晚期或转移性ROS1阳性非小细胞肺癌患者接受taletrectinib靶向治疗的伴随诊断工具，巩固大Panel NGS在肺癌精准用药的核心地位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Targeted Oncology",
+              "sourceURL": "https://www.targetedonc.com/view/what-s-driving-and-blocking-the-liquid-biopsy-evolution-in-non-small-cell-lung-cancer"
+            },
+            {
+              "title": "Freenome结直肠癌血检获FDA批准，罗氏阿尔茨海默病检测获CE标志",
+              "body": "2026年下半年IVD审批重磅频出，Freenome结直肠癌液体活检成功闯关FDA，罗氏阿尔茨海默病体外诊断试剂亦取得欧盟CE认证，双双为2027年早筛诊断市场奠定基调。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "MD+DI",
+              "sourceURL": "https://www.mddionline.com/ivd/thermo-fisher-astrazenca-to-develop-cdx-for-lung-cancer"
+            },
+            {
+              "title": "CareDx以2.6亿美元收购Naveris，Guardant借并购巩固液体活检优势",
+              "body": "过去一年分子诊断行业并购活跃，CareDx砸下2.6亿美元收编Naveris扩充肿瘤监测管线，Guardant Health亦通过并购持续加固其在肺癌液体活检与MRD赛道的护城河。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "MD+DI",
+              "sourceURL": "https://www.mddionline.com/ivd/thermo-fisher-astrazenca-to-develop-cdx-for-lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "前瞻性LIQUIK研究：ctDNA联合ctRNA检测令NSCLC基因重排检出率提升28.6%",
+              "body": "在新诊断转移性非鳞状NSCLC人群中，LIQUIK前瞻性研究证实较单独使用ctDNA相比，联合检测循环肿瘤RNA（ctRNA）可将组织证实的基因重排（融合）检出率提高28.6%，且周转时间快于组织NGS，显示DNA+RNA双检互补价值。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            },
+            {
+              "title": "JAMA综述强调NSCLC阴性ctDNA结果不能排除可靶向变异，须防假阴性",
+              "body": "权威综述指出并非所有肿瘤均会向血液释放足量ctDNA，因此液体活检阴性并不代表驱动基因缺失；在组织标本可及或疑似融合变异时，结合组织NGS与RNA测序仍是提高检出灵敏度的关键。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "皇居一般参贺拍摄贴士：二重桥顺光时段与大件器材寄存提醒",
+              "body": "明日1月2日皇居新年参贺禁止携带大型行李箱及过长三脚架，建议使用轻便微单搭配中长焦变焦头抓拍二重桥与人群盛况，晴空顺光下上午10点至11点光线层次最佳。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            },
+            {
+              "title": "箱根雕刻森林美术馆全年无休，1月2至3日避开巴士拥堵乘电车直达",
+              "body": "箱根驿传比赛日公路实施临时管制，但雕刻之森美术馆（9:00–17:00）可搭乘箱根登山铁道直达，冬日山谷雕塑光影通透，是摄影爱好者稳妥的新年避人潮路线。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Hakone Day Trips",
+              "sourceURL": "https://hakonedaytripsfromtokyo.com/guides/hakone-new-year-2026-2027/"
+            },
+            {
+              "title": "上海元旦拍展防霾提示：轻薄微单逛展与室内白平衡校准",
+              "body": "明日上海或伴烟霾（US AQI约140），适宜转向室内美术馆与博物馆拍摄展品细节；多光源环境下建议锁定RAW格式以便后期精准还原书画与文物色温。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "weather5days",
+              "sourceURL": "https://weather5days.com/en/w/shanghai,china/3day"
+            },
+            {
+              "title": "1月6日东京消防厅出初式移师新日程，敬请预留清晨长焦机位",
+              "body": "东京开年另一大传统视觉盛事「消防厅出初式」今年定于1月6日（周三）举行，水枪彩虹与梯子绝技表演颇具纪实张力，感兴趣者可提前关注场地与机位动向。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "日本海侧暴雪与关东晴空冰火两重天，民众“晒初日”两极分化",
+              "body": "2027年元日日本社交媒体呈现鲜明对比：关东与太平洋沿岸网友纷纷晒出金灿灿的富士山与都市初日，而日本海侧居民则忙于除雪防寒。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            },
+            {
+              "title": "中国“无调休元旦3连休”广受好评，短途文博与家庭团聚升温",
+              "body": "自然衔接周末的2027年元旦小长假减少打工族疲劳感，不少年轻家庭选择留城看展、享冬日火锅或提前规划2月9天春节长假出境游。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8yjjdo4yGEs"
+            },
+            {
+              "title": "箱根驿传成日本元旦周末全民话题，青山学院冲刺三连霸引瞩目",
+              "body": "每逢1月2日至3日，电视转播箱根驿传已成日本家庭新年固定仪式，高校长跑健儿的热血接力承载着民众对新一年的奋进寄托。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "JapanGO",
+              "sourceURL": "https://japango.ufirst.jp/hakone/en/event/hakone-ekiden-2027-261025beb8"
+            },
+            {
+              "title": "人形机器人与物理AI成CES 2027前夕最热科技谈资",
+              "body": "从特斯拉演示到芯片巨头押注，社会对2027年机器人在工厂及家庭落地满怀期待，同时也持续关注AI对就业结构的深远影响。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "BigGo Finance",
+              "sourceURL": "https://finance.biggo.com/news/dfd4ce54-b285-40bc-970b-4293968209e9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面・明日关注与小言",
+      "fullLabel": "第五面・明日关注与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "第103回箱根驿传往路鸣枪起跑（东京时间 08:00）",
+              "body": "各大学精英选手自东京大手町读卖新闻大楼前出发，历经五区间直奔箱根芦之湖，沿途国道与巴士线路实施交通管制。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "JapanGO",
+              "sourceURL": "https://japango.ufirst.jp/hakone/en/event/hakone-ekiden-2027-261025beb8"
+            },
+            {
+              "title": "2027年皇居新年一般参贺举行（09:30—14:10入场）",
+              "body": "民众可经二重桥正门进入参加新年参贺，天皇与皇室成员预计五次亮相；东御苑当日闭园，若遇恶劣天气或取消。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            },
+            {
+              "title": "东京多家顶尖美术馆与博物馆1月2日迎来新年首日开馆",
+              "body": "东京都现代美术馆、东京都写真美术馆（均于1/2–1/3推出免费馆藏展）、三得利美术馆及三菱一号馆美术馆等同步开馆。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-museums-new-year-holidays-2026-2027"
+            },
+            {
+              "title": "强冷空气南下，名古屋与福冈迎2027年初雪考验",
+              "body": "1月2日寒潮深入日本中部与九州，气温跌至5至6度并伴降雪可能，请自驾与搭乘新干线旅客关注最新防滑与运行公告。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "EaseWeather",
+              "sourceURL": "https://www.easeweather.com/asia/japan/fukuoka/january"
+            },
+            {
+              "title": "中国元旦小长假进入第二天，短途文旅与看展迎高峰",
+              "body": "沪津两地气温虽低但无雨雪，上海博物馆、天津各大文博与商圈迎来新年第一波假期客流。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "凤凰网",
+              "sourceURL": "https://feng.ifeng.com/c/8xoUh48Z2Io"
+            },
+            {
+              "title": "CES 2027媒体预览预热启动，全球芯片巨头汇聚拉斯维加斯",
+              "body": "各半导体与消费电子厂商陆续抵美布展，聚焦物理AI、具身机器人芯片及下一代端侧算力发布。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "BigGo Finance",
+              "sourceURL": "https://finance.biggo.com/news/dfd4ce54-b285-40bc-970b-4293968209e9"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "元旦寒潮波及日本北部与九州空域，沪津往返四大枢纽干线整体平稳",
+              "body": "1月1日至2日强冷空气继续影响日本海侧及九州局部天气，赴北海道及福冈方向的旅客请留意机场除冰与阵风造成的轻微延误；上海/天津往返东京与大阪航班运行正常，中国对日免签已延续至2028年底。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            }
+          ]
+        },
+        {
+          "title": "周末生活・美食/特展推荐",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京周末：北之丸公园东京国立近代美术馆《竹久梦二展》迎新开馆",
+              "body": "1月2日（周六）起东近美率先开门迎客，重磅特展《竹久梦二—定义时代的艺术家》持续至1月11日成人の日；观展后可在皇居外苑与千鸟渊冬日晴空下漫步，体验纯正东京新年气息。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "东京国立近代美术馆",
+              "sourceURL": "https://www.momat.go.jp/en/architecture"
+            },
+            {
+              "title": "箱根周末避拥堵路线：乘登山铁道直达雕刻之森美术馆",
+              "body": "1月2日至3日恰逢箱根驿传封路，但不依赖公路巴士的箱根雕刻森林美术馆（全年无休，9:00–17:00）乘登山电车即可轻松抵达，搭配强罗周边日归温泉与热荞麦面尤为惬意。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Hakone Day Trips",
+              "sourceURL": "https://hakonedaytripsfromtokyo.com/guides/hakone-new-year-2026-2027/"
+            },
+            {
+              "title": "上海元旦周末：避开烟霾泡馆看展，暖冬本帮菜收尾小长假",
+              "body": "明日上海早间零下1度且PM2.5略高，最适合躲进温暖的室内展馆打卡；逛完展览傍晚赴街角来一锅热气腾腾的腌笃鲜或本帮红烧肉，轻松惬意迎接2027年首个周末。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "weather5days",
+              "sourceURL": "https://weather5days.com/en/w/shanghai,china/3day"
+            },
+            {
+              "title": "东京上野“博物馆初诣”：东博全年首开特备新春节目",
+              "body": "东京国立博物馆元日已抢先开馆，周末（1/2–1/3）持续呈现新春贺岁主题文物陈列（成人1,000日元，1月4日周一闭馆），顺路还可步行至上野公园与阿美横丁品尝热腾腾的章鱼烧与拉面。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Event",
+              "sourceURL": "https://japan-event.info/en/articles/tokyo-events-january-2027"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "初詣（はつもうで）",
+              "body": "新年三朝（正月）核心季语，指新一年首次前往神社或寺院参拜祈愿平安顺遂。各地人潮汹涌，伴着清脆的赛钱声、热腾腾的甘酒与新求得的御守，构成了日本最温暖的新春风景。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "",
+              "sourceURL": ""
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "新年的日历翻到第一页，阳光落进二重桥的石拱，也照亮了远方海湾的无人机阵。过去一年世界依旧喧嚣，却也不乏温暖微光：七百名战俘跨年返家、首款多癌早筛血检落地、东京的馆舍在元日早早亮灯。不必急着为2027写下宏大誓愿，能于晴冷清晨喝一口热茶、看一场好展、稳稳迈出第一步，便是新岁最好的开篇。"
+      }
+    }
+  ]
+}
