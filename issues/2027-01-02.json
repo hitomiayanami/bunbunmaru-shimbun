@@ -1,0 +1,782 @@
+{
+  "date": "2027-01-02",
+  "editionTitle": "2027年01月02日（土） 第一面",
+  "summaryRows": [
+    {
+      "label": "周末与假期",
+      "value": "距下个周末（2027/01/09 土）7天 | 中国：元旦3连休第2天（1/1—1/3，余1天，1/4周一复工）；下个法定假期春节余34天（2027/02/05 除夕，调休补班1/31与2/14） | 日本：年末年始休假中，下个国民祝日成人の日余9天（2027/01/11 月，迎3连休）"
+    },
+    {
+      "label": "汇率参考",
+      "value": "USD/JPY 162.28 | USD/CNY 6.69 | CNY/JPY 24.26（节前基准，周末休市）"
+    },
+    {
+      "label": "亚洲股市",
+      "value": "节前收盘参考：日经225 61,060.46（▲ 0.50%） | 上证 3,603.58（▲ 0.55%） | 深成 10,438.51（▲ 1.10%） | 恒生 22,708.00（▲ 0.22%）"
+    },
+    {
+      "label": "欧美股市",
+      "value": "节前收盘参考：标普500 7,331.44（▼ 0.84%） | 纳斯达克 24,729.82（▼ 0.83%） | 道琼斯 49,962.51（▼ 0.98%） | 原油飙升：布伦特 90.15美元（▲ 5.47%）、WTI 80.62美元（▲ 4.11%）"
+    },
+    {
+      "label": "头版要点",
+      "value": "美以重启对伊朗大规模空袭并打击福尔道核设施，国际油价跳涨逾5%；箱根驿传往路早稻田大学时隔19年逆转夺冠；皇居举行2027新年一般参贺；中国元旦首日跨区域流动破2亿人次。"
+    }
+  ],
+  "weatherSectionTitle": "明日六城天气 · US EPA AQI 与生活指数（2027年01月03日 日曜）",
+  "weatherCities": [
+    {
+      "name": "上海",
+      "iconTemp": "霾 0°C/8°C",
+      "meta": "降水概率 13% | US AQI 80（中等，PM2.5）",
+      "advice": "早间轻度霾且体感干冷，建议佩戴防护口罩并着羽绒服或厚呢大衣，注意保湿。地铁与虹桥高铁运行平稳，长三角返程客流高峰请预留候车时间。",
+      "url": "https://weather5days.com/en/table/shanghai,china/3day"
+    },
+    {
+      "name": "天津",
+      "iconTemp": "晴 -6°C/4°C",
+      "meta": "降水概率 5% | US AQI 58（中等，PM2.5）",
+      "advice": "晴冷干燥、北风微寒，外出需羽绒服搭配围巾手套，防风保湿。无降雪预警，京津城际与市内轨道交通预计准点运行。",
+      "url": "https://www.iqair.com/sg/air-quality/china/tianjin/tianjin"
+    },
+    {
+      "name": "东京",
+      "iconTemp": "晴 2°C/10°C",
+      "meta": "降水概率 15% | US AQI 42（良，PM2.5）",
+      "advice": "晴冷干燥、日照充足，晨间体感凛冽，箱根驿传复路沿线观赛注意防风保暖。JR东日本、私铁及东海道新干线运行平稳。",
+      "url": "https://weathernews.com/news/en/global/2027/01/02/weather-2304/"
+    },
+    {
+      "name": "大阪",
+      "iconTemp": "晴 2°C/6°C",
+      "meta": "降水概率 25% | US AQI 36（良，PM2.5）",
+      "advice": "虽转晴但阵风偏强且最高仅6°C，需穿防风外套与保暖内搭。JR西日本与关西私铁返程客流集中，请提前确认班次。",
+      "url": "https://weather5days.com/en/w/osaka,japan/5day"
+    },
+    {
+      "name": "名古屋",
+      "iconTemp": "小雨 1°C/7°C",
+      "meta": "降水概率 45% | US AQI 34（良，PM2.5）",
+      "advice": "阴有局部小雨，湿冷感明显，外出携带折叠伞并穿防风防水外套。东海道新干线名古屋段基本平稳，遇阵风请留意即时运行信息。",
+      "url": "https://www.timeanddate.com/weather/japan/nagoya/ext"
+    },
+    {
+      "name": "福冈",
+      "iconTemp": "阴转雨 2°C/5°C",
+      "meta": "降水概率 55% | US AQI 33（良，PM2.5）",
+      "advice": "强风浪注意报与警报生效中，伴有零星小雨，体感寒凉需防风保暖并随身备伞。九州沿海渡轮及部分航空航班或受大风影响，出行前请核实。",
+      "url": "https://weather5days.com/en/table/fukuoka,japan/3day"
+    }
+  ],
+  "specialReport": {
+    "title": "冬季点灯・箱根驿传・新年参贺与中日博物馆开年特展",
+    "body": "正值新年假期与冬日点灯季高峰，东京丸之内、大阪御堂筋及上海豫园、天津冬日灯会吸引大量夜间客流。1月2日，日本第103回箱根驿传往路打响，早稻田大学在5区反超夺冠；同日皇居举行2027年一般参贺。文化方面，上海博物馆东馆“八大山人400周年大展”与人民广场馆“世界树之巅”同步热展，京都国立博物馆亦推出迎春特展与陶瓷名品展，成为元旦假期中日人文出行的热门之选。",
+    "imageURL": "https://www.kunaicho.go.jp/wp-content/uploads/2026/09/hou_ph1-r080102-1sanga.jpg",
+    "imageCaption": "东京皇居新年一般参贺现场（来源：宫内厅）",
+    "sources": [
+      {
+        "label": "宫内厅",
+        "name": "一般参贺官方页面",
+        "url": "https://www.kunaicho.go.jp/en/visit/greeting/sanga01.html"
+      },
+      {
+        "label": "上博指南",
+        "name": "2027开年16大展览",
+        "url": "https://www.meet-in-shanghai.net/en/news/hai-guide-16-shanghai-exhibitions-to-kick-off-2027-492482/"
+      },
+      {
+        "label": "箱根速报",
+        "name": "第103回往路结果",
+        "url": "https://the-ans.jp/chart/772438/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "page1",
+      "tabLabel": "第一面 · 要闻与中国",
+      "fullLabel": "第一面 · 要闻与中国",
+      "sections": [
+        {
+          "title": "今日中国新闻",
+          "theme": "crimson",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "元旦首日全国跨区域流动超2.05亿人次",
+              "body": "交通运输部最新数据显示，2027年1月1日元旦假期首日，全国跨区域人员流动量达2.05083亿人次，铁路、公路与民航普遍迎来探亲与短途出游叠加高峰，返程客流预计于1月3日集中释放。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "富途新闻/新华社",
+              "sourceURL": "https://news.futunn.com/en/flash/1008736768/on-the-first-day-of-the-new-year-s-day"
+            },
+            {
+              "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
+              "body": "中国铁路上海局集团公布的运输方案显示，2027年元旦假期长三角铁路预计发送旅客超1650万人次，其中1月1日单日达385万人次创高峰，沪杭、沪宁及沿江城际线路加开多趟临客。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "环球时报",
+              "sourceURL": "https://www.globaltimes.cn/page/202612/1376898.shtml"
+            },
+            {
+              "title": "2027年进口关税调整生效 936项商品享暂定税率",
+              "body": "国务院关税税则委员会新一年方案自1月1日起落地，对燃料电池气体扩散层、非奈利酮、人工晶状体等936项商品实施低于最惠国税率的进口暂定税率，并新增钠离子电池、抹茶等本国子目，总税目达8982个。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "新华社",
+              "sourceURL": "https://english.news.cn/20261229/e84f9bbe201c40929f5f5cca88dd1a32/c.html"
+            },
+            {
+              "title": "元旦假期出入境日均预计236万人次 同比增7%",
+              "body": "国家移民管理局预测，元旦假期全国口岸日均出入境旅客将达236万人次，较去年同期增长7%。受免签政策扩容推动，上海浦东、广州白云及北京首都机场等国际口岸客流维持高位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "央视网/新华社",
+              "sourceURL": "https://english.cctv.com/2026/12/29/ARTIsaZAwpNyG1XPZpUwaw0e261229.shtml"
+            },
+            {
+              "title": "上海博物馆东馆八大山人400周年大展热展",
+              "body": "为纪念八大山人诞辰400周年，上海博物馆东馆汇聚29家机构共388件（组）珍品，1月3日前延长开放至21:00且免费免预约入馆，人民广场馆“世界树之巅”古美洲文明展亦同步吸引大量假期观众。",
+              "imageURL": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanghai_Museum_East.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+              "imageCaption": "上海博物馆东馆外景（来源：Wikimedia Commons）",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/en/news/hai-guide-16-shanghai-exhibitions-to-kick-off-2027-492482/"
+            },
+            {
+              "title": "对美芯片出口管制新规 专家预计中方或审慎反制",
+              "body": "随着美国国会通过的更严格芯片出口管制法案于1月1日正式生效，分析人士指出，北京正评估供应链与关键矿产领域影响，短期倾向采取有节制的对等应对，避免在2027年初全面激化经贸摩擦。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/"
+            },
+            {
+              "title": "2026年台海周边军机巡航架次较前一年下降逾半",
+              "body": "南华早报独家统计指出，2026年解放军在台海周边的军机出动架次较前一年减少逾半，引发外界对2027年中美互动与区域军事节奏的密切关注。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            },
+            {
+              "title": "中日就大阪与重庆总领馆任命僵局展开沟通",
+              "body": "围绕此前高市早苗涉台言论引发的外交余波，中日双方在大阪与重庆领事机构任命上一度出现僵持，中方证实正与日方保持沟通以寻求打破僵局。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "page2",
+      "tabLabel": "第二面 · 日本与全球政治",
+      "fullLabel": "第二面 · 日本与全球政治",
+      "sections": [
+        {
+          "title": "今日日本新闻",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "皇居举行2027年新年一般参贺 天皇祈愿和平安宁",
+              "body": "1月2日，德仁天皇与雅子皇后携皇室成员在皇居宫殿长和殿出席新年一般参贺。天皇在致辞中慰问了去年熊本等地地震与豪雨受灾民众，并表达对新一年和平安康的期盼。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2027/01/02/japan/society/emperor-2027-new-year-greeting/"
+            },
+            {
+              "title": "第103回箱根驿传往路 早稻田大学逆转夺冠",
+              "body": "箱根驿传往路1月2日收官，早稻田大学凭2区铃木琉胤13人超车与5区工藤慎作山区逆转，以5小时29分30秒时隔19年再夺往路冠军；中央大学落后1分15秒居次，国学院大第3，顺天堂与青山学院并列第4/5位。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "THE ANSWER",
+              "sourceURL": "https://the-ans.jp/chart/772438/"
+            },
+            {
+              "title": "高市首相就美以空袭伊朗呼吁外交降温 忧能源安全",
+              "body": "美以重启对伊朗大规模打击后，日本首相高市早苗1月2日发表表态，强调中东和平稳定对日本能源供应至关重要，呼吁各方克制并回归外交对话渠道。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            },
+            {
+              "title": "能登半岛地震三周年 石川县轮岛市举行追悼仪式",
+              "body": "在能登半岛地震满三周年之际，石川县轮岛市等灾区举行追悼与祈福仪式。民众在寒夜点燃烛光缅怀遇难者，灾后基础设施重建与社区恢复仍面临老龄化与财政考验。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Nippon.com",
+              "sourceURL": "https://www.nippon.com/en/articles/-/59720"
+            },
+            {
+              "title": "日本2027年新设儿童版NISA 鼓励早龄资产配置",
+              "body": "针对18岁以下未成年人的新版小额投资免税制度（儿童NISA）于2027年初正式启动。推动该计划的自民党前首相岸田文雄强调，金融机构管理层需加强合规指导以保障家庭长期安心投资。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/"
+            },
+            {
+              "title": "箱根驿传1区混战 城西大自2008年来首夺1区头名",
+              "body": "往路1区前期配速偏慢，前8名仅差9秒。城西大3年级的桥本健市在最后500米发力以1小时04分31秒夺得区间赏；3区中央大本间飒则实现史无前例的3区三连冠。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "MediaDogs",
+              "sourceURL": "https://mediadogs.jp/2027/01/02/hakone-ekiden-2027-ouro-live/"
+            },
+            {
+              "title": "日本无人机扩军预算创新高 专家担忧兵员与维护风险",
+              "body": "日本创纪录国防预算草案大幅加码无人装备采购，但防务分析指出，若无法同步解决舰艇与海上自卫队人员短缺，无人机“保质期”与体系化维护将成隐忧。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            },
+            {
+              "title": "日本基础设施老化拉响警报 逾800公里下水道待抢修",
+              "body": "英国金融时报披露，日本超过800公里下水道亟待维修，到2030年逾半数公路桥梁房龄将超50年，而43%待修隧道仍未开工，地方财政拮据令隐患加剧。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Financial Times",
+              "sourceURL": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1"
+            },
+            {
+              "title": "AI与半导体需求料支撑2027年日本经济",
+              "body": "日本商界领袖在新年致辞中普遍预期，全球AI与芯片需求将继续带动出口和设备投资，但拟议中的减税措施能否有效提振受通胀挤压的私人消费仍有待观察。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            }
+          ]
+        },
+        {
+          "title": "今日全球政治新闻",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "美以重启大规模对伊打击 伊朗福尔道核设施遭袭",
+              "body": "国际原子能机构（IAEA）1月2日证实，伊朗福尔道（Fordow）核设施在美以新一轮联合空袭中遭到打击。多国领导人对中东局势骤然升级表达强烈关切。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CNN",
+              "sourceURL": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "特朗普称美以打击伊朗高层会议 至少一名强硬派身亡",
+              "body": "特朗普向纽约时报表示，美军打击了包括伊朗最高领袖穆杰塔巴・哈梅内伊及革命卫队高层在内的会议地点，消息人士称强硬派高官赛义德・贾利利已在空袭中身亡。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "title": "伊朗向以色列发射多轮导弹 并警告打击波斯湾油轮",
+              "body": "作为报复，伊朗革命卫队宣布向以色列及海湾美军基地发动导弹与无人机袭击，并警告自周六下午起将把任何停靠波斯湾和阿曼湾的油轮视作打击目标。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CNN",
+              "sourceURL": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "美军驻巴格达大使馆遭5架无人机袭击",
+              "body": "伊拉克武装部队总司令办公室1月2日通报，美国驻巴格达大使馆当日遭遇5架无人机袭击，伊拉克与海湾多国防空系统进入高度戒备状态，科威特与阿联酋均报告拦截动态。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CNN",
+              "sourceURL": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "美军在霍尔木兹海峡岛屿投掷巨型钻地炸弹",
+              "body": "卫报援引美方消息报道，美军在“史诗狂怒行动”（Operation Epic Fury）中对霍尔木兹海峡一处岛屿使用了有“炸弹之母”之称的巨型常规炸弹，区域航运风险急剧攀升。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "title": "以色列撤离民航机队 阿联酋报告首例冲突死亡",
+              "body": "受新一轮空袭与导弹预警影响，本・古里安机场多架以色列民航客机紧急撤离；阿联酋方面通报发生首例相关死亡事件，中东多条国际航线发出取消或改航预警。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CNN",
+              "sourceURL": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "美国国会民主党高层与新议长敦促立即终止对伊战争",
+              "body": "美以重启打击引发华盛顿激烈反弹，参议院民主党领袖舒默要求国务卿鲁比奥立即停止战争，候任众议长亦表态将尝试推动法案强制终止军事行动。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Guardian",
+              "sourceURL": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "title": "以色列总理埃森科特称对伊行动或将“长期化”",
+              "body": "面对伊朗多轮报复袭击，以色列总理埃森科特警告公众做好持久应对准备，表示本轮军事行动并非短期冲突；特朗普则计划于周六召开新闻发布会回应最新战局。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "KSAT/AP",
+              "sourceURL": "https://www.ksat.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/"
+            },
+            {
+              "title": "分析称朝鲜核“更新”宣示意在威慑美国军事介入",
+              "body": "在古巴危机升温背景下，分析人士指出朝鲜近期宣称在三个区域隐蔽部署远程导弹，旨在对外界释放强烈信号，警示美方勿对平壤采取单边军事行动。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "page3",
+      "tabLabel": "第三面 · 全球经济与科技",
+      "fullLabel": "第三面 · 全球经济与科技",
+      "sections": [
+        {
+          "title": "今日全球经济新闻",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "中东战火重燃 布伦特原油突破90美元大关",
+              "body": "受美以重启空袭伊朗及霍尔木兹海峡航运受阻担忧刺激，1月2日国际油价大幅跳涨，布伦特原油报90.15美元/桶（▲ 5.47%），WTI原油报80.62美元/桶（▲ 4.11%）。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Business Recorder",
+              "sourceURL": "https://www.investify.pk/news/100000167511/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices"
+            },
+            {
+              "title": "2027年全球央行通胀保卫战持续 美联储预测终点4.6%",
+              "body": "美联储2026年12月将利率上调至4%—4.25%，并将2027年核心PCE通胀预期从2.5%上调至2.7%，点阵图中值升至4.6%，意味着年内仍面临进一步加息压力。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Asharq Al-Awsat",
+              "sourceURL": "https://english.aawsat.com/business/5359162-inflation-tests-central-banks-2027-battle-tame-prices-far-over"
+            },
+            {
+              "title": "特朗普与美联储独立性博弈成2027年市场焦点",
+              "body": "尽管特朗普公开施压要求降息并抨击加息政策，美联储主席沃什及多数经济学家预计联储将坚持独立决策。牛津经济研究院指出油价与关税若退坡或缓和紧缩节奏。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CBS News",
+              "sourceURL": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/"
+            },
+            {
+              "title": "特朗普上调汽车关税 给加拿大新政府出难题",
+              "body": "美国近期新一轮汽车关税令北美供应链承压，尽管部分全面贸易改革仍受法院阻挠，进口增速远超出口的贸易逆差格局持续考验白宫与盟友关系。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/"
+            },
+            {
+              "title": "分析称日元2027年或迎来反弹窗口",
+              "body": "尽管美元指数强势及美联储偏鹰仍构成压制，但分析机构认为，日本央行进一步加息以及日本国内资本回流趋势有望在2027年为日元（现处162附近）提供修复动能。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            },
+            {
+              "title": "AI服务器拉动高容MLCC产值2027年料增10%",
+              "body": "素有“电子大米”之称的多层陶瓷电容器（MLCC）行业数据显示，2027年全球出货量虽预估微降1%，但在AI服务器高端需求带动下，总体产值有望逆势增长10%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            },
+            {
+              "title": "美国经济以稳健基础迈入2027年 但关税通胀阴影犹存",
+              "body": "在AI基建投资支撑下，美国企业盈利与就业韧性延续，但贸易保护主义与中东油价新一轮波动正重塑2027年上半年宏观风险定价。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/"
+            },
+            {
+              "title": "日经与港股节前收涨 亚洲市场待周一消化中东冲击",
+              "body": "元旦休市前，日经225收报61,060.46点（▲ 0.50%），上证与深成指分别涨0.55%和1.10%。随着周六伊朗战事升级，下周一亚太开盘避险情绪与能源股表现备受关注。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Business Recorder",
+              "sourceURL": "https://www.investify.pk/news/100000167511/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices"
+            }
+          ]
+        },
+        {
+          "title": "今日全球科技与影像器材",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "CES 2027前瞻：人形机器人、智能眼镜与纯电BMW M3",
+              "body": "随着CES 2027临近，媒体梳理七大核心趋势：三星与LG的新一代人形机器人、搭载代理式AI（Agentic AI）的电视与汽车、彩色显示智能眼镜，以及内置微型摄像头的AI耳机成焦点。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tom's Guide",
+              "sourceURL": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3"
+            },
+            {
+              "title": "美芯片出口新规1月1日生效 笼罩CES AI热潮",
+              "body": "在CES展前夕，美国国会全票通过的更严格芯片出口管制新规已于1月1日正式生效。行业人士担忧供应链碎片化与地缘限制将制约AI终端与算力生态的全球化扩张。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Economic Times",
+              "sourceURL": "https://enterpriseai.economictimes.indiatimes.com/news/industry/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background/137210446"
+            },
+            {
+              "title": "Waymo与Zoox将携自动驾驶车队亮相CES 2027",
+              "body": "谷歌旗下Waymo与亚马逊旗下Zoox计划在CES 2027展示商用自动驾驶与具身机器人落地方案，体现“物理AI”正从实验室迈向城市级商业运营。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Economic Times",
+              "sourceURL": "https://enterpriseai.economictimes.indiatimes.com/news/industry/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background/137210446"
+            },
+            {
+              "title": "LEAPWATT预告在CES展示家用AI摄像机器人Vesper L1",
+              "body": "影像初创企业LEAPWATT宣布将在CES 2027（1月6—9日）展出Vesper L1，结合端侧AI、智能云台追踪与自然语言交互，主打家庭场景无感式纪实拍摄并强调本地隐私存储。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Bastille Post",
+              "sourceURL": "https://www.bastillepost.com/global/article/6499324-leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-2027"
+            },
+            {
+              "title": "安全研究机构警告黑客加速利用最新iOS漏洞",
+              "body": "网络安全研究团队发出警报，称攻击者正争分夺秒武器化新近披露的iOS系统漏洞，建议苹果用户立即检查系统更新并开启锁屏安全防护。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/"
+            },
+            {
+              "title": "日本生成式AI认证考试热度攀升",
+              "body": "尽管日本企业整体AI渗透率仍落后于欧美，但职场人士考取生成式AI应用认证的人数激增，东宝等娱乐科技股亦在AI与动漫IP双轮驱动下表现抢眼。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/"
+            },
+            {
+              "title": "科研界推进地震计与倾斜仪联合预警火山活动",
+              "body": "日本及国际火山学团队于新年伊始公布监测进展，通过高灵敏度地震计与地壳倾斜仪融合算法，力求提前捕捉岩浆活动异常，缩短喷发预警响应时间。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "SCMP",
+              "sourceURL": "https://www.scmp.com/topics/japan"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "page4",
+      "tabLabel": "第四面 · 精准医疗与光影社会",
+      "fullLabel": "第四面 · 精准医疗与光影社会",
+      "sections": [
+        {
+          "title": "精准医疗・分子生物学 IVD / CDx 速报",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "NCCN指南扩展ctDNA-MRD应用 覆盖DLBCL与胰腺癌",
+              "body": "最新NCCN指南更新显示，ctDNA微小残留病灶（MRD）检测进一步常规化，要求DLBCL所用检测灵敏度低于1ppm；前瞻性汇总分析显示治疗结束时MRD阴性者2年PFS达97%，阳性者仅29%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Precision Oncology Consulting",
+              "sourceURL": "https://precision-oncology-consulting.com/diagnostics-reimbursement-guidelines-ros1/"
+            },
+            {
+              "title": "德国扩大液体活检医保报销 强调组织不足时常规纳入",
+              "body": "德国医保体系扩大晚期肿瘤液体活检报销范围，当肿瘤组织样本不足且再次活检风险过高时，经多学科肿瘤委员会（MTB）确认后可由血液科或呼吸科开具，但暂不覆盖早筛与MRD监测。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Precision Oncology Consulting",
+              "sourceURL": "https://precision-oncology-consulting.com/diagnostics-reimbursement-guidelines-ros1/"
+            },
+            {
+              "title": "2026年全球获批11项伴随诊断CDx Guardant占6席",
+              "body": "DeciBio年度盘点显示，2026年全球共获批11项用于治疗选择的CDx（FDA 9项、欧盟1项、PMDA 1项），其中Guardant Health凭借Guardant360 Liquid CDx扩容及ESR1动态监测拿下6项。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            },
+            {
+              "title": "GRAIL多癌早筛Galleri获FDA咨询委员会支持票",
+              "body": "继Freenome血液结直肠癌筛查获FDA批准后，GRAIL旗下多癌早筛产品Galleri在2026年秋季赢得FDA专家咨询委员会赞成投票，为2027年MCED正式审批奠定关键里程碑。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            },
+            {
+              "title": "Tempus收购Personalis 加速AI驱动MRD平台整合",
+              "body": "随着Foundation Medicine携手SAGA Diagnostics加强肿瘤知情型MRD布局，Tempus亦推进收购Personalis，分子诊断巨头围绕超敏MRD与AI多组学整合竞争趋于白热化。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "DeciBio",
+              "sourceURL": "https://www.decibio.com/insights/liquid-biopsy-2026-year-in-review"
+            }
+          ]
+        },
+        {
+          "title": "顶刊论文与前沿临床速览",
+          "theme": "navy",
+          "layout": "single",
+          "items": [
+            {
+              "title": "WCLC 2026数据：ctDNA+ctRNA联合检测提升NSCLC融合检出率38.7%",
+              "body": "针对602例NSCLC患者的前瞻性分析显示，在ctDNA基础上引入循环肿瘤RNA（ctRNA）后，可额外检出12例仅ctRNA阳性的ALK/ROS1/RET融合及MET ex14跳跃突变，相对检出率提升38.7%。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            },
+            {
+              "title": "Lancet Respir Med综述：早期NSCLC围术期新挑战",
+              "body": "由Gustave Roussy、MD Anderson与港中大等机构联合撰写的综述系统评估了早期NSCLC新辅助/辅助免疫治疗与放疗的协同策略，强调以精准分子分期与MRD分层优化过度治疗风险。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "PubMed / Lancet Respir Med",
+              "sourceURL": "https://pubmed.ncbi.nlm.nih.gov/42702210/"
+            },
+            {
+              "title": "LIQUIK研究：DNA+RNA液体活检较组织NGS更快互补",
+              "body": "前瞻性LIQUIK研究证实，对于初诊转移性非鳞NSCLC患者，联合ctDNA与ctRNA检测较单DNA方案提升28.6%的组织确认基因重排检出率，且周转时间明显短于组织NGS。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Lung Cancer Europe",
+              "sourceURL": "https://lungcancereurope.eu/news/ctdna-ctrna-liquid-biopsy-lung-cancer"
+            }
+          ]
+        },
+        {
+          "title": "光影与器材手账",
+          "theme": "slate",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京国际街头摄影展2027（第二届）征稿截止1月31日",
+              "body": "计划于2027年10月在银座富士胶片摄影沙龙举办的第二届东京国际街头摄影展正在征稿中，每位摄影师最多投送3幅作品，截止时间为日本时间2027年1月31日24:00。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Note / Exhibition Info",
+              "sourceURL": "https://note.com/inter_photo_ex5/n/ne7cd95683484"
+            },
+            {
+              "title": "东京都写真美术馆“日本新摄影vol.23”展至1月17日",
+              "body": "位于惠比寿的东京都写真美术馆3F展厅正举办当代摄影展，参展艺术家于现场展开公开创作；展期持续至2027年1月17日，适合元旦与成人节连休前往观展。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/photography-exhibitions-2026-2027"
+            },
+            {
+              "title": "Artizon美术馆藤井光个展跨年热展至1月31日",
+              "body": "东京京桥Artizon美术馆6F展厅呈现艺术家藤井光的大型影像与视觉研究个展，探讨历史记忆与图像再现，展期至2027年1月31日。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/photography-exhibitions-2026-2027"
+            },
+            {
+              "title": "CES 2027预热：AI跟拍与可穿戴微型影像成新趋势",
+              "body": "除传统微单与镜头厂商暂处年初发布空窗外，CES 2027前沿显示，集成端侧AI构图的家庭摄像机器人与自带微型镜头的智能耳机正在拓展轻量化日常纪实边界。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tom's Guide",
+              "sourceURL": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3"
+            }
+          ]
+        },
+        {
+          "title": "中日社会风向标",
+          "theme": "charcoal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "元旦假期“夜游+文博”拉动中日城市消费",
+              "body": "上海博物馆东馆开启夜间延长开放并免预约通行，日本各地神社初诣与冬季点灯亦迎来客流高峰，文化体验正取代单纯购物成为假期核心消费动机。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/en/news/hai-guide-16-shanghai-exhibitions-to-kick-off-2027-492482/"
+            },
+            {
+              "title": "在日外籍居民关注2027年出入境制度延续变化",
+              "body": "回顾2026年日本大规模移民与在留政策调整，2027年初外籍社群继续关注永住审核与技能实习转育成就劳等新规落地细节。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "The Japan Times",
+              "sourceURL": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/"
+            },
+            {
+              "title": "日本大相扑一月场所将于1月10日开赛",
+              "body": "随着新年第一周开启，东京两国国技馆将于2027年1月10日至24日举办大相扑初场所，门票与冬日观赛旅游热度持续升温。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Hidden Japan Gems",
+              "sourceURL": "https://hiddenjapan-gems.com/tokyo-in-january-2027/"
+            },
+            {
+              "title": "关税调降利好民生与高端消费品细分领域",
+              "body": "中国2027年关税目录新增抹茶、智能一体马桶等细分税目，并降低部分医疗器械与原料进口税率，反映出消费升级与老龄健康需求并行。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "新华社",
+              "sourceURL": "https://english.news.cn/20261229/e84f9bbe201c40929f5f5cca88dd1a32/c.html"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": null
+    },
+    {
+      "id": "page5",
+      "tabLabel": "第五面 · 明日关注与小言",
+      "fullLabel": "第五面 · 明日关注与小言",
+      "sections": [
+        {
+          "title": "明天值得关注的事件",
+          "theme": "navy",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "第103回箱根驿传复路（6—10区）终极决战",
+              "body": "1月3日早8:00由芦之湖发枪奔向大手町终点。往路领跑的早稻田大学将力保1分15秒优势冲击大学驿传三冠，中央、国学院与青山学院展开追击。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "THE ANSWER",
+              "sourceURL": "https://the-ans.jp/chart/772438/"
+            },
+            {
+              "title": "中国元旦3连休收官日 迎全国返程客流最高峰",
+              "body": "1月3日是中国2027年元旦假期最后一天，长三角、珠三角及京津冀铁路与机场将迎来集中返程高峰，1月4日周一正常复工。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "富途新闻/新华社",
+              "sourceURL": "https://news.futunn.com/en/flash/1008736768/on-the-first-day-of-the-new-year-s-day"
+            },
+            {
+              "title": "上海博物馆东馆八大山人大展夜场收官",
+              "body": "1月3日为上海博物馆东馆八大山人400周年大展延长开放至21:00的最后一天，1月4日起恢复常规10:00—18:00开放时间。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/en/news/hai-guide-16-shanghai-exhibitions-to-kick-off-2027-492482/"
+            },
+            {
+              "title": "中东战局与霍尔木兹海峡航运安全持续跟踪",
+              "body": "关注特朗普周六发布会后的国际外交回应、IAEA对福尔道核设施损毁评估，以及波斯湾油轮航行是否受进一步封锁影响。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "CNN",
+              "sourceURL": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "福冈及九州北部强风浪预警持续生效",
+              "body": "日本气象厅对福冈沿海发布的风浪注意报与警报预计持续至1月3日傍晚，渡轮及航班旅客须留意即时变动。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "weather5days",
+              "sourceURL": "https://weather5days.com/en/table/fukuoka,japan/3day"
+            },
+            {
+              "title": "日本年末年始6连休进入最后一天",
+              "body": "多数日本官公厅与企业将于1月3日结束年末年始休假，新干线与国内线预计迎来“U-Turn”返程高峰，为下周一（1月4日）大发会与开工做准备。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Japan Prep",
+              "sourceURL": "https://www.japanprep.com/seasons/japan-in-january/"
+            }
+          ]
+        },
+        {
+          "title": "中日航线与出入境动态",
+          "theme": "slate",
+          "layout": "single",
+          "items": [
+            {
+              "title": "元旦出入境客流稳增 对日30天免签延续至2028年底",
+              "body": "国家移民管理局预计元旦假期日均出入境达236万人次；同时中国对日本等49国实施的30天免签入境政策已正式延长至2028年12月31日。受中东冲突影响，经海湾转机往返欧亚的航班需留意取消或改道通知。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "央视网 / CNN",
+              "sourceURL": "https://english.cctv.com/2026/12/29/ARTIsaZAwpNyG1XPZpUwaw0e261229.shtml"
+            }
+          ]
+        },
+        {
+          "title": "近期书影与文化速递",
+          "theme": "teal",
+          "layout": "two-col",
+          "items": [
+            {
+              "title": "东京国立博物馆：“源氏物语”特别展1月19日启幕",
+              "body": "东京国立博物馆目前正举办“博物馆里过新年”羊年特展并限期展出国宝长谷川等伯《松林图》屏风（至1月17日）；平成馆将于1月19日至3月14日迎来巡回大展“源氏物语：平安王朝的灿烂文化”。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Tokyo Art Sphere",
+              "sourceURL": "https://www.tokyoartsphere.com/en/article/tokyo-national-museum-2027-exhibitions"
+            },
+            {
+              "title": "京都国立博物馆：新年特展与东亚陶瓷名品同步开放",
+              "body": "京都国立博物馆2027开年展出“羊年新春特集”、“名茶器与匣盒的层叠历史”以及“日本与东亚陶瓷”等重磅常设特集，周二至周日开放，呈现雅致古都冬日美学。",
+              "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/ca/260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+              "imageCaption": "京都国立博物馆主馆（来源：Wikimedia Commons）",
+              "sourceName": "京都国立博物馆",
+              "sourceURL": "https://www.kyohaku.go.jp/eng/calendar/2027/01/?date=12"
+            },
+            {
+              "title": "上海博物馆：世界树之巅与大都会珠宝双展并行",
+              "body": "上海博物馆人民广场馆“世界树之巅：古代美洲文明展”汇聚1129组珍品（需购票预约）；东馆同步免费免预约呈现大都会艺术博物馆藏珠宝特展（至5月5日）。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Meet in Shanghai",
+              "sourceURL": "https://www.meet-in-shanghai.net/en/news/hai-guide-16-shanghai-exhibitions-to-kick-off-2027-492482/"
+            },
+            {
+              "title": "上海东馆迎八大山人诞辰400周年特展 & 北京香格纳吕岩个展",
+              "body": "除上博东馆八大山人书法绘画大展外，北京香格纳画廊（ShanghART）亦正举办吕岩个展《间隙》（Interstice），展期至2027年1月27日。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "Ocula",
+              "sourceURL": "https://ocula.com/art-galleries/shanghart/exhibitions/lv-yan-interstice/"
+            }
+          ]
+        },
+        {
+          "title": "每日季语小百科",
+          "theme": "teal",
+          "layout": "single",
+          "items": [
+            {
+              "title": "【箱根駅伝 / 初富士】（新年季语）",
+              "body": "日本新年伊始的箱根山路上，接力跑者奋力攀升的身影与晴朗冬空下的富士山构成独特风物诗。“初富士”寄托着新岁登高、顺遂长青的祈愿，在凛冽寒风中尤显澄明。",
+              "imageURL": "",
+              "imageCaption": "",
+              "sourceName": "文々。季语帖",
+              "sourceURL": "https://the-ans.jp/chart/772438/"
+            }
+          ]
+        }
+      ],
+      "xiaoyan": {
+        "title": "文々。小言",
+        "body": "新年伊始，世界的喧嚣并未因翻开新日历而静止。远在中东，战火与油价再度牵动全球神经；而在东亚，人们仍循着古老节奏迎接初春：皇居前的旗海与箱根山路的接力带，博物馆里静默四百年的孤石与游鱼。宏大叙事往往令人屏息，却也让人更懂得珍惜眼前这一段晴冷而安宁的假日时光。"
+      }
+    }
+  ]
+}
